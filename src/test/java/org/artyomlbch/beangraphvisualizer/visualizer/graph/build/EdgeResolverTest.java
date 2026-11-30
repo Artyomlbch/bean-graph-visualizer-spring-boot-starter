@@ -5,12 +5,13 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.ResolvableType;
 
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 import java.lang.reflect.Constructor;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-import static org.artyomlbch.beangraphvisualizer.visualizer.graph.build.EdgeResolver.injectionConstructors;
 import static org.assertj.core.api.Assertions.assertThat;
 
 // Юнит-тесты правил, по которым edge resolver сравнивает типы
@@ -135,14 +136,17 @@ class EdgeResolverTest {
         }
     }
 
+    // правила конструкторов от репозитория не зависят
+    private static final EdgeResolver RESOLVER = new EdgeResolver(null);
+
     @Test
     void singleConstructorIsUsed() {
-        assertThat(injectionConstructors(SingleConstructor.class)).hasSize(1);
+        assertThat(RESOLVER.injectionConstructors(SingleConstructor.class)).hasSize(1);
     }
 
     @Test
     void annotatedConstructorIsUsed() {
-        assertThat(injectionConstructors(AnnotatedConstructor.class))
+        assertThat(RESOLVER.injectionConstructors(AnnotatedConstructor.class))
                 .singleElement()
                 .extracting(Constructor::getParameterCount)
                 .isEqualTo(1);
@@ -151,6 +155,53 @@ class EdgeResolverTest {
     /** Spring возьмёт конструктор без параметров, через конструктор ничего не внедряется. */
     @Test
     void noArgConstructorIsUsedWhenNoneIsAnnotated() {
-        assertThat(injectionConstructors(SeveralConstructorsWithoutAnnotation.class)).isEmpty();
+        assertThat(RESOLVER.injectionConstructors(SeveralConstructorsWithoutAnnotation.class)).isEmpty();
+    }
+
+    // Дополнительные аннотации внедрения
+
+    // стоит на месте javax.inject.Inject, которого нет в тестах стартера
+    @Retention(RetentionPolicy.RUNTIME)
+    @interface LegacyInject {
+    }
+
+    @SuppressWarnings("unused")
+    static class LegacyInjection {
+        @LegacyInject
+        PdfExporter field;
+
+        LegacyInjection() {
+        }
+
+        @LegacyInject
+        LegacyInjection(PdfExporter exporter) {
+        }
+    }
+
+    private static final EdgeResolver LEGACY_RESOLVER =
+            new EdgeResolver(null, List.of(LegacyInject.class.getName()));
+
+    @Test
+    void extraAnnotationIsIgnoredByDefault() throws Exception {
+        assertThat(RESOLVER.isInjectionPoint(LegacyInjection.class.getDeclaredField("field"))).isFalse();
+        assertThat(RESOLVER.injectionConstructors(LegacyInjection.class)).isEmpty();
+    }
+
+    @Test
+    void extraAnnotationMarksField() throws Exception {
+        assertThat(LEGACY_RESOLVER.isInjectionPoint(LegacyInjection.class.getDeclaredField("field"))).isTrue();
+    }
+
+    @Test
+    void extraAnnotationMarksConstructor() {
+        assertThat(LEGACY_RESOLVER.injectionConstructors(LegacyInjection.class))
+                .singleElement()
+                .extracting(Constructor::getParameterCount)
+                .isEqualTo(1);
+    }
+
+    @Test
+    void defaultAnnotationsStayWithExtraOnes() throws Exception {
+        assertThat(LEGACY_RESOLVER.injectionConstructors(AnnotatedConstructor.class)).hasSize(1);
     }
 }

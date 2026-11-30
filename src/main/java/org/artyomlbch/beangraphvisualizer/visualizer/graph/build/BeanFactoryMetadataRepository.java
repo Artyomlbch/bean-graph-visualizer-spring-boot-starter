@@ -16,6 +16,15 @@ public class BeanFactoryMetadataRepository implements BeanMetadataRepository, Ap
 
     private ConfigurableListableBeanFactory factory;
 
+    // в стартере фабрика приходит через setApplicationContext
+    public BeanFactoryMetadataRepository() {
+    }
+
+    // для работы вне стартера, например, в выгрузчике датасета
+    public BeanFactoryMetadataRepository(ConfigurableListableBeanFactory factory) {
+        this.factory = factory;
+    }
+
     @Override
     public String[] getBeanDefinitionNames() {
         return factory.getBeanDefinitionNames();

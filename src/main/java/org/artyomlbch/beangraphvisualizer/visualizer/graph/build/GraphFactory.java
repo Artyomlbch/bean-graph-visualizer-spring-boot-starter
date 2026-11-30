@@ -2,28 +2,23 @@ package org.artyomlbch.beangraphvisualizer.visualizer.graph.build;
 
 import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.*;
 import org.springframework.beans.factory.config.BeanDefinition;
-import org.springframework.context.annotation.Configuration;
-import org.springframework.core.annotation.AnnotatedElementUtils;
-import org.springframework.core.annotation.MergedAnnotations;
-import org.springframework.stereotype.Controller;
-import org.springframework.stereotype.Repository;
-import org.springframework.stereotype.Service;
-import org.springframework.util.ClassUtils;
 
 import java.util.*;
 
 public class GraphFactory {
-
-    private static final String SPRING_DATA_REPOSITORY = "org.springframework.data.repository.Repository";
-    private static final String SPRING_DATA_REPOSITORY_DEFINITION = "org.springframework.data.repository.RepositoryDefinition";
 
     private final BeanMetadataRepository beanRepository;
     private final EdgeResolver edgeResolver;
     private final ApplicationPackages applicationPackages;
 
     public GraphFactory(BeanMetadataRepository beanRepository, ApplicationPackages applicationPackages) {
+        this(beanRepository, applicationPackages, new EdgeResolver(beanRepository));
+    }
+
+    public GraphFactory(BeanMetadataRepository beanRepository, ApplicationPackages applicationPackages,
+                        EdgeResolver edgeResolver) {
         this.beanRepository = beanRepository;
-        this.edgeResolver = new EdgeResolver(beanRepository);
+        this.edgeResolver = edgeResolver;
         this.applicationPackages = applicationPackages;
     }
 
@@ -69,7 +64,7 @@ public class GraphFactory {
         int role = BeanDefinition.ROLE_APPLICATION;
 
         if (beanClass != null) {
-            stereotype = detectStereotype(beanClass);
+            stereotype = StereotypeRules.stereotypeOf(beanClass);
         }
 
         try {
@@ -84,25 +79,6 @@ public class GraphFactory {
 
         boolean isSystem = isSystemBean(className, role);
         return new BeanNode(beanName, className, scope, isSystem, stereotype);
-    }
-
-    static Stereotype detectStereotype(Class<?> beanClass) {
-        if (AnnotatedElementUtils.hasAnnotation(beanClass, Controller.class)) return Stereotype.CONTROLLER;
-        if (AnnotatedElementUtils.hasAnnotation(beanClass, Service.class)) return Stereotype.SERVICE;
-        if (AnnotatedElementUtils.hasAnnotation(beanClass, Repository.class)) return Stereotype.REPOSITORY;
-        if (AnnotatedElementUtils.hasAnnotation(beanClass, Configuration.class)) return Stereotype.CONFIGURATION;
-        if (isSpringDataRepository(beanClass)) return Stereotype.REPOSITORY;
-        return Stereotype.UNKNOWN;
-    }
-
-    static boolean isSpringDataRepository(Class<?> beanClass) {
-        // @RepositoryDefinition на самом типе или на его родителях и интерфейсах
-        if (MergedAnnotations.from(beanClass, MergedAnnotations.SearchStrategy.TYPE_HIERARCHY)
-                .isPresent(SPRING_DATA_REPOSITORY_DEFINITION)) return true;
-        ClassLoader loader = beanClass.getClassLoader();
-        // ClassUtils.isPresent возвращает true, если класс можно загрузить через переданный загрузчик(если подключен Spring Data)
-        return ClassUtils.isPresent(SPRING_DATA_REPOSITORY, loader)
-                && ClassUtils.resolveClassName(SPRING_DATA_REPOSITORY, loader).isAssignableFrom(beanClass);
     }
 
     private boolean isSystemBean(String className, int role) {

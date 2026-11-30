@@ -2,7 +2,6 @@ package org.artyomlbch.beangraphvisualizer.visualizer.graph.build;
 
 import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.BeanEdge;
 import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.BeanNode;
-import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.EdgeKind;
 import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.InjectionType;
 import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.ObjectFactory;
@@ -16,6 +15,7 @@ import java.lang.reflect.AnnotatedElement;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.List;
@@ -38,7 +38,7 @@ public class EdgeResolver {
     }
 
     // аннотации, указывающие внедрение зависимости
-    private static final List<String> INJECTION_ANNOTATIONS = List.of(
+    static final List<String> DEFAULT_INJECTION_ANNOTATIONS = List.of(
             Autowired.class.getName(),
             "jakarta.inject.Inject",
             "jakarta.annotation.Resource"
@@ -51,9 +51,22 @@ public class EdgeResolver {
     }
 
     private final BeanMetadataRepository repository;
+    private final List<String> injectionAnnotations;
 
     public EdgeResolver(BeanMetadataRepository repository) {
+        this(repository, List.of());
+    }
+
+    // extraInjectionAnnotations - доп имена аннотация для выгрузчика (для старых проектов).
+    public EdgeResolver(BeanMetadataRepository repository, Collection<String> extraInjectionAnnotations) {
         this.repository = repository;
+        List<String> annotations = new ArrayList<>(DEFAULT_INJECTION_ANNOTATIONS);
+        for (String name : extraInjectionAnnotations) {
+            if (!annotations.contains(name)) {
+                annotations.add(name);
+            }
+        }
+        this.injectionAnnotations = List.copyOf(annotations);
     }
 
     public BeanEdge createEdge(BeanNode bean, BeanNode dependency) {
@@ -90,7 +103,6 @@ public class EdgeResolver {
             return InjectionPoint.NOT_FOUND;
         }
     }
-
 
     // перебирает все точки внедрения бина и выбирает ту, которая подходит лучше всего
     // при совпадении побеждает точка, найденная раньше в порядке
@@ -153,11 +165,11 @@ public class EdgeResolver {
     // 3. Если помеченных нет, но конструкторов больше одного:
     // -  если есть конструктор по умолчанию (без параметров), то возвращается пустой список
     // -  если все конструкторы с параметрами, то возвращаются все эти конструкторы
-    static List<Constructor<?>> injectionConstructors(Class<?> beanClass) {
+    List<Constructor<?>> injectionConstructors(Class<?> beanClass) {
         Constructor<?>[] constructors = beanClass.getDeclaredConstructors();
 
         List<Constructor<?>> annotated = Arrays.stream(constructors)
-                .filter(EdgeResolver::isInjectionPoint)
+                .filter(this::isInjectionPoint)
                 .toList();
         if (!annotated.isEmpty()) {
             return annotated;
@@ -169,9 +181,9 @@ public class EdgeResolver {
         return hasNoArgConstructor ? List.of() : List.of(constructors);
     }
 
-    private static boolean isInjectionPoint(AnnotatedElement element) {
+    boolean isInjectionPoint(AnnotatedElement element) {
         MergedAnnotations annotations = MergedAnnotations.from(element);
-        return INJECTION_ANNOTATIONS.stream().anyMatch(annotations::isPresent);
+        return injectionAnnotations.stream().anyMatch(annotations::isPresent);
     }
 
     // насколько тип точки внедрения подходит к классу зависимости
