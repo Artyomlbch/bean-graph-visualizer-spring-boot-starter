@@ -28,10 +28,8 @@ import java.util.Set;
 import java.util.TreeSet;
 import java.util.function.IntFunction;
 
-// Сведения о классе бина, которые видны через рефлексию.
-// Типы записываются с дженериками, подставленными относительно класса бина:
-// у OwnerRepository extends CrudRepository<Owner, Integer> интерфейс будет
-// CrudRepository<Owner, Integer>, а не просто CrudRepository
+// Сведения о классе бина, которые видны через рефлексию
+// Типы записываются с дженериками, подставленными относительно класса бина
 final class ClassFeatureReader {
 
     private ClassFeatureReader() {
@@ -74,7 +72,7 @@ final class ClassFeatureReader {
         return ClassKind.CLASS;
     }
 
-    // Modifier.toString пишет слова в порядке, принятом в Java: public static final
+    // Modifier.toString пишет слова в порядке public static final
     static List<String> modifiers(int flags) {
         String text = Modifier.toString(flags);
         return text.isEmpty() ? List.of() : List.of(text.split(" "));
@@ -100,9 +98,6 @@ final class ClassFeatureReader {
         return List.copyOf(result);
     }
 
-    // все мета-аннотации по цепочке: для @RestController это @Controller, @Component,
-    // @Indexed и @ResponseBody. Обход в ширину, seen защищает от циклов
-    // (аннотации могут помечать друг друга)
     static List<String> metaAnnotations(Class<? extends Annotation> annotationType) {
         Set<String> meta = new TreeSet<>();
         Set<Class<?>> seen = new HashSet<>();
@@ -152,7 +147,7 @@ final class ClassFeatureReader {
         return result;
     }
 
-    // цепочка родителей от ближнего, без Object
+    // цепочка родителей (extends)
     static List<String> superclasses(Class<?> type) {
         List<String> result = new ArrayList<>();
         ResolvableType current = ResolvableType.forClass(type).getSuperType();
@@ -163,7 +158,7 @@ final class ClassFeatureReader {
         return List.copyOf(result);
     }
 
-    // все интерфейсы: свои, родителей и родительских интерфейсов
+    // все интерфейсы (свои, родителей и родительских интерфейсов)
     static List<String> interfaces(Class<?> type) {
         Set<String> result = new TreeSet<>();
         Deque<ResolvableType> queue = new ArrayDeque<>();
@@ -183,7 +178,7 @@ final class ClassFeatureReader {
         return List.copyOf(result);
     }
 
-    // поля самого класса без static и без синтетических (this$0 у внутренних классов)
+    // поля самого класса без static
     static List<FieldInfo> fields(Class<?> type) {
         List<FieldInfo> result = new ArrayList<>();
         for (Field field : type.getDeclaredFields()) {
@@ -215,7 +210,7 @@ final class ClassFeatureReader {
         return List.copyOf(result);
     }
 
-    // методы самого класса без унаследованных; синтетические (лямбды) и мосты пропускаются
+    // методы самого класса без унаследованных
     static List<MethodInfo> methods(Class<?> type) {
         List<MethodInfo> result = new ArrayList<>();
         for (Method method : type.getDeclaredMethods()) {

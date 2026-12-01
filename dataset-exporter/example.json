@@ -1,0 +1,388 @@
+{
+  "formatVersion": 1,
+  "exporterVersion": "0.1.0",
+  "project": {
+    "name": "legacy-app",
+    "source": "https://example.org/legacy-app.git",
+    "commit": "abc123",
+    "springBootVersion": "2.7.18",
+    "springVersion": "5.3.31",
+    "javaVersion": "17.0.21",
+    "applicationPackages": ["org.artyomlbch.beangraphvisualizer.exporter.testapp"],
+    "exportedAt": "2026-11-23T12:00:00Z"
+  },
+  "context": {
+    "id": "application",
+    "parentId": null,
+    "displayName": "org.springframework.context.annotation.AnnotationConfigApplicationContext@7a138fc5",
+    "activeProfiles": []
+  },
+  "beans": [
+    {
+      "id": "auditTrail",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.AuditTrail",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "COMPONENT_SCAN",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.stereotype.Component",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [],
+      "reflectionError": null
+    },
+    {
+      "id": "clockConfig",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.ClockConfig",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "COMPONENT_SCAN",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "CGLIB",
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "clock",
+          "modifiers": [],
+          "returnType": "java.time.Clock",
+          "parameters": [],
+          "annotations": ["org.springframework.context.annotation.Bean"]
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "customerController",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerController",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "COMPONENT_SCAN",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONTROLLER",
+        "source": "ANNOTATION",
+        "via": "org.springframework.stereotype.Controller"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.stereotype.Controller",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [
+        {
+          "name": "customerService",
+          "type": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerService",
+          "modifiers": ["private", "final"],
+          "annotations": []
+        }
+      ],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [
+            {
+              "type": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerService",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [],
+      "reflectionError": null
+    },
+    {
+      "id": "customerRepository",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerRepository",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.keyvalue.repository.support.KeyValueRepositoryFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": {
+        "stereotype": "REPOSITORY",
+        "source": "SPRING_DATA",
+        "via": "org.springframework.data.repository.CrudRepository"
+      },
+      "annotations": [],
+      "hierarchyAnnotations": ["org.springframework.data.repository.NoRepositoryBean", "org.springframework.stereotype.Indexed"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.repository.CrudRepository<org.artyomlbch.beangraphvisualizer.exporter.testapp.Customer, java.lang.String>", "org.springframework.data.repository.Repository<org.artyomlbch.beangraphvisualizer.exporter.testapp.Customer, java.lang.String>"],
+      "fields": [],
+      "constructors": [],
+      "methods": [],
+      "reflectionError": null
+    },
+    {
+      "id": "customerService",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerService",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "COMPONENT_SCAN",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "SERVICE",
+        "source": "ANNOTATION",
+        "via": "org.springframework.stereotype.Service"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.stereotype.Service",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [
+        {
+          "name": "auditTrail",
+          "type": "org.artyomlbch.beangraphvisualizer.exporter.testapp.AuditTrail",
+          "modifiers": ["private"],
+          "annotations": []
+        },
+        {
+          "name": "customerRepository",
+          "type": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerRepository",
+          "modifiers": ["private"],
+          "annotations": ["javax.inject.Inject"]
+        }
+      ],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "setAuditTrail",
+          "modifiers": ["public"],
+          "returnType": "void",
+          "parameters": [
+            {
+              "type": "org.artyomlbch.beangraphvisualizer.exporter.testapp.AuditTrail",
+              "annotations": []
+            }
+          ],
+          "annotations": ["javax.annotation.Resource"]
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "legacyApplication",
+      "className": "org.artyomlbch.beangraphvisualizer.exporter.testapp.LegacyApplication",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "CGLIB",
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.SpringBootApplication"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "meta": ["org.springframework.boot.SpringBootConfiguration", "org.springframework.boot.autoconfigure.AutoConfigurationPackage", "org.springframework.boot.autoconfigure.EnableAutoConfiguration", "org.springframework.context.annotation.ComponentScan", "org.springframework.context.annotation.Configuration", "org.springframework.context.annotation.Import", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.data.map.repository.config.EnableMapRepositories",
+          "meta": ["org.springframework.context.annotation.Import", "org.springframework.data.keyvalue.repository.config.QueryCreatorType"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [],
+      "reflectionError": null
+    },
+    {
+      "id": "mapKeyValueTemplate",
+      "className": "org.springframework.data.keyvalue.core.KeyValueTemplate",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "SUPPORT",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.DisposableBean", "org.springframework.context.ApplicationEventPublisherAware", "org.springframework.data.keyvalue.core.KeyValueOperations"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "propertySourcesPlaceholderConfigurer",
+      "className": "org.springframework.context.support.PropertySourcesPlaceholderConfigurer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration",
+        "name": "propertySourcesPlaceholderConfigurer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.beans.factory.config.PlaceholderConfigurerSupport", "org.springframework.beans.factory.config.PropertyResourceConfigurer", "org.springframework.core.io.support.PropertiesLoaderSupport"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.BeanNameAware", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.context.EnvironmentAware", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "customerController",
+      "to": "customerService",
+      "kind": "INJECTION",
+      "injectionType": "CONSTRUCTOR",
+      "declaredType": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerService"
+    },
+    {
+      "from": "customerRepository",
+      "to": "mapKeyValueTemplate",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "customerService",
+      "to": "auditTrail",
+      "kind": "INJECTION",
+      "injectionType": "SETTER",
+      "declaredType": "org.artyomlbch.beangraphvisualizer.exporter.testapp.AuditTrail"
+    },
+    {
+      "from": "customerService",
+      "to": "customerRepository",
+      "kind": "INJECTION",
+      "injectionType": "FIELD",
+      "declaredType": "org.artyomlbch.beangraphvisualizer.exporter.testapp.CustomerRepository"
+    }
+  ]
+}

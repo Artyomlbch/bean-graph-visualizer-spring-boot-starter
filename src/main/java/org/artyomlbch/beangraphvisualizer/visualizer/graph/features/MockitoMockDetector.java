@@ -5,10 +5,6 @@ import org.jspecify.annotations.Nullable;
 
 import java.lang.reflect.Method;
 
-// Заглушки Mockito, через Mockito.mockingDetails(bean). Этот вызов есть во всех версиях
-// с 1.9.5. Mockito вызывается через рефлексию, поэтому стартеру и выгрузчику
-// он не нужен для компиляции. По имени класса заглушку не узнать: Mockito 5 по умолчанию
-// меняет байткод самого класса, а не создает наследника
 public final class MockitoMockDetector implements MockDetector {
 
     private final Method mockingDetails;
@@ -20,8 +16,7 @@ public final class MockitoMockDetector implements MockDetector {
 
     private MockitoMockDetector(Method mockingDetails) throws NoSuchMethodException {
         this.mockingDetails = mockingDetails;
-        // методы берутся у публичного интерфейса MockingDetails, а не у внутреннего класса,
-        // который его реализует
+        // методы берутся у публичного интерфейса MockingDetails
         Class<?> details = mockingDetails.getReturnType();
         this.isMock = details.getMethod("isMock");
         this.isSpy = details.getMethod("isSpy");

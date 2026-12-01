@@ -1,0 +1,25 @@
+// Gradle init script: подключает jar выгрузчика к тестам любого Gradle-проекта,
+// не меняя его build.gradle. Запуск: ./gradlew test --init-script exporter.init.gradle
+// Путь к jar берется из переменной BEAN_GRAPH_EXPORTER_JAR
+def exporterJar = System.getenv('BEAN_GRAPH_EXPORTER_JAR')
+if (!exporterJar) {
+    throw new GradleException('BEAN_GRAPH_EXPORTER_JAR is not set')
+}
+
+allprojects {
+    plugins.withId('java') {
+        // testRuntimeOnly появился в Gradle 3.4, в старых проектах есть только testRuntime
+        def configuration = project.configurations.findByName('testRuntimeOnly')
+                ?: project.configurations.findByName('testRuntime')
+        project.dependencies.add(configuration.name, project.files(exporterJar))
+
+        project.tasks.withType(Test) {
+            // упавший тест не останавливает сборку: контексты, которые успели подняться, уже выгружены
+            ignoreFailures = true
+            // переменные выгрузчика не входят во входы задачи, поэтому без этого Gradle
+            // мог бы посчитать тесты выполненными и не запустить их
+            outputs.upToDateWhen { false }
+            outputs.cacheIf { false }
+        }
+    }
+}
