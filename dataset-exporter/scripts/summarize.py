@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-# Сводка по выгруженному датасету: сколько контекстов у проекта, какой из них самый полный,
-# сколько в нем бинов приложения, меток каждого стереотипа и бинов без метки.
-# Только стандартная библиотека Python.
-#
-#   python3 summarize.py [dataset-dir]
-
 import json
 import sys
 from collections import Counter
