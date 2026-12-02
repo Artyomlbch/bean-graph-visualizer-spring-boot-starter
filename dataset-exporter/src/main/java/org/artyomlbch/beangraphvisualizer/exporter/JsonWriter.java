@@ -9,11 +9,7 @@ import java.util.Collection;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-
-// Минимальный JSON без библиотек. Jackson в выгрузчик не взять: в чужом проекте может не быть
-// Jackson или быть другая его версия, а jar выгрузчика лежит в одном classpath с проектом.
-// Записи (record) пишутся объектами по их компонентам в порядке объявления, enum - именем.
-// Массивы из строк и чисел пишутся в одну строку, остальное с отступами: так файл можно читать глазами
+и
 final class JsonWriter {
 
     private static final String INDENT = "  ";

@@ -60,8 +60,6 @@ final class DatasetExporter {
     // возвращает путь записанного файла
     Path export(ApplicationContext context) throws IOException {
         DatasetFile file = build(context);
-        // имя файла - хеш бинов и связей: тесты разных классов часто поднимают одинаковые
-        // контексты, и одинаковые выгрузки просто перезаписывают один файл
         String fingerprint = fingerprint(file);
         return writeAtomically(settings.outputDir().resolve(fingerprint + ".json"), JsonWriter.write(file));
     }
@@ -106,14 +104,13 @@ final class DatasetExporter {
                 edge.declaredType());
     }
 
-    // версия из манифеста jar, ее пишет сборка. Вне jar (в тестах выгрузчика) ее нет
+    // версия из манифеста jar
     static String exporterVersion() {
         String version = DatasetExporter.class.getPackage().getImplementationVersion();
         return (version != null) ? version : "dev";
     }
 
-    // считается только по бинам и связям: время выгрузки и адрес контекста в displayName
-    // меняются при каждом запуске
+    // считается только по бинам и связям
     static String fingerprint(DatasetFile file) {
         String content = withoutGeneratedIndexes(
                 JsonWriter.write(List.of(file.project().applicationPackages(), file.beans(), file.edges())));
@@ -125,17 +122,12 @@ final class DatasetExporter {
         }
     }
 
-    // Spring нумерует сгенерированные имена бинов: jpa.named-queries#0, #1, #2. Номера раздаются
-    // в порядке регистрации, а он между запусками плавает, поэтому для хеша номер отбрасывается.
-    // В самом файле имена остаются настоящими
+    // Spring нумерует сгенерированные имена бинов по типу org.example.bean#0, #1, #2
+    // для фингерпринта нужно отбрасывать эти индексы
     static String withoutGeneratedIndexes(String json) {
         return GENERATED_INDEX.matcher(json).replaceAll("#\"");
     }
 
-    // сначала во временный файл, потом переименование: тесты одного проекта могут идти
-    // в нескольких JVM, и никто не должен прочитать недописанный файл
-    // имя временного файла уникально для процесса и вызова. Files.createTempFile не подходит:
-    // он создает файл с правами 600, и их унаследовал бы итоговый файл
     private static Path writeAtomically(Path target, String content) throws IOException {
         Files.createDirectories(target.getParent());
         Path temp = target.resolveSibling("." + target.getFileName() + "." + ProcessHandle.current().pid()

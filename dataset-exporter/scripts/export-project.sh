@@ -1,29 +1,5 @@
 #!/usr/bin/env bash
-# Выгружает датасет одного проекта: клонирует репозиторий, запускает его тесты
-# с выгрузчиком в classpath и складывает JSON по контекстам.
-#
-#   export-project.sh <name> <git-url> [commit] [java]
-#
-# java - версия JDK для проекта (17, 21, 25). Путь берется из переменной JDK_<версия>,
-# например JDK_17=/opt/jdk17. Без нее используется текущая java.
-# Проекты на Spring Boot 2 надежнее всего идут на 17, Boot 3 и 4 тоже требуют минимум 17
-#
-# Результат в $DATASET_DIR/<name>/:
-#   contexts/*.json    по файлу на каждый поднятый контекст Spring
-#   contexts/errors/   ошибки выгрузчика, если были
-#   build.log          вывод сборки
-#   run.json           как прошел запуск
-#
-# Переменные:
-#   EXPORTER_JAR    jar выгрузчика (по умолчанию из ../build/libs)
-#   WORK_DIR        куда клонировать проекты (./work)
-#   DATASET_DIR     куда класть датасет (./dataset)
-#   BUILD_TOOL      gradle или maven, если в проекте есть оба
-#   EXPORT_TIMEOUT  ограничение на сборку в секундах (1800)
-#   MAVEN_CMD, GRADLE_CMD  чем собирать вместо ./mvnw и ./gradlew проекта,
-#                   если обертка сломана или слишком старая для нужной Java
-#
-# Тесты чужого проекта - это чужой код, поэтому запускать лучше в Docker (см. README.md)
+
 set -euo pipefail
 
 if [[ $# -lt 2 ]]; then
@@ -35,7 +11,6 @@ NAME=$1
 URL=$2
 COMMIT=${3:-}
 JAVA_VERSION=${4:-}
-# прочерк вместо коммита, когда нужно указать только java
 [[ "$COMMIT" == "-" ]] && COMMIT=
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
@@ -53,19 +28,21 @@ if [[ -n "$JAVA_VERSION" ]]; then
     export PATH="$JAVA_HOME/bin:$PATH"
 fi
 
-# timeout есть в Linux, но не в macOS
 TIMEOUT=()
 if command -v timeout > /dev/null; then
     TIMEOUT=(timeout "$EXPORT_TIMEOUT")
 fi
 
+# находим относительный путь, если он не задан
 if [[ -z "${EXPORTER_JAR:-}" ]]; then
     EXPORTER_JAR=$(ls "$SCRIPT_DIR"/../build/libs/bean-graph-dataset-exporter-*.jar 2>/dev/null | head -n 1 || true)
 fi
+# если jar нет
 if [[ -z "${EXPORTER_JAR:-}" || ! -f "$EXPORTER_JAR" ]]; then
     echo "exporter jar not found, build it with ./gradlew :dataset-exporter:jar or set EXPORTER_JAR" >&2
     exit 2
 fi
+# превращаем в абсолютный путь
 EXPORTER_JAR=$(cd "$(dirname "$EXPORTER_JAR")" && pwd)/$(basename "$EXPORTER_JAR")
 
 PROJECT_DIR="$WORK_DIR/$NAME"
@@ -79,7 +56,6 @@ if [[ -n "$COMMIT" ]]; then
 fi
 COMMIT_SHA=$(git -C "$PROJECT_DIR" rev-parse HEAD)
 
-# старая выгрузка того же проекта удаляется целиком, иначе в датасете смешаются коммиты
 rm -rf "$OUT_DIR"
 mkdir -p "$OUT_DIR/contexts"
 
@@ -106,13 +82,14 @@ fi
 cd "$PROJECT_DIR"
 START=$(date +%s)
 set +e
+
 if [[ "$TOOL" == gradle ]]; then
     GRADLE=${GRADLE_CMD:-gradle}
     if [[ -z "${GRADLE_CMD:-}" && -f ./gradlew ]]; then
         chmod +x ./gradlew
         GRADLE=./gradlew
     fi
-    # --continue: упавший модуль не мешает тестам остальных
+
     ${TIMEOUT[@]+"${TIMEOUT[@]}"} "$GRADLE" test --init-script "$SCRIPT_DIR/exporter.init.gradle" \
         --continue --no-daemon --console=plain > "$OUT_DIR/build.log" 2>&1
     EXIT_CODE=$?
@@ -122,7 +99,7 @@ else
         chmod +x ./mvnw
         MVN=./mvnw
     fi
-    # проверки стиля и покрытия к выгрузке отношения не имеют и только роняют сборку
+
     ${TIMEOUT[@]+"${TIMEOUT[@]}"} "$MVN" -B test -fae \
         -Dmaven.test.additionalClasspath="$EXPORTER_JAR" \
         -Dmaven.test.failure.ignore=true \

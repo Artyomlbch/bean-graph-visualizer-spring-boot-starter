@@ -1,6 +1,2 @@
-# <name> <git-url> [commit] [java]
-# Без коммита берется текущее состояние ветки по умолчанию, точный коммит пишется в run.json.
-# java - версия JDK (путь из переменной JDK_<версия>), прочерк вместо коммита - любой коммит
 spring-petclinic https://github.com/spring-projects/spring-petclinic.git - 17
-# последняя версия petclinic на Spring Boot 2.7
 spring-petclinic-boot2 https://github.com/spring-projects/spring-petclinic.git 9ecdc11 17

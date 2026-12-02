@@ -1,6 +1,3 @@
-# Окружение для выгрузки: тесты чужих проектов - чужой код, поэтому они идут в контейнере.
-# Внутри три JDK: Gradle-проекты сами выбирают нужный через toolchains,
-# для Maven-проектов версия указывается в projects.txt
 FROM eclipse-temurin:17-jdk AS jdk17
 FROM eclipse-temurin:21-jdk AS jdk21
 FROM eclipse-temurin:25-jdk
