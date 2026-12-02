@@ -2,8 +2,8 @@ HELP.md
 .gradle
 docs/
 build/
-./work/
-./dataset/
+/work/
+/dataset/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
