@@ -33,7 +33,7 @@ if command -v timeout > /dev/null; then
     TIMEOUT=(timeout "$EXPORT_TIMEOUT")
 fi
 
-# находим относительный путь, если он не задан
+# находим относительный путь, если он не заданг
 if [[ -z "${EXPORTER_JAR:-}" ]]; then
     EXPORTER_JAR=$(ls "$SCRIPT_DIR"/../build/libs/bean-graph-dataset-exporter-*.jar 2>/dev/null | head -n 1 || true)
 fi

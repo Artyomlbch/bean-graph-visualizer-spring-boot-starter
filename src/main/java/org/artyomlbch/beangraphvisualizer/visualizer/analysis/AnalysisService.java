@@ -18,7 +18,7 @@ import java.util.List;
 // считаются при первом запросе и запоминаются
 public class AnalysisService {
 
-    // граф и посчитанный по нему отчет хранятся вместе, чтобы их нельзя было прочитать отдельно
+    // граф и посчитанный по нему отчет
     private record CachedReport(BeanGraph graph, CycleReport report, ArchitectureReport architecture) {
     }
 

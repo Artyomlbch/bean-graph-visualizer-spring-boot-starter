@@ -30,6 +30,7 @@ public final class TooManyDependenciesRule implements ArchitectureRule {
         Map<BeanNode, List<BeanEdge>> bySource = RuleSupport.groupBy(RuleSupport.injections(graph), BeanEdge::source,
                 edge -> RuleSupport.isApplicationBean(edge.source())
                         && edge.source().stereotype() != Stereotype.CONFIGURATION);
+
         bySource.forEach((bean, edges) -> {
             long count = RuleSupport.distinct(edges, BeanEdge::target);
             if (count > limit) {
@@ -37,6 +38,7 @@ public final class TooManyDependenciesRule implements ArchitectureRule {
                         Map.of("count", count, "limit", limit)));
             }
         });
+
         return findings;
     }
 }

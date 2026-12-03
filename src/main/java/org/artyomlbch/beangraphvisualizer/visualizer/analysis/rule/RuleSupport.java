@@ -21,12 +21,14 @@ final class RuleSupport {
         return !Boolean.TRUE.equals(node.isSystem());
     }
 
+    // ребра только с типом внедрения injection
     static List<BeanEdge> injections(BeanGraph graph) {
         return graph.getEdges().stream()
                 .filter(edge -> edge.kind() == EdgeKind.INJECTION)
                 .toList();
     }
 
+    // фильтр ребер по условию, затем группировка по одному из концов
     static Map<BeanNode, List<BeanEdge>> groupBy(List<BeanEdge> edges, Function<BeanEdge, BeanNode> key,
                                                  Predicate<BeanEdge> filter) {
         return edges.stream()
