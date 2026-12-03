@@ -94,11 +94,20 @@
             <summary>
                 <h2 id="analysisTitle" data-i18n="analysis.title">Analysis</h2>
                 <!-- Итог поиска циклов виден и в свёрнутой панели -->
-                <span class="analysis-badge" id="cycleBadge" hidden></span>
+                <span class="analysis-badges">
+                    <span class="analysis-badge" id="cycleBadge" hidden></span>
+                    <span class="analysis-badge" id="findingsBadge" hidden></span>
+                </span>
             </summary>
 
             <div class="panel-body">
+                <label class="toggle">
+                    <input type="checkbox" id="showFindingMarks" checked>
+                    <span class="toggle-track" aria-hidden="true"></span>
+                    <span data-i18n="findings.showMarks">Findings on the graph</span>
+                </label>
                 <div id="cycleResults" aria-live="polite"></div>
+                <div id="findingResults" aria-live="polite"></div>
             </div>
         </details>
 
@@ -127,6 +136,11 @@
                     </svg>
                     <span data-i18n="legend.declared">Declared in, @DependsOn</span>
                 </li>
+            </ul>
+            <ul class="legend-list">
+                <li><span class="mark-sample" data-severity="VIOLATION">!</span><span data-i18n="severity.VIOLATION">Violation</span></li>
+                <li><span class="mark-sample" data-severity="WARNING">!</span><span data-i18n="severity.WARNING">Warning</span></li>
+                <li><span class="mark-sample" data-severity="INFO">i</span><span data-i18n="severity.INFO">Note</span></li>
             </ul>
         </section>
     </aside>

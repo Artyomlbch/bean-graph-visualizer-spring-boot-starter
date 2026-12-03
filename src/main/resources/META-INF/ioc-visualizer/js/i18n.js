@@ -56,6 +56,8 @@ const IocI18n = (() => {
             'count.beans': { one: '{count} bean', other: '{count} beans' },
             'count.links': { one: '{count} link', other: '{count} links' },
             'count.cycles': { one: '{count} cycle', other: '{count} cycles' },
+            'count.findings': { one: '{count} finding', other: '{count} findings' },
+            'count.fields': { one: '{count} field', other: '{count} fields' },
 
             'stereotype.CONTROLLER': 'Controller',
             'stereotype.SERVICE': 'Service',
@@ -94,6 +96,43 @@ const IocI18n = (() => {
             'cycles.andMore': '{names} and {count} more',
             'cycles.hidden': 'hidden by filters',
             'cycles.shown': '{shown} of {total} shown',
+
+            'findings.loading': 'Checking the architecture…',
+            'findings.failed': 'Findings not loaded: the server returned HTTP {status}.',
+            'findings.none': 'No findings',
+            'findings.noneFound': 'No architecture findings.',
+            'findings.showMarks': 'Findings on the graph',
+            'findings.title': 'Findings',
+            'findings.overLimit': '{count}, limit {limit}',
+            'severity.VIOLATION': 'Violation',
+            'severity.WARNING': 'Warning',
+            'severity.INFO': 'Note',
+            'rule.layer-violation': 'Layer violations',
+            'rule.prototype-in-singleton': 'Prototype inside a singleton',
+            'rule.too-many-dependencies': 'Too many dependencies',
+            'rule.field-injection': 'Field injection',
+            'rule.too-many-dependents': 'Used by many beans',
+            'pattern.CONTROLLER_INJECTED': 'controller injected',
+            'pattern.REPOSITORY_TO_SERVICE': 'repository → service',
+            'pattern.CONTROLLER_TO_REPOSITORY': 'skips the service',
+            'pattern.REPOSITORY_TO_REPOSITORY': 'repository → repository',
+            'finding.layer.CONTROLLER_INJECTED': '{source} injects the controller {target}. Controllers are entry points and shouldn’t be injected: move the shared logic into a service.',
+            'finding.layer.REPOSITORY_TO_SERVICE': 'Repository {source} depends on service {target}: the lower layer knows about the upper one. Usually the service calls the repository, not the other way round.',
+            'finding.layer.CONTROLLER_TO_REPOSITORY': 'Controller {source} uses repository {target} directly, skipping the service layer. Business logic and transactions end up in the controller.',
+            'finding.layer.REPOSITORY_TO_REPOSITORY': 'Repository {source} depends on repository {target}. Sometimes that’s fine, but often the logic that combines them belongs in a service.',
+            'finding.too-many-dependencies': {
+                one: 'Depends on {count} bean, the limit is {limit}. A bean with this many dependencies probably does several jobs: consider splitting it.',
+                other: 'Depends on {count} beans, the limit is {limit}. A bean with this many dependencies probably does several jobs: consider splitting it.'
+            },
+            'finding.too-many-dependents': {
+                one: '{count} bean depends on it, the limit is {limit}. Any change here affects it.',
+                other: '{count} beans depend on it, the limit is {limit}. Any change here affects all of them.'
+            },
+            'finding.field-injection': {
+                one: 'Gets {count} dependency through a field. Constructor injection makes dependencies final, visible and easy to replace in tests.',
+                other: 'Gets {count} dependencies through fields. Constructor injection makes dependencies final, visible and easy to replace in tests.'
+            },
+            'finding.prototype-in-singleton': 'Singleton {source} gets the prototype bean {target} once, when it is created, and keeps using that single instance, so {target} no longer behaves like a prototype. Inject ObjectProvider<{type}> and call getObject() to get a new instance each time.',
 
             'scheme.status': 'Module cycle: {beans}, {links}',
             'scheme.declaredIn': 'its @Bean method is declared in {module}',
@@ -154,6 +193,8 @@ const IocI18n = (() => {
             'count.beans': { one: '{count} бин', few: '{count} бина', many: '{count} бинов', other: '{count} бина' },
             'count.links': { one: '{count} связь', few: '{count} связи', many: '{count} связей', other: '{count} связи' },
             'count.cycles': { one: '{count} цикл', few: '{count} цикла', many: '{count} циклов', other: '{count} цикла' },
+            'count.findings': { one: '{count} замечание', few: '{count} замечания', many: '{count} замечаний', other: '{count} замечания' },
+            'count.fields': { one: '{count} поле', few: '{count} поля', many: '{count} полей', other: '{count} поля' },
 
             'stereotype.CONTROLLER': 'Контроллер',
             'stereotype.SERVICE': 'Сервис',
@@ -192,6 +233,49 @@ const IocI18n = (() => {
             'cycles.andMore': '{names} и ещё {count}',
             'cycles.hidden': 'скрыто фильтрами',
             'cycles.shown': 'показано {shown} из {total}',
+
+            'findings.loading': 'Проверка архитектуры…',
+            'findings.failed': 'Замечания не загружены: сервер вернул HTTP {status}.',
+            'findings.none': 'Замечаний нет',
+            'findings.noneFound': 'Замечаний по архитектуре нет.',
+            'findings.showMarks': 'Замечания на графе',
+            'findings.title': 'Замечания',
+            'findings.overLimit': '{count} при пороге {limit}',
+            'severity.VIOLATION': 'Нарушение',
+            'severity.WARNING': 'Предупреждение',
+            'severity.INFO': 'Замечание',
+            'rule.layer-violation': 'Нарушения слоёв',
+            'rule.prototype-in-singleton': 'Prototype внутри singleton',
+            'rule.too-many-dependencies': 'Много зависимостей',
+            'rule.field-injection': 'Внедрение через поля',
+            'rule.too-many-dependents': 'Используется многими бинами',
+            'pattern.CONTROLLER_INJECTED': 'внедрён контроллер',
+            'pattern.REPOSITORY_TO_SERVICE': 'репозиторий → сервис',
+            'pattern.CONTROLLER_TO_REPOSITORY': 'мимо сервиса',
+            'pattern.REPOSITORY_TO_REPOSITORY': 'репозиторий → репозиторий',
+            'finding.layer.CONTROLLER_INJECTED': '{source} внедряет контроллер {target}. Контроллер — точка входа, его не внедряют: общую логику стоит вынести в сервис.',
+            'finding.layer.REPOSITORY_TO_SERVICE': 'Репозиторий {source} зависит от сервиса {target}: нижний слой знает о верхнем. Обычно сервис вызывает репозиторий, а не наоборот.',
+            'finding.layer.CONTROLLER_TO_REPOSITORY': 'Контроллер {source} обращается к репозиторию {target} напрямую, минуя сервис. Бизнес-логика и транзакции оказываются в контроллере.',
+            'finding.layer.REPOSITORY_TO_REPOSITORY': 'Репозиторий {source} зависит от репозитория {target}. Иногда это оправдано, но часто логика, которая их объединяет, должна быть в сервисе.',
+            'finding.too-many-dependencies': {
+                one: 'Зависит от {count} бина при пороге {limit}. Скорее всего, бин делает несколько разных вещей: стоит подумать, не разделить ли его.',
+                few: 'Зависит от {count} бинов при пороге {limit}. Скорее всего, бин делает несколько разных вещей: стоит подумать, не разделить ли его.',
+                many: 'Зависит от {count} бинов при пороге {limit}. Скорее всего, бин делает несколько разных вещей: стоит подумать, не разделить ли его.',
+                other: 'Зависит от {count} бинов при пороге {limit}. Скорее всего, бин делает несколько разных вещей: стоит подумать, не разделить ли его.'
+            },
+            'finding.too-many-dependents': {
+                one: 'От него зависит {count} бин при пороге {limit}. Любое изменение в нём затронет их все.',
+                few: 'От него зависят {count} бина при пороге {limit}. Любое изменение в нём затронет их все.',
+                many: 'От него зависят {count} бинов при пороге {limit}. Любое изменение в нём затронет их все.',
+                other: 'От него зависят {count} бина при пороге {limit}. Любое изменение в нём затронет их все.'
+            },
+            'finding.field-injection': {
+                one: 'Получает {count} зависимость через поле. Внедрение через конструктор делает зависимости неизменяемыми, заметными и простыми для подмены в тестах.',
+                few: 'Получает {count} зависимости через поля. Внедрение через конструктор делает зависимости неизменяемыми, заметными и простыми для подмены в тестах.',
+                many: 'Получает {count} зависимостей через поля. Внедрение через конструктор делает зависимости неизменяемыми, заметными и простыми для подмены в тестах.',
+                other: 'Получает {count} зависимости через поля. Внедрение через конструктор делает зависимости неизменяемыми, заметными и простыми для подмены в тестах.'
+            },
+            'finding.prototype-in-singleton': 'Singleton {source} получает prototype-бин {target} один раз, при создании, и дальше работает с этим одним экземпляром, поэтому {target} перестаёт вести себя как prototype. Внедрите ObjectProvider<{type}> и вызывайте getObject(), чтобы каждый раз получать новый экземпляр.',
 
             'scheme.status': 'Цикл модулей: {beans}, {links}',
             'scheme.declaredIn': 'его @Bean-метод объявлен в {module}',

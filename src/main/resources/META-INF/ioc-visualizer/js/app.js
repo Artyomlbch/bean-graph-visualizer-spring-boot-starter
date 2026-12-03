@@ -1,5 +1,6 @@
 const API_URL = '../api/ioc-visualizer/graph';
 const CYCLES_URL = '../api/ioc-visualizer/analysis/cycles';
+const ARCHITECTURE_URL = '../api/ioc-visualizer/analysis/architecture';
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -23,6 +24,14 @@ const LABEL_COLOR = '#5B6877';
 // Рёбра найденного цикла. Красный нигде больше не используется, поэтому всегда значит «цикл»
 const CYCLE_COLOR = '#C8322A';
 const EDGE_WIDTH = 1.2;
+const SEVERITIES = ['VIOLATION', 'WARNING', 'INFO'];
+const SEVERITY_STYLE = {
+    VIOLATION: { fill: '#D9480F', glyph: '#FFFFFF', line: '#D9480F', glow: 'rgba(217, 72, 15, 0.55)' },
+    WARNING:   { fill: '#F0B429', glyph: '#4A3300', line: '#C98A00', glow: 'rgba(240, 180, 41, 0.65)' },
+    INFO:      { fill: '#2F6FB0', glyph: '#FFFFFF', line: '#2F6FB0', glow: null }
+};
+const RULE_ORDER = ['layer-violation', 'prototype-in-singleton', 'too-many-dependencies', 'field-injection',
+    'too-many-dependents'];
 const UI_FONT = '"Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Arial, sans-serif';
 const CODE_FONT = '"Cascadia Mono", "JetBrains Mono", Consolas, "SFMono-Regular", Menlo, monospace';
 
@@ -41,6 +50,9 @@ const cycleTargets = new Map();
 let graphSummary = '';
 // Граф хотя бы раз загружен: до этого метки видимости циклов не считаются
 let graphLoaded = false;
+let architectureFindings = [];
+const findingsByBean = new Map();
+const markedBeans = new Map();
 
 const byId = (id) => document.getElementById(id);
 
@@ -53,6 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bindEvents();
     loadGraphData();
     loadCycles();
+    loadFindings();
 });
 
 function initNetwork() {
@@ -84,6 +97,7 @@ function initNetwork() {
     network.on('beforeDrawing', drawGrid);
     // облака модулей на схеме модульного цикла (module-focus.js)
     network.on('beforeDrawing', drawModuleClouds);
+    network.on('afterDrawing', drawFindingMarks);
 
     network.on('selectNode', (params) => selectBean(params.nodes[0], { focus: false }));
     network.on('deselectNode', (params) => {
@@ -292,6 +306,7 @@ function toVisNode(bean) {
         borderWidthSelected: 2.5,
         // Служебные бины Spring и библиотек обведены пунктиром
         shapeProperties: { borderRadius: 4, borderDashes: bean.isSystem ? [4, 3] : false },
+        shadow: findingShadow(bean.id),
         meta: bean
     };
 }
@@ -432,12 +447,13 @@ function closeDetails() {
 // стоять в двух облаках, и тогда у каждой копии свой id
 function showNodeDetails(bean, nodeId = bean.id) {
     const info = byId('node-info');
-    info.replaceChildren(
+    info.replaceChildren(...[
         el('h2', 'bean-id', bean.id),
         classLine(bean.fullClassName),
         chips(bean),
+        findingSection(bean.id),
         linkSection(nodeId)
-    );
+    ].filter(Boolean));
 
     const panel = byId('details-panel');
     panel.classList.add('is-open');
@@ -599,7 +615,7 @@ function showCycleBadge(count) {
 
 function renderCycles(report) {
     clearCycleHighlight();
-    cycleTargets.clear();
+    [...cycleTargets.keys()].filter(key => !key.startsWith('finding-')).forEach(key => cycleTargets.delete(key));
 
     const moduleCycles = report.moduleCycles || [];
     const beanCycles = report.beanCycles || [];
@@ -702,7 +718,7 @@ function cycleTarget(edges, beans = []) {
 // showVisibility — показывать у кнопки, сколько бинов цикла видно при текущих фильтрах.
 // Нужно только у самих циклов: у связей внутри модульного цикла справа уже стоит число рёбер
 // moduleCycle — у кнопки самого модульного цикла: по клику открывается его схема
-function cycleButton(key, label, target, title, { showVisibility = false, moduleCycle = null } = {}) {
+function cycleButton(key, label, target, title, { showVisibility = false, moduleCycle = null, color = null } = {}) {
     const button = el('button', 'cycle-button');
     button.type = 'button';
     button.title = title;
@@ -715,7 +731,7 @@ function cycleButton(key, label, target, title, { showVisibility = false, module
         button.append(visibility);
     }
     button.addEventListener('click', () => toggleCycle(key));
-    cycleTargets.set(key, { target, button, visibility, moduleCycle });
+    cycleTargets.set(key, { target, button, visibility, moduleCycle, color });
     return button;
 }
 
@@ -773,7 +789,7 @@ function applyActiveCycle({ fit }) {
     const linkSet = new Set(links);
     const edgeIds = new Set(edgesDataSet.get({ filter: edge => linkSet.has(linkKey(edge.from, edge.to, edge.kind)) })
         .map(edge => edge.id));
-    highlight(new Set(visible), edgeIds, CYCLE_COLOR);
+    highlight(new Set(visible), edgeIds, entry.color || CYCLE_COLOR);
 
     if (fit && visible.length > 0) {
         network.fit({ nodes: visible, animation: reduceMotion ? false : { duration: 500, easingFunction: 'easeInOutQuad' } });
@@ -797,6 +813,202 @@ function clearCycleHighlight() {
         return;
     }
     resetHighlight();
+}
+
+async function loadFindings() {
+    const results = byId('findingResults');
+    results.replaceChildren(el('p', 'cycle-note', t('findings.loading')));
+
+    try {
+        const response = await fetch(ARCHITECTURE_URL);
+        if (!response.ok) {
+            results.replaceChildren(el('p', 'cycle-note', t('findings.failed', { status: response.status })));
+            return;
+        }
+        const report = await response.json();
+        setFindings(report.findings || []);
+        renderFindings();
+        showFindingsBadge();
+    } catch (error) {
+        results.replaceChildren(el('p', 'cycle-note', t('error.unreachable')));
+    }
+}
+
+function setFindings(findings) {
+    architectureFindings = findings;
+    findingsByBean.clear();
+    markedBeans.clear();
+    findings.forEach(finding => {
+        finding.beans.forEach(id => addTo(findingsByBean, id, finding));
+        addTo(markedBeans, finding.beans[0], finding);
+    });
+    refreshFindingMarks();
+}
+
+function addTo(map, key, value) {
+    if (!map.has(key)) map.set(key, []);
+    map.get(key).push(value);
+}
+
+function worstSeverity(findings) {
+    return SEVERITIES.find(severity => findings.some(finding => finding.severity === severity)) || null;
+}
+
+function showFindingMarks() {
+    return byId('showFindingMarks').checked;
+}
+
+function findingShadow(beanId) {
+    const findings = showFindingMarks() ? markedBeans.get(beanId) : null;
+    const glow = findings ? SEVERITY_STYLE[worstSeverity(findings)].glow : null;
+    return glow ? { enabled: true, color: glow, size: 16, x: 0, y: 0 } : { enabled: false };
+}
+
+function refreshFindingMarks() {
+    nodesDataSet.update(nodesDataSet.get().map(node => ({
+        id: node.id,
+        shadow: findingShadow(node.meta ? node.meta.id : node.id)
+    })));
+    if (network) network.redraw();
+}
+
+function drawFindingMarks(ctx) {
+    if (!showFindingMarks() || markedBeans.size === 0) return;
+    const scale = network.getScale();
+    const radius = Math.min(7 / scale, 18);
+    nodesDataSet.get().forEach(node => {
+        const findings = node.meta ? markedBeans.get(node.meta.id) : null;
+        if (!findings) return;
+        const severity = worstSeverity(findings);
+        const style = SEVERITY_STYLE[severity];
+        const box = network.getBoundingBox(node.id);
+        if (!box) return;
+        const glyph = findings.length > 1 ? String(findings.length) : (severity === 'INFO' ? 'i' : '!');
+
+        ctx.save();
+        ctx.globalAlpha = node.opacity === undefined ? 1 : node.opacity;
+        ctx.beginPath();
+        ctx.arc(box.right, box.top, radius, 0, 2 * Math.PI);
+        ctx.fillStyle = style.fill;
+        ctx.fill();
+        ctx.lineWidth = Math.min(1.5 / scale, 4);
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.stroke();
+        ctx.fillStyle = style.glyph;
+        ctx.font = '700 ' + (radius * 1.25) + 'px ' + UI_FONT;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(glyph, box.right, box.top + radius * 0.08);
+        ctx.restore();
+    });
+}
+
+function showFindingsBadge() {
+    const badge = byId('findingsBadge');
+    const count = architectureFindings.length;
+    badge.textContent = count > 0 ? t('count.findings', { count }) : t('findings.none');
+    const worst = worstSeverity(architectureFindings);
+    if (worst) {
+        badge.dataset.severity = worst;
+    } else {
+        delete badge.dataset.severity;
+    }
+    badge.hidden = false;
+}
+
+function renderFindings() {
+    [...cycleTargets.keys()].filter(key => key.startsWith('finding-')).forEach(key => cycleTargets.delete(key));
+    const results = byId('findingResults');
+
+    if (architectureFindings.length === 0) {
+        results.replaceChildren(el('p', 'cycle-note', t('findings.noneFound')));
+        return;
+    }
+
+    const present = [...new Set(architectureFindings.map(finding => finding.rule))];
+    const rules = [...RULE_ORDER.filter(rule => present.includes(rule)),
+        ...present.filter(rule => !RULE_ORDER.includes(rule))];
+    results.replaceChildren(...rules.map(rule => cycleGroup(ruleTitle(rule),
+        architectureFindings.filter(finding => finding.rule === rule).map(findingItem))));
+    updateCycleVisibility();
+}
+
+function findingItem(finding) {
+    const index = architectureFindings.indexOf(finding);
+    const [source, target] = finding.beans;
+    const button = cycleButton('finding-' + index, source, cycleTarget(finding.edges, finding.beans),
+        findingMessage(finding), { showVisibility: true, color: SEVERITY_STYLE[finding.severity].line });
+    const label = button.querySelector('.cycle-label');
+    label.prepend(severityDot(finding.severity));
+    const note = findingNote(finding);
+    if (target) {
+        label.append(el('span', 'finding-line', '→ ' + target));
+        if (note) label.append(el('span', 'finding-line finding-note', note));
+    } else if (note) {
+        button.insertBefore(el('span', 'cycle-count', note), button.querySelector('.cycle-visibility'));
+    }
+
+    const item = el('li');
+    item.append(button);
+    return item;
+}
+
+function severityDot(severity) {
+    const dot = el('span', 'severity-dot');
+    dot.dataset.severity = severity;
+    dot.title = t('severity.' + severity);
+    return dot;
+}
+
+function ruleTitle(rule) {
+    return ('rule.' + rule) in IocI18n.dictionaries.en ? t('rule.' + rule) : rule;
+}
+
+function findingNote(finding) {
+    const details = finding.details || {};
+    switch (finding.rule) {
+        case 'too-many-dependencies':
+        case 'too-many-dependents':
+            return t('findings.overLimit', { count: details.count, limit: details.limit });
+        case 'field-injection':
+            return t('count.fields', { count: details.count });
+        case 'layer-violation':
+            return t('pattern.' + details.pattern);
+        default:
+            return '';
+    }
+}
+
+function findingMessage(finding) {
+    const details = finding.details || {};
+    const [source, target] = finding.beans;
+    const params = { ...details, source, target };
+    if (finding.rule === 'layer-violation') {
+        return t('finding.layer.' + details.pattern, params);
+    }
+    if (finding.rule === 'prototype-in-singleton') {
+        const edge = finding.edges[0];
+        params.type = edge && edge.target.fullClassName ? simpleClassName(edge.target.fullClassName) : target;
+    }
+    const key = 'finding.' + finding.rule;
+    return key in IocI18n.dictionaries.en ? t(key, params) : finding.rule;
+}
+
+function findingSection(beanId) {
+    const findings = findingsByBean.get(beanId);
+    if (!findings || findings.length === 0) return null;
+
+    const section = el('section', 'bean-findings');
+    const list = el('ul', 'finding-list');
+    findings.forEach(finding => {
+        const head = el('p', 'finding-head');
+        head.append(severityDot(finding.severity), el('span', null, ruleTitle(finding.rule)));
+        const item = el('li');
+        item.append(head, el('p', 'finding-text', findingMessage(finding)));
+        list.append(item);
+    });
+    section.append(el('h3', null, t('findings.title')), list);
+    return section;
 }
 
 // Поиск. Бин ищется по полному имени (id) и по короткому: у бинов Spring имя часто полное
@@ -1211,6 +1423,7 @@ function bindEvents() {
         byId(id).addEventListener('change', loadGraphData));
     // Служебные связи уже загружены, переключатель только показывает или прячет их
     byId('filterServiceLinks').addEventListener('change', toggleServiceLinks);
+    byId('showFindingMarks').addEventListener('change', refreshFindingMarks);
 
     const packageInput = byId('filterPackage');
     packageInput.addEventListener('input', onPackageInput);

@@ -1,8 +1,15 @@
 package org.artyomlbch.beangraphvisualizer.visualizer;
 
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.AnalysisProperties;
 import org.artyomlbch.beangraphvisualizer.visualizer.analysis.AnalysisService;
 import org.artyomlbch.beangraphvisualizer.visualizer.analysis.cycle.BeanCycleFinder;
 import org.artyomlbch.beangraphvisualizer.visualizer.analysis.cycle.ModuleCycleFinder;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.ArchitectureRule;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.FieldInjectionRule;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.LayerViolationRule;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.PrototypeInSingletonRule;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.TooManyDependenciesRule;
+import org.artyomlbch.beangraphvisualizer.visualizer.analysis.rule.TooManyDependentsRule;
 import org.artyomlbch.beangraphvisualizer.visualizer.filter.FilterPipelineFactory;
 import org.artyomlbch.beangraphvisualizer.visualizer.filter.GraphService;
 import org.artyomlbch.beangraphvisualizer.visualizer.graph.build.ApplicationPackages;
@@ -25,6 +32,7 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -34,6 +42,7 @@ import java.util.List;
 @AutoConfiguration
 @ConditionalOnWebApplication(type = ConditionalOnWebApplication.Type.SERVLET)
 @ConditionalOnProperty(prefix = "ioc-visualizer", name = "enabled", havingValue = "true")
+@EnableConfigurationProperties(AnalysisProperties.class)
 public class IocVisualizerAutoConfiguration {
 
     @Bean
@@ -112,10 +121,40 @@ public class IocVisualizerAutoConfiguration {
     }
 
     @Bean
+    TooManyDependenciesRule iocVisualizerTooManyDependenciesRule(AnalysisProperties properties) {
+        return new TooManyDependenciesRule(properties.maxDependencies());
+    }
+
+    @Bean
+    TooManyDependentsRule iocVisualizerTooManyDependentsRule(AnalysisProperties properties) {
+        return new TooManyDependentsRule(properties.maxDependents());
+    }
+
+    @Bean
+    LayerViolationRule iocVisualizerLayerViolationRule() {
+        return new LayerViolationRule();
+    }
+
+    @Bean
+    FieldInjectionRule iocVisualizerFieldInjectionRule() {
+        return new FieldInjectionRule();
+    }
+
+    @Bean
+    PrototypeInSingletonRule iocVisualizerPrototypeInSingletonRule() {
+        return new PrototypeInSingletonRule();
+    }
+
+    @Bean
     AnalysisService iocVisualizerAnalysisService(GraphRepository graphRepository,
                                                  BeanCycleFinder beanCycleFinder,
-                                                 ModuleCycleFinder moduleCycleFinder) {
-        return new AnalysisService(graphRepository, beanCycleFinder, moduleCycleFinder);
+                                                 ModuleCycleFinder moduleCycleFinder,
+                                                 List<ArchitectureRule> rules,
+                                                 AnalysisProperties properties) {
+        List<ArchitectureRule> enabled = rules.stream()
+                .filter(rule -> !properties.disabledRules().contains(rule.id()))
+                .toList();
+        return new AnalysisService(graphRepository, beanCycleFinder, moduleCycleFinder, enabled);
     }
 
     @Bean

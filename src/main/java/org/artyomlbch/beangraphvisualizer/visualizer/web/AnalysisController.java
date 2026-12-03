@@ -26,4 +26,12 @@ public class AnalysisController {
                 .contentType(mediaType)
                 .body(serializerService.serialize(analysisService.findCycles(), format));
     }
+
+    @GetMapping("/api/ioc-visualizer/analysis/architecture")
+    public ResponseEntity<String> getArchitecture(@RequestParam(defaultValue = "json") String format) {
+        MediaType mediaType = serializerService.mediaType(format);
+        return ResponseEntity.ok()
+                .contentType(mediaType)
+                .body(serializerService.serialize(analysisService.checkArchitecture(), format));
+    }
 }

@@ -33,6 +33,12 @@
     --cycle: #C8322A;
     --cycle-fill: #FBEAE8;
     --cycle-text: #8A1F19;
+    --violation: #D9480F;
+    --violation-text: #8A2E09;
+    --warning: #F0B429;
+    --warning-text: #6B4A00;
+    --info: #2F6FB0;
+    --info-text: #1D4673;
 
     --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
     --font-code: "Cascadia Mono", "JetBrains Mono", Consolas, "SFMono-Regular", Menlo, monospace;
@@ -916,4 +922,108 @@ div.vis-tooltip {
     *::after {
         transition: none !important;
     }
+}
+
+.analysis-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+    margin-left: auto;
+}
+
+.analysis-badge {
+    white-space: nowrap;
+}
+
+.finding-line {
+    display: block;
+    padding-left: 14px;
+}
+
+.finding-note {
+    font: 11px var(--font-ui);
+    color: var(--faint);
+}
+
+.analysis-badge[data-severity="VIOLATION"] {
+    color: var(--violation-text);
+    border-color: var(--violation);
+}
+
+.analysis-badge[data-severity="WARNING"] {
+    color: var(--warning-text);
+    border-color: var(--warning);
+}
+
+.analysis-badge[data-severity="INFO"] {
+    color: var(--info-text);
+    border-color: var(--info);
+}
+
+.severity-dot {
+    display: inline-block;
+    flex: none;
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    border-radius: 50%;
+    vertical-align: 1px;
+}
+
+.severity-dot[data-severity="VIOLATION"] { background: var(--violation); }
+.severity-dot[data-severity="WARNING"] { background: var(--warning); }
+.severity-dot[data-severity="INFO"] { background: var(--info); }
+
+.mark-sample {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 14px;
+    height: 14px;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    color: #FFFFFF;
+    border-radius: 50%;
+}
+
+.mark-sample[data-severity="VIOLATION"] { background: var(--violation); }
+.mark-sample[data-severity="WARNING"] { background: var(--warning); color: #4A3300; }
+.mark-sample[data-severity="INFO"] { background: var(--info); }
+
+.bean-findings {
+    margin: 14px 0 16px;
+}
+
+.bean-findings h3 {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.finding-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.finding-list > li + li {
+    margin-top: 10px;
+}
+
+.finding-head {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.finding-text {
+    margin: 2px 0 0 14px;
+    font-size: 13px;
+    color: var(--muted);
 }
