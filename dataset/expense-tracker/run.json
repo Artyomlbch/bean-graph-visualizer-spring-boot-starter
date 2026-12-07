@@ -1,0 +1,11 @@
+{
+  "name": "expense-tracker",
+  "source": "https://github.com/amannizar/expense-tracker.git",
+  "commit": "80e6a2d8b015b86b7c343c878bba636c9fe8a27d",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 17,
+  "contexts": 6,
+  "errors": 0
+}

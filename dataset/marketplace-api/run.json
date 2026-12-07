@@ -1,0 +1,11 @@
+{
+  "name": "marketplace-api",
+  "source": "https://github.com/luktw/marketplace-api.git",
+  "commit": "5f6dab048a35cf15025b501ba609ae0feb71d891",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 31,
+  "contexts": 4,
+  "errors": 0
+}

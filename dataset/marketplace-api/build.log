@@ -1,0 +1,87 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources UP-TO-DATE
+> Task :testClasses UP-TO-DATE
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:28:40.887+05:00  INFO 46788 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists customers cascade 
+Hibernate: 
+    drop table if exists geolocation cascade 
+Hibernate: 
+    drop table if exists leads_closed cascade 
+Hibernate: 
+    drop table if exists leads_qualified cascade 
+Hibernate: 
+    drop table if exists order_items cascade 
+Hibernate: 
+    drop table if exists order_payments cascade 
+Hibernate: 
+    drop table if exists order_reviews cascade 
+Hibernate: 
+    drop table if exists orders cascade 
+Hibernate: 
+    drop table if exists product_category_name_translation cascade 
+Hibernate: 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists sellers cascade 
+2026-12-06T19:28:41.219+05:00  INFO 46788 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T19:28:41.220+05:00  INFO 46788 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-06T19:28:41.227+05:00  INFO 46788 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists customers cascade 
+Hibernate: 
+    drop table if exists geolocation cascade 
+Hibernate: 
+    drop table if exists leads_closed cascade 
+Hibernate: 
+    drop table if exists leads_qualified cascade 
+Hibernate: 
+    drop table if exists order_items cascade 
+Hibernate: 
+    drop table if exists order_payments cascade 
+Hibernate: 
+    drop table if exists order_reviews cascade 
+Hibernate: 
+    drop table if exists orders cascade 
+Hibernate: 
+    drop table if exists product_category_name_translation cascade 
+Hibernate: 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists sellers cascade 
+2026-12-06T19:28:41.229+05:00  INFO 46788 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-06T19:28:41.230+05:00  INFO 46788 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-06T19:28:41.232+05:00  INFO 46788 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists customers cascade 
+Hibernate: 
+    drop table if exists geolocation cascade 
+Hibernate: 
+    drop table if exists leads_closed cascade 
+Hibernate: 
+    drop table if exists leads_qualified cascade 
+Hibernate: 
+    drop table if exists order_items cascade 
+Hibernate: 
+    drop table if exists order_payments cascade 
+Hibernate: 
+    drop table if exists order_reviews cascade 
+Hibernate: 
+    drop table if exists orders cascade 
+Hibernate: 
+    drop table if exists product_category_name_translation cascade 
+Hibernate: 
+    drop table if exists products cascade 
+Hibernate: 
+    drop table if exists sellers cascade 
+> Task :test
+> Task :jacocoTestReport
+
+BUILD SUCCESSFUL in 30s
+6 actionable tasks: 2 executed, 4 up-to-date

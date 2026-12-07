@@ -1,0 +1,11 @@
+{
+  "name": "simple-springboot-crud",
+  "source": "https://github.com/jeonck/simple-springboot-crud.git",
+  "commit": "4ba36e8cb0f516936125675bafe584f07f36473c",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 11,
+  "contexts": 3,
+  "errors": 0
+}

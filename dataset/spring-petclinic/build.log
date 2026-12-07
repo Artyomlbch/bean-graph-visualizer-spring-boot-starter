@@ -1,0 +1,59 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :cyclonedxDirectBom UP-TO-DATE
+> Task :cyclonedxBom UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :processTestAot UP-TO-DATE
+> Task :compileAotTestJava UP-TO-DATE
+> Task :processAotTestResources UP-TO-DATE
+> Task :aotTestClasses UP-TO-DATE
+
+> Task :test
+
+PostgresIntegrationTests > findAll() FAILED
+    java.lang.IllegalStateException at DefaultCacheAwareContextLoaderDelegate.java:195
+        Caused by: org.springframework.beans.factory.BeanCreationException at AbstractBeanFactory.java:335
+            Caused by: org.springframework.beans.factory.BeanCreationException at AbstractAutowireCapableBeanFactory.java:1828
+                Caused by: org.springframework.jdbc.datasource.init.UncategorizedScriptException at DatabasePopulatorUtils.java:67
+                    Caused by: org.springframework.jdbc.CannotGetJdbcConnectionException at DataSourceUtils.java:84
+                        Caused by: org.postgresql.util.PSQLException at ConnectionFactoryImpl.java:837
+
+PostgresIntegrationTests > ownerDetails() FAILED
+    java.lang.IllegalStateException at DefaultCacheAwareContextLoaderDelegate.java:157
+
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:21:59.247+05:00  INFO 41040 --- [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T19:21:59.352+05:00  INFO 41040 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-06T19:21:59.874+05:00  INFO 41040 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:21:59.879+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-06T19:21:59.889+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-06T19:21:59.899+05:00  INFO 41040 --- [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T19:22:00.066+05:00  INFO 41040 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-06T19:22:00.069+05:00  INFO 41040 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:22:00.069+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-06T19:22:00.071+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-12-06T19:22:00.077+05:00  INFO 41040 --- [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T19:22:00.217+05:00  INFO 41040 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-06T19:22:00.221+05:00  INFO 41040 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:22:00.223+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-06T19:22:00.225+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-12-06T19:22:00.246+05:00  INFO 41040 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:22:00.246+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-06T19:22:00.248+05:00  INFO 41040 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-12-06T19:22:00.249+05:00  INFO 41040 --- [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06T19:22:00.389+05:00  INFO 41040 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+
+> Task :test
+
+83 tests completed, 2 failed
+There were failing tests. See the report at: file:///C:/Users/Artyomlbch/Desktop/graph-workexport/spring-petclinic/build/reports/tests/test/index.html
+
+> Task :jacocoTestReport
+
+BUILD SUCCESSFUL in 1m 28s
+10 actionable tasks: 2 executed, 8 up-to-date

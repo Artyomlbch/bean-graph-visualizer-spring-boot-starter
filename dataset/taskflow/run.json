@@ -1,0 +1,11 @@
+{
+  "name": "taskflow",
+  "source": "https://github.com/suryaravula15/taskflow.git",
+  "commit": "fd4f7085ba13a653803c219c9e663f219fd15b7c",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 17,
+  "contexts": 1,
+  "errors": 0
+}

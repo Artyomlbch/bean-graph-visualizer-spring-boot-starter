@@ -1,0 +1,1964 @@
+{
+  "formatVersion": 1,
+  "exporterVersion": "0.1.0",
+  "project": {
+    "name": "book-review-testing",
+    "source": "https://github.com/NarzullaevObidjon/spring-boot-testing-demo.git",
+    "commit": "8d11f652981f4449d7b884ff74b8907d03dddbf1",
+    "springBootVersion": "4.0.3",
+    "springVersion": "7.0.5",
+    "javaVersion": "21.0.9",
+    "applicationPackages": ["jon.obid.testing"],
+    "exportedAt": "2026-12-06T14:28:59Z"
+  },
+  "context": {
+    "id": "application",
+    "parentId": null,
+    "displayName": "org.springframework.context.annotation.AnnotationConfigApplicationContext@2f0b5d79",
+    "activeProfiles": []
+  },
+  "beans": [
+    {
+      "id": "clientConvertersCustomizer",
+      "className": "org.springframework.boot.http.converter.autoconfigure.DefaultClientHttpMessageConvertersCustomizer",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+        "name": "clientConvertersCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "httpMessageConvertersRestClientCustomizer",
+      "className": "org.springframework.boot.restclient.autoconfigure.HttpMessageConvertersRestClientCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration$HttpMessageConvertersConfiguration",
+        "name": "httpMessageConvertersRestClientCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.restclient.RestClientCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jacksonJsonHttpMessageConvertersCustomizer",
+      "className": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConvertersCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConverterConfiguration",
+        "name": "jacksonJsonHttpMessageConvertersCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer", "org.springframework.boot.http.converter.autoconfigure.ServerHttpMessageConvertersCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jacksonJsonMapper",
+      "className": "tools.jackson.databind.json.JsonMapper",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+        "name": "jacksonJsonMapper"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": true,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["tools.jackson.databind.ObjectMapper"],
+      "interfaces": ["java.io.Serializable", "tools.jackson.core.TreeCodec", "tools.jackson.core.Versioned"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jacksonMixinModule",
+      "className": "org.springframework.boot.jackson.JacksonMixinModule",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration",
+        "name": "jacksonMixinModule"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["tools.jackson.databind.module.SimpleModule", "tools.jackson.databind.JacksonModule"],
+      "interfaces": ["java.io.Serializable", "tools.jackson.core.Versioned"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jacksonMixinModuleEntries",
+      "className": "org.springframework.boot.jackson.JacksonMixinModuleEntries",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration",
+        "name": "jacksonMixinModuleEntries"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jsonComponentModule",
+      "className": "org.springframework.boot.jackson.JacksonComponentModule",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+        "name": "jsonComponentModule"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["tools.jackson.databind.module.SimpleModule", "tools.jackson.databind.JacksonModule"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.InitializingBean", "tools.jackson.core.Versioned"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jsonMapperBuilder",
+      "className": "tools.jackson.databind.json.JsonMapper$Builder",
+      "classKind": "CLASS",
+      "modifiers": ["public", "static"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+        "name": "jsonMapperBuilder"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "prototype",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["tools.jackson.databind.cfg.MapperBuilder<tools.jackson.databind.json.JsonMapper, tools.jackson.databind.json.JsonMapper$Builder>"],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "mockRestServiceServer",
+      "className": "org.springframework.test.web.client.MockRestServiceServer",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+        "name": "mockRestServiceServer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "mockServerRestClientCustomizer",
+      "className": "org.springframework.boot.restclient.test.MockServerRestClientCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+        "name": "mockServerRestClientCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.restclient.RestClientCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "mockServerRestTemplateCustomizer",
+      "className": "org.springframework.boot.restclient.test.MockServerRestTemplateCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+        "name": "mockServerRestTemplateCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.restclient.RestTemplateCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "openLibraryRestTemplateApiClient",
+      "className": "jon.obid.testing.book.management.OpenLibraryRestTemplateApiClient",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "COMPONENT_SCAN",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.stereotype.Component",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [
+        {
+          "name": "restTemplate",
+          "type": "org.springframework.web.client.RestTemplate",
+          "modifiers": ["private", "final"],
+          "annotations": []
+        }
+      ],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [
+            {
+              "type": "org.springframework.web.client.RestTemplate",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "convertToBook",
+          "modifiers": ["private"],
+          "returnType": "jon.obid.testing.book.management.Book",
+          "parameters": [
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            },
+            {
+              "type": "tools.jackson.databind.JsonNode",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        },
+        {
+          "name": "fetchMetadataForBook",
+          "modifiers": ["public"],
+          "returnType": "jon.obid.testing.book.management.Book",
+          "parameters": [
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "openLibraryRestTemplateApiClientTest.RestTemplateConfig",
+      "className": "jon.obid.testing.book.management.OpenLibraryRestTemplateApiClientTest$RestTemplateConfig",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": true,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "CGLIB",
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.test.context.TestConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.test.context.TestConfiguration",
+          "meta": ["org.springframework.boot.test.context.TestComponent", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": [],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "restTemplate",
+          "modifiers": [],
+          "returnType": "org.springframework.web.client.RestTemplate",
+          "parameters": [
+            {
+              "type": "org.springframework.boot.restclient.RestTemplateBuilder",
+              "annotations": []
+            }
+          ],
+          "annotations": ["org.springframework.context.annotation.Bean"]
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.AutoConfigurationPackages",
+      "className": "org.springframework.boot.autoconfigure.AutoConfigurationPackages$BasePackages",
+      "classKind": "CLASS",
+      "modifiers": ["static", "final"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory",
+      "className": "org.springframework.core.type.classreading.CachingMetadataReaderFactory",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.boot.autoconfigure.SharedMetadataReaderFactoryContextInitializer$SharedMetadataReaderFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.core.type.classreading.AbstractMetadataReaderFactory"],
+      "interfaces": ["org.springframework.core.type.classreading.MetadataReaderFactory"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.internalConfigurationPropertiesBinder",
+      "className": "org.springframework.boot.context.properties.ConfigurationPropertiesBinder",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.boot.context.properties.ConfigurationPropertiesBinder$ConfigurationPropertiesBinderFactory",
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.BoundConfigurationProperties",
+      "className": "org.springframework.boot.context.properties.BoundConfigurationProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor",
+      "className": "org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.InitializingBean", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.context.ApplicationContextAware", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter",
+      "className": "org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter$$Lambda",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter",
+        "name": "byAnnotation"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+      "className": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Conditional",
+          "meta": []
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration",
+      "className": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["protected", "static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration",
+      "className": "org.springframework.boot.http.converter.autoconfigure.Jackson2HttpMessageConvertersConfiguration",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "java.lang.Deprecated",
+          "meta": []
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration",
+      "className": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConverterConfiguration",
+      "className": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConverterConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnProperty",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonMapperBuilderCustomizerConfiguration",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonMapperBuilderCustomizerConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration",
+      "className": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration$HttpMessageConvertersConfiguration",
+      "className": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration$HttpMessageConvertersConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+      "className": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Conditional",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+      "className": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBooleanProperty",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.test.context.ImportsContextCustomizer$ImportsCleanupPostProcessor",
+      "className": "org.springframework.boot.test.context.ImportsContextCustomizer$ImportsCleanupPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.core.annotation.Order",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.beans.factory.support.BeanDefinitionRegistryPostProcessor"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalAutowiredAnnotationProcessor",
+      "className": "org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.config.SmartInstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalCommonAnnotationProcessor",
+      "className": "org.springframework.context.annotation.CommonAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.DestructionAwareBeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalConfigurationAnnotationProcessor",
+      "className": "org.springframework.context.annotation.ConfigurationClassPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanClassLoaderAware", "org.springframework.beans.factory.aot.BeanFactoryInitializationAotProcessor", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.beans.factory.support.BeanDefinitionRegistryPostProcessor", "org.springframework.context.ApplicationStartupAware", "org.springframework.context.EnvironmentAware", "org.springframework.context.ResourceLoaderAware", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalPersistenceAnnotationProcessor",
+      "className": "org.springframework.orm.jpa.support.PersistenceAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.DestructionAwareBeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.event.internalEventListenerFactory",
+      "className": "org.springframework.context.event.DefaultEventListenerFactory",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.context.event.EventListenerFactory", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.event.internalEventListenerProcessor",
+      "className": "org.springframework.context.event.EventListenerMethodProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.SmartInitializingSingleton", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.context.ApplicationContextAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.test.context.support.internalDynamicPropertyRegistrarBeanInitializer",
+      "className": "org.springframework.test.context.support.DynamicPropertyRegistrarBeanInitializer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryInitializer<org.springframework.beans.factory.ListableBeanFactory>", "org.springframework.context.EnvironmentAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "problemDetailJsonMapperBuilderCustomizer",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration$ProblemDetailJsonMapperBuilderCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["static", "final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration",
+        "name": "problemDetailJsonMapperBuilderCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "restClientBuilder",
+      "className": "org.springframework.web.client.RestClient$Builder",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract", "static"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration",
+        "name": "restClientBuilder"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "prototype",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "restClientBuilderConfigurer",
+      "className": "org.springframework.boot.restclient.autoconfigure.RestClientBuilderConfigurer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration",
+        "name": "restClientBuilderConfigurer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "restTemplate",
+      "className": "org.springframework.web.client.RestTemplate",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "jon.obid.testing.book.management.OpenLibraryRestTemplateApiClientTest$RestTemplateConfig",
+        "name": "restTemplate"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.http.client.support.InterceptingHttpAccessor", "org.springframework.http.client.support.HttpAccessor"],
+      "interfaces": ["org.springframework.web.client.RestOperations"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "restTemplateBuilder",
+      "className": "org.springframework.boot.restclient.RestTemplateBuilder",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+        "name": "restTemplateBuilder"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": true,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "restTemplateBuilderConfigurer",
+      "className": "org.springframework.boot.restclient.autoconfigure.RestTemplateBuilderConfigurer",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+        "name": "restTemplateBuilderConfigurer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": true,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "serverConvertersCustomizer",
+      "className": "org.springframework.boot.http.converter.autoconfigure.DefaultServerHttpMessageConvertersCustomizer",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+        "name": "serverConvertersCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.http.converter.autoconfigure.ServerHttpMessageConvertersCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.http.converters-org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties",
+      "className": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.jackson-org.springframework.boot.jackson.autoconfigure.JacksonProperties",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "standardJsonMapperBuilderCustomizer",
+      "className": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonMapperBuilderCustomizerConfiguration$StandardJsonMapperBuilderCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["static", "final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonMapperBuilderCustomizerConfiguration",
+        "name": "standardJsonMapperBuilderCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$AbstractMapperBuilderCustomizer<tools.jackson.databind.json.JsonMapper$Builder>"],
+      "interfaces": ["org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "stringHttpMessageConvertersCustomizer",
+      "className": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConvertersCustomizer",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration",
+        "name": "stringHttpMessageConvertersCustomizer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.http.converter.autoconfigure.ClientHttpMessageConvertersCustomizer", "org.springframework.boot.http.converter.autoconfigure.ServerHttpMessageConvertersCustomizer"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "testingApplication",
+      "className": "jon.obid.testing.TestingApplication",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.SpringBootApplication"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "meta": ["org.springframework.boot.SpringBootConfiguration", "org.springframework.boot.autoconfigure.AutoConfigurationPackage", "org.springframework.boot.autoconfigure.EnableAutoConfiguration", "org.springframework.context.annotation.ComponentScan", "org.springframework.context.annotation.Configuration", "org.springframework.context.annotation.Import", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "main",
+          "modifiers": ["public", "static"],
+          "returnType": "void",
+          "parameters": [
+            {
+              "type": "java.lang.String[]",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "reflectionError": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "clientConvertersCustomizer",
+      "to": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "httpMessageConvertersRestClientCustomizer",
+      "to": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration$HttpMessageConvertersConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jacksonJsonHttpMessageConvertersCustomizer",
+      "to": "jacksonJsonMapper",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "tools.jackson.databind.json.JsonMapper"
+    },
+    {
+      "from": "jacksonJsonHttpMessageConvertersCustomizer",
+      "to": "org.springframework.boot.http.converter.autoconfigure.JacksonHttpMessageConvertersConfiguration$JacksonJsonHttpMessageConverterConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jacksonJsonMapper",
+      "to": "jsonMapperBuilder",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "tools.jackson.databind.json.JsonMapper$Builder"
+    },
+    {
+      "from": "jacksonJsonMapper",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jacksonMixinModule",
+      "to": "jacksonMixinModuleEntries",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jackson.JacksonMixinModuleEntries"
+    },
+    {
+      "from": "jacksonMixinModule",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jsonComponentModule",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jsonMapperBuilder",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jsonMapperBuilder",
+      "to": "problemDetailJsonMapperBuilderCustomizer",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer"
+    },
+    {
+      "from": "jsonMapperBuilder",
+      "to": "standardJsonMapperBuilderCustomizer",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jackson.autoconfigure.JsonMapperBuilderCustomizer"
+    },
+    {
+      "from": "mockRestServiceServer",
+      "to": "mockServerRestClientCustomizer",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.restclient.test.MockServerRestClientCustomizer"
+    },
+    {
+      "from": "mockRestServiceServer",
+      "to": "mockServerRestTemplateCustomizer",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.restclient.test.MockServerRestTemplateCustomizer"
+    },
+    {
+      "from": "mockRestServiceServer",
+      "to": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "mockServerRestClientCustomizer",
+      "to": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "mockServerRestTemplateCustomizer",
+      "to": "org.springframework.boot.restclient.test.autoconfigure.MockRestServiceServerAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "openLibraryRestTemplateApiClient",
+      "to": "restTemplate",
+      "kind": "INJECTION",
+      "injectionType": "CONSTRUCTOR",
+      "declaredType": "org.springframework.web.client.RestTemplate"
+    },
+    {
+      "from": "org.springframework.context.annotation.internalConfigurationAnnotationProcessor",
+      "to": "org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "problemDetailJsonMapperBuilderCustomizer",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "restClientBuilderConfigurer",
+      "to": "org.springframework.boot.restclient.autoconfigure.RestClientAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "restTemplate",
+      "to": "openLibraryRestTemplateApiClientTest.RestTemplateConfig",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "restTemplate",
+      "to": "restTemplateBuilder",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.restclient.RestTemplateBuilder"
+    },
+    {
+      "from": "restTemplateBuilder",
+      "to": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "restTemplateBuilder",
+      "to": "restTemplateBuilderConfigurer",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.restclient.autoconfigure.RestTemplateBuilderConfigurer"
+    },
+    {
+      "from": "restTemplateBuilderConfigurer",
+      "to": "org.springframework.boot.restclient.autoconfigure.RestTemplateAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "serverConvertersCustomizer",
+      "to": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "standardJsonMapperBuilderCustomizer",
+      "to": "org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonMapperBuilderCustomizerConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "standardJsonMapperBuilderCustomizer",
+      "to": "spring.jackson-org.springframework.boot.jackson.autoconfigure.JacksonProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jackson.autoconfigure.JacksonProperties"
+    },
+    {
+      "from": "stringHttpMessageConvertersCustomizer",
+      "to": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersAutoConfiguration$StringHttpMessageConverterConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "stringHttpMessageConvertersCustomizer",
+      "to": "spring.http.converters-org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.http.converter.autoconfigure.HttpMessageConvertersProperties"
+    }
+  ]
+}

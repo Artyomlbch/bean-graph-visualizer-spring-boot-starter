@@ -1,0 +1,11 @@
+{
+  "name": "task-manager",
+  "source": "https://github.com/dionisiusyose/task-manager.git",
+  "commit": "2d9fbfaea369885e8e9b4289d67de7053dd1b1d0",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 13,
+  "contexts": 1,
+  "errors": 0
+}

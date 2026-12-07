@@ -1,0 +1,11 @@
+{
+  "name": "realworld-1chz",
+  "source": "https://github.com/1chz/realworld-java21-springboot3.git",
+  "commit": "93e018e9a769dadae5a80b922d649bd7c79545cd",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 19,
+  "contexts": 1,
+  "errors": 0
+}

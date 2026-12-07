@@ -1,0 +1,115 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< com.mediconnect:mediconnect-booking >-----------------
+[INFO] Building mediconnect-booking 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mediconnect-booking ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ mediconnect-booking ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mediconnect-booking ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ mediconnect-booking ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ mediconnect-booking ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.mediconnect.mediconnectbooking.AppointmentAuthorizationTest
+19:23:03.670 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.mediconnect.mediconnectbooking.AppointmentAuthorizationTest]: AppointmentAuthorizationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:23:03.777 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.mediconnect.mediconnectbooking.MediconnectBookingApplication for test class com.mediconnect.mediconnectbooking.AppointmentAuthorizationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-06T19:23:04.202+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentAuthorizationTest       : Starting AppointmentAuthorizationTest using Java 17.0.12 with PID 28936 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\mediconnect-booking)
+2026-12-06T19:23:04.203+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentAuthorizationTest       : The following 1 profile is active: "test"
+2026-12-06T19:23:05.055+05:00  INFO 28936 --- [mediconnect-booking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:23:05.119+05:00  INFO 28936 --- [mediconnect-booking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 56 ms. Found 4 JPA repository interfaces.
+2026-12-06T19:23:05.731+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-06T19:23:05.744+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T19:23:05.744+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-12-06T19:23:05.847+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-06T19:23:05.848+05:00  INFO 28936 --- [mediconnect-booking] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1627 ms
+2026-12-06T19:23:06.134+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:23:06.233+05:00  INFO 28936 --- [mediconnect-booking] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-12-06T19:23:06.284+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:23:06.743+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:23:06.784+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:23:06.989+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:mediconnect user=SA
+2026-12-06T19:23:06.991+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:23:08.046+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:23:08.100+05:00  INFO 28936 --- [mediconnect-booking] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:23:08.495+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:23:09.069+05:00  WARN 28936 --- [mediconnect-booking] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-06T19:23:09.096+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-06T19:23:09.710+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 13953 (http) with context path '/'
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:23:10.248+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentAuthorizationTest       : Started AppointmentAuthorizationTest in 6.311 seconds (process running for 7.308)
+2026-12-06T19:23:10.437+05:00  INFO 28936 --- [mediconnect-booking] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T19:23:10.438+05:00  INFO 28936 --- [mediconnect-booking] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T19:23:10.439+05:00  INFO 28936 --- [mediconnect-booking] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.92 s -- in com.mediconnect.mediconnectbooking.AppointmentAuthorizationTest
+[INFO] Running com.mediconnect.mediconnectbooking.AppointmentServiceTest
+2026-12-06T19:23:14.427+05:00  INFO 28936 --- [mediconnect-booking] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.mediconnect.mediconnectbooking.AppointmentServiceTest]: AppointmentServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:23:14.428+05:00  INFO 28936 --- [mediconnect-booking] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.mediconnect.mediconnectbooking.MediconnectBookingApplication for test class com.mediconnect.mediconnectbooking.AppointmentServiceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-12-06T19:23:14.470+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentServiceTest             : Starting AppointmentServiceTest using Java 17.0.12 with PID 28936 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\mediconnect-booking)
+2026-12-06T19:23:14.470+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentServiceTest             : The following 1 profile is active: "test"
+2026-12-06T19:23:14.687+05:00  INFO 28936 --- [mediconnect-booking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:23:14.707+05:00  INFO 28936 --- [mediconnect-booking] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 4 JPA repository interfaces.
+2026-12-06T19:23:14.768+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:23:14.773+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:23:14.786+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:23:14.788+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-06T19:23:14.789+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:mediconnect user=SA
+2026-12-06T19:23:14.789+05:00  INFO 28936 --- [mediconnect-booking] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-06T19:23:14.862+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:23:14.871+05:00  INFO 28936 --- [mediconnect-booking] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:23:14.973+05:00  WARN 28936 --- [mediconnect-booking] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-06T19:23:14.978+05:00  INFO 28936 --- [mediconnect-booking] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-06T19:23:15.148+05:00  INFO 28936 --- [mediconnect-booking] [           main] c.m.m.AppointmentServiceTest             : Started AppointmentServiceTest in 0.711 seconds (process running for 12.207)
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.888 s -- in com.mediconnect.mediconnectbooking.AppointmentServiceTest
+[INFO] Running com.mediconnect.mediconnectbooking.AuthControllerTest
+2026-12-06T19:23:15.317+05:00  INFO 28936 --- [mediconnect-booking] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.mediconnect.mediconnectbooking.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:23:15.318+05:00  INFO 28936 --- [mediconnect-booking] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.mediconnect.mediconnectbooking.MediconnectBookingApplication for test class com.mediconnect.mediconnectbooking.AuthControllerTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.714 s -- in com.mediconnect.mediconnectbooking.AuthControllerTest
+[INFO] Running com.mediconnect.mediconnectbooking.MediconnectBookingApplicationTests
+2026-12-06T19:23:16.031+05:00  INFO 28936 --- [mediconnect-booking] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.mediconnect.mediconnectbooking.MediconnectBookingApplicationTests]: MediconnectBookingApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:23:16.033+05:00  INFO 28936 --- [mediconnect-booking] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.mediconnect.mediconnectbooking.MediconnectBookingApplication for test class com.mediconnect.mediconnectbooking.MediconnectBookingApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.mediconnect.mediconnectbooking.MediconnectBookingApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.331 s
+[INFO] Finished at: 2026-12-06T19:23:16+05:00
+[INFO] ------------------------------------------------------------------------

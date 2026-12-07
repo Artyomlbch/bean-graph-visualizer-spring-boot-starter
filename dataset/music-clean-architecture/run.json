@@ -1,0 +1,11 @@
+{
+  "name": "music-clean-architecture",
+  "source": "https://github.com/vkaelin/spring-boot-example.git",
+  "commit": "d043edaf136105032430036c738f2c1be84ac507",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 27,
+  "contexts": 0,
+  "errors": 0
+}

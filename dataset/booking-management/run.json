@@ -1,0 +1,11 @@
+{
+  "name": "booking-management",
+  "source": "https://github.com/Will-Barnard-WB/Booking-Management-System.git",
+  "commit": "ecda63e9331d2860a53c165a283bc1d1a018ac2d",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 18,
+  "contexts": 0,
+  "errors": 0
+}

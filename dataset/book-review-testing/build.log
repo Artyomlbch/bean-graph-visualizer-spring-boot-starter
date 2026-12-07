@@ -1,0 +1,278 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< jon.obid:testing >--------------------------
+[INFO] Building testing 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ testing ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ testing ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ testing ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ testing ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ testing ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running jon.obid.testing.book.management.BookControllerTest
+19:28:49.776 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [jon.obid.testing.book.management.BookControllerTest]: BookControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:28:49.915 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration jon.obid.testing.TestingApplication for test class jon.obid.testing.book.management.BookControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-12-06T19:28:50.340+05:00  INFO 47424 --- [           main] j.o.t.b.management.BookControllerTest    : Starting BookControllerTest using Java 21.0.9 with PID 47424 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\book-review-testing)
+2026-12-06T19:28:50.342+05:00  INFO 47424 --- [           main] j.o.t.b.management.BookControllerTest    : No active profile set, falling back to 1 default profile: "default"
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Artyomlbch\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-06T19:28:53.186+05:00  INFO 47424 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T19:28:53.186+05:00  INFO 47424 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T19:28:53.189+05:00  INFO 47424 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-12-06T19:28:53.467+05:00  INFO 47424 --- [           main] j.o.t.b.management.BookControllerTest    : Started BookControllerTest in 3.478 seconds (process running for 4.706)
+2026-12-06T19:28:53.564+05:00  WARN 47424 --- [           main] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/books' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/books
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = jon.obid.testing.book.management.BookController
+           Method = jon.obid.testing.book.management.BookController#getAvailableBooks()
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = []
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-12-06T19:28:53.800+05:00  WARN 47424 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.231 s -- in jon.obid.testing.book.management.BookControllerTest
+[INFO] Running jon.obid.testing.book.management.OpenLibraryApiClientTest
+2026-12-06T19:28:58.197+05:00  WARN 47424 --- [ctor-http-nio-8] r.netty.http.client.HttpClientConnect    : [0960fab8-2, L:/127.0.0.1:43951 - R:kubernetes.docker.internal/127.0.0.1:43950] The connection observed an error
+
+io.netty.handler.timeout.ReadTimeoutException
+
+2026-12-06T19:28:59.419+05:00  WARN 47424 --- [tor-http-nio-11] r.netty.http.client.HttpClientConnect    : [6bef5440-1, L:/127.0.0.1:43952 - R:kubernetes.docker.internal/127.0.0.1:43950] The connection observed an error
+
+io.netty.handler.timeout.ReadTimeoutException
+
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.612 s -- in jon.obid.testing.book.management.OpenLibraryApiClientTest
+[INFO] Running jon.obid.testing.book.management.OpenLibraryRestTemplateApiClientTest
+2026-12-06T19:28:59.459+05:00  INFO 47424 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration jon.obid.testing.TestingApplication for test class jon.obid.testing.book.management.OpenLibraryRestTemplateApiClientTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-12-06T19:28:59.507+05:00  INFO 47424 --- [           main] b.m.OpenLibraryRestTemplateApiClientTest : Starting OpenLibraryRestTemplateApiClientTest using Java 21.0.9 with PID 47424 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\book-review-testing)
+2026-12-06T19:28:59.507+05:00  INFO 47424 --- [           main] b.m.OpenLibraryRestTemplateApiClientTest : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:28:59.943+05:00  INFO 47424 --- [           main] b.m.OpenLibraryRestTemplateApiClientTest : Started OpenLibraryRestTemplateApiClientTest in 0.477 seconds (process running for 11.181)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.589 s -- in jon.obid.testing.book.management.OpenLibraryRestTemplateApiClientTest
+[INFO] Running jon.obid.testing.book.management.UserServiceRefactoredTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.176 s -- in jon.obid.testing.book.management.UserServiceRefactoredTest
+[INFO] Running jon.obid.testing.book.management.UserServiceTest
+Before mock: 2026-12-06T19:29:00.226350600
+Inside mock: 2020-01-01T12:00
+After mock: 2026-12-06T19:29:00.315390600
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.094 s -- in jon.obid.testing.book.management.UserServiceTest
+[INFO] Running jon.obid.testing.book.review.ReviewControllerTest
+2026-12-06T19:29:00.323+05:00  INFO 47424 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [jon.obid.testing.book.review.ReviewControllerTest]: ReviewControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:29:00.379+05:00  INFO 47424 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration jon.obid.testing.TestingApplication for test class jon.obid.testing.book.review.ReviewControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-12-06T19:29:00.422+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewControllerTest   : Starting ReviewControllerTest using Java 21.0.9 with PID 47424 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\book-review-testing)
+2026-12-06T19:29:00.423+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewControllerTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:29:00.854+05:00  INFO 47424 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T19:29:00.854+05:00  INFO 47424 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T19:29:00.856+05:00  INFO 47424 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-06T19:29:00.993+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewControllerTest   : Started ReviewControllerTest in 0.609 seconds (process running for 12.231)
+2026-12-06T19:29:01.015+05:00  WARN 47424 --- [           main] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/api/books/42/reviews' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-12-06T19:29:01.187+05:00  WARN 47424 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<java.lang.Void> jon.obid.testing.book.review.ReviewController.createBookReview(java.lang.String,jon.obid.testing.book.review.BookReviewRequest,org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken,org.springframework.web.util.UriComponentsBuilder) with 2 errors: [Field error in object 'bookReviewRequest' on field 'reviewTitle': rejected value [null]; codes [NotEmpty.bookReviewRequest.reviewTitle,NotEmpty.reviewTitle,NotEmpty.java.lang.String,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [bookReviewRequest.reviewTitle,reviewTitle]; arguments []; default message [reviewTitle]]; default message [must not be empty]] [Field error in object 'bookReviewRequest' on field 'rating': rejected value [-1]; codes [PositiveOrZero.bookReviewRequest.rating,PositiveOrZero.rating,PositiveOrZero.java.lang.Integer,PositiveOrZero]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [bookReviewRequest.rating,rating]; arguments []; default message [rating]]; default message [must be greater than or equal to 0]] ]
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/books/42/reviews
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"66"]
+             Body = {
+  "reviewContent": "I really like this book!",
+  "rating": -1
+}
+
+    Session Attrs = {}
+
+Handler:
+             Type = jon.obid.testing.book.review.ReviewController
+           Method = jon.obid.testing.book.review.ReviewController#createBookReview(String, BookReviewRequest, JwtAuthenticationToken, UriComponentsBuilder)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 400
+    Error message = Invalid request content.
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.990 s -- in jon.obid.testing.book.review.ReviewControllerTest
+2026-12-06T19:29:01.326+05:00  INFO 47424 --- [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 1.21.1
+2026-12-06T19:29:01.556+05:00  INFO 47424 --- [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-06T19:29:01.805+05:00  INFO 47424 --- [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-06T19:29:01.807+05:00  INFO 47424 --- [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-06T19:29:01.817+05:00  INFO 47424 --- [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.9.2
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15955 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-06T19:29:01.827+05:00  INFO 47424 --- [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-06T19:29:01.829+05:00  INFO 47424 --- [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+[INFO] Running jon.obid.testing.book.review.ReviewRepositoryNoInMemoryTest
+[WARNING] Tests run: 2, Failures: 0, Errors: 0, Skipped: 2, Time elapsed: 0.001 s -- in jon.obid.testing.book.review.ReviewRepositoryNoInMemoryTest
+[INFO] Running jon.obid.testing.book.review.ReviewRepositoryTest
+2026-12-06T19:29:07.303+05:00  INFO 47424 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [jon.obid.testing.book.review.ReviewRepositoryTest]: ReviewRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:29:07.336+05:00  INFO 47424 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration jon.obid.testing.TestingApplication for test class jon.obid.testing.book.review.ReviewRepositoryTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.3)
+
+2026-12-06T19:29:07.400+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewRepositoryTest   : Starting ReviewRepositoryTest using Java 21.0.9 with PID 47424 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\book-review-testing)
+2026-12-06T19:29:07.400+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewRepositoryTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:29:07.581+05:00  INFO 47424 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:29:07.638+05:00  INFO 47424 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 3 JPA repository interfaces.
+2026-12-06T19:29:07.821+05:00  INFO 47424 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:29:07.912+05:00  INFO 47424 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-12-06T19:29:08.252+05:00  INFO 47424 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:29:08.287+05:00  INFO 47424 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:29:08.553+05:00  INFO 47424 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.p6spy.engine.wrapper.ConnectionWrapper@6980c50b
+2026-12-06T19:29:08.554+05:00  INFO 47424 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:29:08.615+05:00  INFO 47424 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testing]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTING/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T19:29:09.388+05:00  INFO 47424 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists books cascade 
+Hibernate: drop table if exists reviews cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: create table books (id bigint generated by default as identity, pages bigint, author varchar(255), description varchar(255), genre varchar(255), isbn varchar(255), publisher varchar(255), thumbnail_url varchar(255), title varchar(255) not null, primary key (id), unique (isbn))
+Hibernate: create table reviews (rating integer not null, book_id bigint, created_at timestamp(6) not null, id bigint generated by default as identity, user_id bigint, content varchar(255) not null, title varchar(255) not null, primary key (id))
+Hibernate: create table users (created_at timestamp(6) not null, id bigint generated by default as identity, email varchar(255) not null, name varchar(255) not null, primary key (id))
+Hibernate: alter table if exists reviews add constraint FK6a9k6xvev80se5rreqvuqr7f9 foreign key (book_id) references books
+Hibernate: alter table if exists reviews add constraint FKcgy7qjc1r99dp117y9en6lxye foreign key (user_id) references users
+2026-12-06T19:29:09.440+05:00  INFO 47424 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:29:09.528+05:00  INFO 47424 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:29:09.789+05:00  INFO 47424 --- [           main] j.o.t.book.review.ReviewRepositoryTest   : Started ReviewRepositoryTest in 2.446 seconds (process running for 21.027)
+Hibernate: select count(*) from reviews r1_0
+Hibernate: insert into reviews (book_id,content,created_at,rating,title,user_id,id) values (?,?,?,?,?,?,default)
+Hibernate: select count(*) from reviews r1_0
+H2
+Hibernate: insert into reviews (book_id,content,created_at,rating,title,user_id,id) values (?,?,?,?,?,?,default)
+Review{id=2, title='Review 101', content='Duke', rating=5, createdAt=2026-12-06T19:29:10.246992200, book=null, user=null}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.955 s -- in jon.obid.testing.book.review.ReviewRepositoryTest
+[INFO] Running jon.obid.testing.book.review.ReviewServiceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.183 s -- in jon.obid.testing.book.review.ReviewServiceTest
+[INFO] Running jon.obid.testing.book.review.ReviewVerifierTest
+I was reading the book and I think the book is okay. I have read better books and I think I know what's good
+This book was shit I don't like it
+I was reading the book and I think the book is okay. I have read better books and I think I know what's good
+This book was shit I don't like it
+This book was shit I don't like it
+Testing a review
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.163 s -- in jon.obid.testing.book.review.ReviewVerifierTest
+[INFO] Running jon.obid.testing.BookReviewIntegrationTest
+[WARNING] Tests run: 12, Failures: 0, Errors: 0, Skipped: 12, Time elapsed: 0 s -- in jon.obid.testing.BookReviewIntegrationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 55, Failures: 0, Errors: 0, Skipped: 14
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  24.273 s
+[INFO] Finished at: 2026-12-06T19:29:11+05:00
+[INFO] ------------------------------------------------------------------------

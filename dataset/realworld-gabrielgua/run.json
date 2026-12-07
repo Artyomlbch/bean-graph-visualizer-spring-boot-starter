@@ -1,0 +1,11 @@
+{
+  "name": "realworld-gabrielgua",
+  "source": "https://github.com/gabrielgua/realworld-springboot.git",
+  "commit": "c95b69e617c84260aa9a489190a4475e8b0a8b90",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 8,
+  "contexts": 0,
+  "errors": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "realworld-native",
+  "source": "https://github.com/softwaremill/realworld-spring-boot-native.git",
+  "commit": "bf9a2d961abde66f24602926ec90f98ea10b754b",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 44,
+  "contexts": 1,
+  "errors": 0
+}

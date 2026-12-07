@@ -1,0 +1,1129 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24774 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------< com.example:librarymanagement >--------------------
+[INFO] Building librarymanagement 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24774 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-repo (https://nexus.flywaydb.org/repository/flyway/): No such host is known (nexus.flywaydb.org)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ librarymanagement ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 12 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ librarymanagement ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ librarymanagement ---
+[INFO] Copying 7 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ librarymanagement ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ librarymanagement ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.librarymanagement.ControllerIntegrationTests
+19:24:20.208 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.librarymanagement.ControllerIntegrationTests]: ControllerIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:24:20.321 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.librarymanagement.LibraryManagementApplication for test class com.example.librarymanagement.ControllerIntegrationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.1)
+
+2026-12-06T19:24:20.729+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.ControllerIntegrationTests         : Starting ControllerIntegrationTests using Java 21.0.9 with PID 38532 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\library-management-api)
+2026-12-06T19:24:20.730+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.ControllerIntegrationTests         : The following 1 profile is active: "test"
+2026-12-06T19:24:21.445+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:24:21.489+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 3 JPA repository interfaces.
+2026-12-06T19:24:22.383+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:24:22.600+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:library_test_db user=SA
+2026-12-06T19:24:22.603+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:24:22.662+05:00  INFO 38532 --- [Library Management System (Test)] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:library_test_db (H2 2.2)
+2026-12-06T19:24:22.670+05:00  WARN 38532 --- [Library Management System (Test)] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.2.224 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.220.
+2026-12-06T19:24:22.708+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-06T19:24:22.711+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.028s)
+2026-12-06T19:24:22.719+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-06T19:24:22.756+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-06T19:24:22.763+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create authors table"
+2026-12-06T19:24:22.788+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - create categories table"
+2026-12-06T19:24:22.799+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - create books table"
+2026-12-06T19:24:22.815+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "4 - insert sample authors"
+2026-12-06T19:24:22.822+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "5 - insert sample categories"
+2026-12-06T19:24:22.832+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "6 - insert sample books"
+2026-12-06T19:24:22.844+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "public", now at version v6 (execution time 00:00.032s)
+2026-12-06T19:24:22.950+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:24:23.062+05:00  INFO 38532 --- [Library Management System (Test)] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-12-06T19:24:23.110+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:24:23.520+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:24:23.581+05:00  WARN 38532 --- [Library Management System (Test)] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-06T19:24:24.711+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:24:24.713+05:00  INFO 38532 --- [Library Management System (Test)] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:24:25.150+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:24:26.486+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T19:24:26.486+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T19:24:26.489+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Artyomlbch\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.17\byte-buddy-agent-1.14.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-06T19:24:27.159+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.ControllerIntegrationTests         : Started ControllerIntegrationTests in 6.679 seconds (process running for 7.673)
+Hibernate: 
+    select
+        count(*) 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    delete 
+    from
+        categories 
+    where
+        id=?
+2026-12-06T19:24:27.434+05:00  WARN 38532 --- [Library Management System (Test)] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23503, SQLState: 23503
+2026-12-06T19:24:27.434+05:00 ERROR 38532 --- [Library Management System (Test)] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Referential integrity constraint violation: "fk_books_category: public.books FOREIGN KEY(category_id) REFERENCES public.categories(id) (CAST(1 AS BIGINT))"; SQL statement:
+delete from categories where id=? [23503-224]
+Hibernate: 
+    select
+        b1_0.title,
+        c1_0.name 
+    from
+        books b1_0 
+    join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id
+Hibernate: 
+    select
+        c1_0.name,
+        count(b1_0.id) 
+    from
+        books b1_0 
+    join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    group by
+        c1_0.name
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        b1_0.category_id,
+        b1_0.id,
+        b1_0.author_id,
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality,
+        b1_0.available_copies,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        b1_0.category_id=?
+Hibernate: 
+    select
+        count(*) 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    delete 
+    from
+        authors 
+    where
+        id=?
+2026-12-06T19:24:27.619+05:00  WARN 38532 --- [Library Management System (Test)] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23503, SQLState: 23503
+2026-12-06T19:24:27.619+05:00 ERROR 38532 --- [Library Management System (Test)] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Referential integrity constraint violation: "fk_books_author: public.books FOREIGN KEY(author_id) REFERENCES public.authors(id) (CAST(1 AS BIGINT))"; SQL statement:
+delete from authors where id=? [23503-224]
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.author_id,
+        b1_0.id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        c1_0.id,
+        c1_0.description,
+        c1_0.name,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        b1_0.author_id=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.628 s -- in com.example.librarymanagement.ControllerIntegrationTests
+[INFO] Running com.example.librarymanagement.LibraryManagementApplicationTests
+2026-12-06T19:24:27.669+05:00  INFO 38532 --- [Library Management System (Test)] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.librarymanagement.LibraryManagementApplicationTests]: LibraryManagementApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:24:27.671+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.librarymanagement.LibraryManagementApplication for test class com.example.librarymanagement.LibraryManagementApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.1)
+
+2026-12-06T19:24:27.705+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.LibraryManagementApplicationTests  : Starting LibraryManagementApplicationTests using Java 21.0.9 with PID 38532 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\library-management-api)
+2026-12-06T19:24:27.706+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.LibraryManagementApplicationTests  : The following 1 profile is active: "test"
+2026-12-06T19:24:27.893+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:24:27.903+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 3 JPA repository interfaces.
+2026-12-06T19:24:28.016+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-06T19:24:28.017+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:library_test_db user=SA
+2026-12-06T19:24:28.018+05:00  INFO 38532 --- [Library Management System (Test)] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-06T19:24:28.018+05:00  INFO 38532 --- [Library Management System (Test)] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:library_test_db (H2 2.2)
+2026-12-06T19:24:28.019+05:00  WARN 38532 --- [Library Management System (Test)] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.2.224 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.220.
+2026-12-06T19:24:28.032+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.011s)
+2026-12-06T19:24:28.034+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 6
+2026-12-06T19:24:28.035+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-06T19:24:28.048+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:24:28.051+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:24:28.062+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:24:28.064+05:00  WARN 38532 --- [Library Management System (Test)] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-06T19:24:28.139+05:00  INFO 38532 --- [Library Management System (Test)] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:24:28.140+05:00  INFO 38532 --- [Library Management System (Test)] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:24:28.480+05:00  INFO 38532 --- [Library Management System (Test)] [           main] c.e.l.LibraryManagementApplicationTests  : Started LibraryManagementApplicationTests in 0.805 seconds (process running for 8.993)
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.912 s -- in com.example.librarymanagement.LibraryManagementApplicationTests
+[INFO] Running com.example.librarymanagement.RepositoryIntegrationTests
+2026-12-06T19:24:28.583+05:00  INFO 38532 --- [Library Management System (Test)] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.librarymanagement.RepositoryIntegrationTests]: RepositoryIntegrationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:24:28.584+05:00  INFO 38532 --- [Library Management System (Test)] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.librarymanagement.LibraryManagementApplication for test class com.example.librarymanagement.RepositoryIntegrationTests
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    where
+        b1_0.publication_year=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id 
+    where
+        upper(a1_0.name) like upper(?) escape '\'
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    where
+        b1_0.available_copies>?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    left join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    where
+        c1_0.name=?
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        b1_0.title,
+        c1_0.name 
+    from
+        books b1_0 
+    join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id
+Hibernate: 
+    select
+        b1_0.title,
+        a1_0.name 
+    from
+        books b1_0 
+    join
+        authors a1_0 
+            on a1_0.id=b1_0.author_id
+Hibernate: 
+    select
+        c1_0.name,
+        count(b1_0.id) 
+    from
+        books b1_0 
+    join
+        categories c1_0 
+            on c1_0.id=b1_0.category_id 
+    group by
+        c1_0.name
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.author_id,
+        b1_0.available_copies,
+        b1_0.category_id,
+        b1_0.created_at,
+        b1_0.isbn,
+        b1_0.publication_year,
+        b1_0.title,
+        b1_0.total_copies,
+        b1_0.updated_at 
+    from
+        books b1_0 
+    where
+        upper(b1_0.title) like upper(?) escape '\'
+Hibernate: 
+    select
+        a1_0.id,
+        a1_0.birth_year,
+        a1_0.name,
+        a1_0.nationality 
+    from
+        authors a1_0 
+    where
+        a1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.description,
+        c1_0.name 
+    from
+        categories c1_0 
+    where
+        c1_0.id=?
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.067 s -- in com.example.librarymanagement.RepositoryIntegrationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  23.206 s
+[INFO] Finished at: 2026-12-06T19:24:28+05:00
+[INFO] ------------------------------------------------------------------------

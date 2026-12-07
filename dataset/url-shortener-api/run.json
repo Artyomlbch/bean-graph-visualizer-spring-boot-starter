@@ -1,0 +1,11 @@
+{
+  "name": "url-shortener-api",
+  "source": "https://github.com/sivaprasadreddy/spring-boot-url-shortener-api.git",
+  "commit": "fa0860cb5d0a736011e8368b98d094370099ba6d",
+  "buildTool": "maven",
+  "javaVersion": "java version \"25.0.1\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 27,
+  "contexts": 1,
+  "errors": 0
+}

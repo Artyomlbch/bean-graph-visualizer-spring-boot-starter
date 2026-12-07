@@ -1,0 +1,11 @@
+{
+  "name": "shopping-cart-app",
+  "source": "https://github.com/gauravs08/shopping-cart-app.git",
+  "commit": "00644e03048e45acc3899e48cf90ef6eb37cfce3",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 1,
+  "durationSeconds": 13,
+  "contexts": 0,
+  "errors": 0
+}

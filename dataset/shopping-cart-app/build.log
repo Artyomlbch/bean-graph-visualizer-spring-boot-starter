@@ -1,0 +1,47 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Task :compileJava
+C:\Users\Artyomlbch\Desktop\graph-workexport\shopping-cart-app\src\main\java\com\shopping\app\config\AuthenticationConfig.java:21: error: constructor DaoAuthenticationProvider in class DaoAuthenticationProvider cannot be applied to given types;
+        DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
+                                             ^
+  required: UserDetailsService
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+C:\Users\Artyomlbch\Desktop\graph-workexport\shopping-cart-app\src\main\java\com\shopping\app\config\AuthenticationConfig.java:22: error: cannot find symbol
+        provider.setUserDetailsService(userDetailsService);
+                ^
+  symbol:   method setUserDetailsService(CustomUserDetailsService)
+  location: variable provider of type DaoAuthenticationProvider
+2 errors
+
+> Task :compileJava FAILED
+> Task :processResources UP-TO-DATE
+> Task :processTestResources UP-TO-DATE
+
+[Incubating] Problems report is available at: file:///C:/Users/Artyomlbch/Desktop/graph-workexport/shopping-cart-app/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\Artyomlbch\Desktop\graph-workexport\shopping-cart-app\src\main\java\com\shopping\app\config\AuthenticationConfig.java:21: error: constructor DaoAuthenticationProvider in class DaoAuthenticationProvider cannot be applied to given types;
+          DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
+                                               ^
+    required: UserDetailsService
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+  C:\Users\Artyomlbch\Desktop\graph-workexport\shopping-cart-app\src\main\java\com\shopping\app\config\AuthenticationConfig.java:22: error: cannot find symbol
+          provider.setUserDetailsService(userDetailsService);
+                  ^
+    symbol:   method setUserDetailsService(CustomUserDetailsService)
+    location: variable provider of type DaoAuthenticationProvider
+  2 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 12s
+3 actionable tasks: 1 executed, 2 up-to-date

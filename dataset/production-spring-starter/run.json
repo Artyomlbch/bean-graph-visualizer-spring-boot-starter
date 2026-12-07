@@ -1,0 +1,11 @@
+{
+  "name": "production-spring-starter",
+  "source": "https://github.com/ealecho/production-spring-starter.git",
+  "commit": "b6a82dcc8da9e2bf2172a3a8259906c7f5d6f15f",
+  "buildTool": "maven",
+  "javaVersion": "java version \"25.0.1\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 16,
+  "contexts": 1,
+  "errors": 0
+}

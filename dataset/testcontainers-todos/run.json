@@ -1,0 +1,11 @@
+{
+  "name": "testcontainers-todos",
+  "source": "https://github.com/testcontainers/testcontainers-java-spring-boot-quickstart.git",
+  "commit": "c2fa0b2287a97026e153c9d9ee3aab5b7e96ba02",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 1,
+  "durationSeconds": 6,
+  "contexts": 0,
+  "errors": 0
+}

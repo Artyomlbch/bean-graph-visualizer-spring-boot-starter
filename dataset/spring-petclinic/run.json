@@ -1,0 +1,11 @@
+{
+  "name": "spring-petclinic",
+  "source": "https://github.com/spring-projects/spring-petclinic.git",
+  "commit": "1a87d2987d2cb7bd4247859db286b068cad1c40c",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 90,
+  "contexts": 9,
+  "errors": 0
+}

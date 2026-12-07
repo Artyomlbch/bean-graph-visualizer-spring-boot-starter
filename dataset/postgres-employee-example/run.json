@@ -1,0 +1,11 @@
+{
+  "name": "postgres-employee-example",
+  "source": "https://github.com/hendisantika/spring-boot-with-postgres-example.git",
+  "commit": "c5d3c511f12a52f6a10358b80e122984f3ab2d19",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"25.0.1\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 84,
+  "contexts": 2,
+  "errors": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "music-store",
+  "source": "https://github.com/agalvanaccen/springboot-integration-testing.git",
+  "commit": "43ad6188ef24c17687541c6f1bf56d70c322c419",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 19,
+  "contexts": 3,
+  "errors": 0
+}

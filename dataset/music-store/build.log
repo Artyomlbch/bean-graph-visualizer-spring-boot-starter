@@ -1,0 +1,48 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+
+> Task :test
+Executing test contextLoads() [music.store.app.ApplicationTests] with result: SUCCESS
+Executing test shouldThrowAnExceptionWhenCreatingWithInvalidData(String, String, Long, Class)[1] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldThrowAnExceptionWhenCreatingWithInvalidData(String, String, Long, Class)[2] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldThrowAnExceptionWhenCreatingWithInvalidData(String, String, Long, Class)[3] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldThrowAnExceptionWhenCreatingWithInvalidData(String, String, Long, Class)[4] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldSaveNewAlbumAndFindById(String, String, Long)[1] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldSaveNewAlbumAndFindById(String, String, Long)[2] [music.store.app.albums.domain.AlbumRepositoryTest] with result: SUCCESS
+Executing test shouldGetArtistsPage() [music.store.app.artists.web.http.rest.ArtistControllerTest] with result: SUCCESS
+
+2026-12-06T19:25:52.958+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists albums cascade 
+Hibernate: 
+    drop table if exists artists cascade 
+Hibernate: 
+    drop table if exists songs cascade 
+2026-12-06T19:25:52.962+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T19:25:52.964+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-06T19:25:52.965+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists albums cascade 
+Hibernate: 
+    drop table if exists artists cascade 
+Hibernate: 
+    drop table if exists songs cascade 
+2026-12-06T19:25:52.975+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: 
+    drop table if exists albums cascade 
+Hibernate: 
+    drop table if exists artists cascade 
+Hibernate: 
+    drop table if exists songs cascade 
+2026-12-06T19:25:52.976+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-06T19:25:52.977+05:00  INFO 42804 --- [musicstore] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+BUILD SUCCESSFUL in 18s
+4 actionable tasks: 1 executed, 3 up-to-date

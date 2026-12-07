@@ -1,0 +1,407 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24774 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.sivalabs:spring-boot-url-shortener-api >-------------
+[INFO] Building spring-boot-url-shortener-api 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24774 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ spring-boot-url-shortener-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ spring-boot-url-shortener-api ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- spotless:3.12.0:check (default) @ spring-boot-url-shortener-api ---
+[INFO] Spotless check skipped
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ spring-boot-url-shortener-api ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ spring-boot-url-shortener-api ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ spring-boot-url-shortener-api ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.sivalabs.urlshortener.domain.services.ShortUrlServiceTest
+19:32:34.406 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.sivalabs.urlshortener.domain.services.ShortUrlServiceTest]: ShortUrlServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:32:34.417 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.sivalabs.urlshortener.BaseIT]: BaseIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:32:34.653 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.sivalabs.urlshortener.UrlShortenerApplication for test class com.sivalabs.urlshortener.domain.services.ShortUrlServiceTest
+19:32:34.800 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-06T19:32:35.052+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] c.s.u.d.services.ShortUrlServiceTest     : Starting ShortUrlServiceTest using Java 25.0.1 with PID 46456 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\url-shortener-api)
+2026-12-06T19:32:35.054+05:00 DEBUG 46456 --- [spring-boot-url-shortener-api] [           main] c.s.u.d.services.ShortUrlServiceTest     : Running with Spring Boot v4.2.0, Spring v7.1.0
+2026-12-06T19:32:35.055+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] c.s.u.d.services.ShortUrlServiceTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:32:36.405+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:32:36.504+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 87 ms. Found 2 JPA repository interfaces.
+2026-12-06T19:32:37.641+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-06T19:32:37.654+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T19:32:37.655+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06T19:32:37.730+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2631 ms
+2026-12-06T19:32:37.907+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-06T19:32:37.910+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-06T19:32:37.928+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 2.0.5
+2026-12-06T19:32:38.175+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-06T19:32:38.633+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-06T19:32:38.635+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-06T19:32:38.656+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.9.2
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15955 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-06T19:32:38.784+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.testcontainers/ryuk:0.14.0            : Creating container for image: testcontainers/ryuk:0.14.0
+2026-12-06T19:32:38.897+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-12-06T19:32:39.064+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 is starting: 56a19d3909c483ba6fe93ade08796e5d45f124f3f8e786394371813c593e8481
+2026-12-06T19:32:39.448+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.testcontainers/ryuk:0.14.0            : Container testcontainers/ryuk:0.14.0 started in PT0.6638675S
+2026-12-06T19:32:39.455+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-06T19:32:39.456+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-06T19:32:39.456+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.testcontainers.DockerClientFactory   : ?? Docker server version should be at least 1.6.0
+2026-12-06T19:32:39.457+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.postgres:19-alpine                    : Creating container for image: postgres:19-alpine
+2026-12-06T19:32:39.575+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.postgres:19-alpine                    : Container postgres:19-alpine is starting: c4f4ef82eb1ce0f86ae20628788325bb88ca1b5c02e75c0066339103e8d2e933
+2026-12-06T19:32:41.774+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.postgres:19-alpine                    : Container postgres:19-alpine started in PT2.3171249S
+2026-12-06T19:32:41.775+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] tc.postgres:19-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:37419/test?loggerLevel=OFF)
+2026-12-06T19:32:42.183+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:37419/test?loggerLevel=OFF (PostgreSQL 19.0)
+2026-12-06T19:32:42.215+05:00  WARN 46456 --- [spring-boot-url-shortener-api] [           main] o.f.c.internal.database.base.Database    : Using PostgreSQL 19.0 which is newer than the version Flyway has been verified with. The latest verified version of PostgreSQL is 18.
+2026-12-06T19:32:42.247+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-06T19:32:42.251+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 3 migrations (execution time 00:00.021s)
+2026-12-06T19:32:42.269+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-06T19:32:42.340+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-06T19:32:42.347+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create users table"
+2026-12-06T19:32:42.380+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - create short urls table"
+2026-12-06T19:32:42.410+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - insert sample shorten urls"
+2026-12-06T19:32:42.429+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 3 migrations to schema "public", now at version v3 (execution time 00:00.037s)
+2026-12-06T19:32:42.525+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:32:42.588+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-06T19:32:43.033+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:32:43.062+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:32:43.084+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@67cc5a38
+2026-12-06T19:32:43.086+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:32:43.159+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:37419/test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 19.0
+	Default catalog/schema: test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T19:32:43.974+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:32:44.028+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:32:44.183+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:32:45.057+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name securityUserDetailsService
+2026-12-06T19:32:45.368+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] g.w.e.AbstractErrorHandlingConfiguration : Error Handling Spring Boot Starter active with 8 handlers
+2026-12-06T19:32:45.734+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-06T19:32:45.791+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 37434 (http) with context path '/'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Artyomlbch\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.17\byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-06T19:32:46.404+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] c.s.u.d.services.ShortUrlServiceTest     : Started ShortUrlServiceTest in 11.616 seconds (process running for 12.82)
+2026-12-06T19:32:46.472+05:00  WARN 46456 --- [spring-boot-url-shortener-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-06T19:32:46.474+05:00  WARN 46456 --- [spring-boot-url-shortener-api] [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.52 s -- in com.sivalabs.urlshortener.domain.services.ShortUrlServiceTest
+[INFO] Running com.sivalabs.urlshortener.UrlShortenerApplicationTests
+2026-12-06T19:32:46.778+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.UrlShortenerApplicationTests]: UrlShortenerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:46.779+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.BaseIT]: BaseIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:46.794+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.sivalabs.urlshortener.UrlShortenerApplication for test class com.sivalabs.urlshortener.UrlShortenerApplicationTests
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.sivalabs.urlshortener.UrlShortenerApplicationTests
+[INFO] Running com.sivalabs.urlshortener.web.controllers.UrlShortenerControllerTests
+2026-12-06T19:32:46.807+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.web.controllers.UrlShortenerControllerTests]: UrlShortenerControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:46.808+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.BaseIT]: BaseIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:46.833+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.sivalabs.urlshortener.UrlShortenerApplication for test class com.sivalabs.urlshortener.web.controllers.UrlShortenerControllerTests
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+2026-12-06T19:32:47.087+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T19:32:47.088+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T19:32:47.089+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: delete from short_urls su1_0 where su1_0.id in (?,?)
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+2026-12-06T19:32:47.375+05:00 ERROR 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-5] i.g.w.e.LoggingService                   : Validation failed for argument [0] in void com.sivalabs.urlshortener.web.controllers.ShortUrlController.deleteUrls(com.sivalabs.urlshortener.web.controllers.ShortUrlController$DeleteRequest): [Field error in object 'deleteRequest' on field 'ids': rejected value [[]]; codes [NotEmpty.deleteRequest.ids,NotEmpty.ids,NotEmpty.java.util.Set,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [deleteRequest.ids,ids]; arguments []; default message [ids]]; default message [must not be empty]] 
+Hibernate: select count(*) from short_urls su1_0
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: delete from short_urls su1_0 where su1_0.id in (?,?) and su1_0.created_by=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.created_by=? order by su1_0.created_at desc offset ? rows fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+2026-12-06T19:32:47.540+05:00 ERROR 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-9] i.g.w.e.LoggingService                   : Validation failed for argument [0] in void com.sivalabs.urlshortener.web.controllers.ShortUrlController.deleteUrls(com.sivalabs.urlshortener.web.controllers.ShortUrlController$DeleteRequest): [Field error in object 'deleteRequest' on field 'ids': rejected value [null]; codes [NotEmpty.deleteRequest.ids,NotEmpty.ids,NotEmpty.java.util.Set,NotEmpty]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [deleteRequest.ids,ids]; arguments []; default message [ids]]; default message [must not be empty]] 
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: delete from short_urls su1_0 where su1_0.id in (?,?,?) and su1_0.created_by=?
+2026-12-06T19:32:47.579+05:00 ERROR 46456 --- [spring-boot-url-shortener-api] [-auto-1-exec-10] i.g.w.e.LoggingService                   : You don't have permission to delete the given short urls
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+Hibernate: select count(*) from short_urls su1_0 where su1_0.id=?
+2026-12-06T19:32:47.609+05:00 DEBUG 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-1] c.s.u.d.services.UrlExistenceValidator   : Checking if URL exists: https://start.spring.io/
+Hibernate: select su1_0.id from short_urls su1_0 where su1_0.short_key=? fetch first ? rows only
+Hibernate: select nextval('short_urls_id_seq')
+Hibernate: insert into short_urls (click_count,created_at,created_by,expires_at,is_private,original_url,short_key,id) values (?,?,?,?,?,?,?,?)
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.is_private=false order by su1_0.created_at desc fetch first ? rows only
+Hibernate: select count(*) from short_urls su1_0 where su1_0.is_private=false
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.created_by=? order by su1_0.created_at desc fetch first ? rows only
+Hibernate: select count(*) from short_urls su1_0 where su1_0.created_by=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+2026-12-06T19:32:48.632+05:00 DEBUG 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-4] c.s.u.d.services.UrlExistenceValidator   : Checking if URL exists: https://github.com
+Hibernate: select su1_0.id from short_urls su1_0 where su1_0.short_key=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select nextval('short_urls_id_seq')
+Hibernate: insert into short_urls (click_count,created_at,created_by,expires_at,is_private,original_url,short_key,id) values (?,?,?,?,?,?,?,?)
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.is_private=false order by su1_0.created_at desc offset ? rows fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+2026-12-06T19:32:49.087+05:00 DEBUG 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-6] c.s.u.d.services.UrlExistenceValidator   : Checking if URL exists: http://invalid-url
+2026-12-06T19:32:51.808+05:00 ERROR 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-6] c.s.u.d.services.UrlExistenceValidator   : Error while checking URL: http://invalid-url
+
+java.net.UnknownHostException: invalid-url
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:569) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:659) ~[na:na]
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:161) ~[na:na]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:516) ~[na:na]
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:604) ~[na:na]
+	at java.base/sun.net.www.http.HttpClient.<init>(HttpClient.java:276) ~[na:na]
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:380) ~[na:na]
+	at java.base/sun.net.www.http.HttpClient.New(HttpClient.java:393) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1030) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:963) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:899) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:872) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1377) ~[na:na]
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1302) ~[na:na]
+	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:493) ~[na:na]
+	at com.sivalabs.urlshortener.domain.services.UrlExistenceValidator.isUrlExists(UrlExistenceValidator.java:21) ~[classes/:na]
+	at com.sivalabs.urlshortener.domain.services.ShortUrlService.createShortUrl(ShortUrlService.java:45) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-7.1.0.jar:7.1.0]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190) ~[spring-aop-7.1.0.jar:7.1.0]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158) ~[spring-aop-7.1.0.jar:7.1.0]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:133) ~[spring-tx-7.1.0.jar:7.1.0]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:371) ~[spring-tx-7.1.0.jar:7.1.0]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:130) ~[spring-tx-7.1.0.jar:7.1.0]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179) ~[spring-aop-7.1.0.jar:7.1.0]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738) ~[spring-aop-7.1.0.jar:7.1.0]
+	at com.sivalabs.urlshortener.domain.services.ShortUrlService$$SpringCGLIB$$0.createShortUrl(<generated>) ~[classes/:na]
+	at com.sivalabs.urlshortener.web.controllers.ShortUrlController.createShortUrl(ShortUrlController.java:48) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:913) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872) ~[spring-webmvc-7.1.0.jar:7.1.0]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:131) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$2(FilterChainProxy.java:235) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:491) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:353) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:84) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:131) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:176) ~[spring-security-oauth2-resource-server-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:98) ~[spring-security-oauth2-resource-server-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:91) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:76) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:336) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.2.0.jar:7.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:113) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.1.0.jar:7.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[na:na]
+
+2026-12-06T19:32:51.815+05:00 ERROR 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-6] i.g.w.e.LoggingService                   : Invalid URL: http://invalid-url
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+2026-12-06T19:32:51.846+05:00 DEBUG 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-7] c.s.u.d.services.UrlExistenceValidator   : Checking if URL exists: https://spring.io
+Hibernate: select su1_0.id from short_urls su1_0 where su1_0.short_key=? fetch first ? rows only
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: select nextval('short_urls_id_seq')
+Hibernate: insert into short_urls (click_count,created_at,created_by,expires_at,is_private,original_url,short_key,id) values (?,?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select su1_0.id,su1_0.click_count,su1_0.created_at,su1_0.created_by,su1_0.expires_at,su1_0.is_private,su1_0.original_url,su1_0.short_key from short_urls su1_0 where su1_0.short_key=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.id=?
+Hibernate: update short_urls set click_count=?,created_by=?,expires_at=?,is_private=?,original_url=?,short_key=? where id=?
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.473 s -- in com.sivalabs.urlshortener.web.controllers.UrlShortenerControllerTests
+[INFO] Running com.sivalabs.urlshortener.web.controllers.UserControllerTests
+2026-12-06T19:32:52.281+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.web.controllers.UserControllerTests]: UserControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:52.282+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.sivalabs.urlshortener.BaseIT]: BaseIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:32:52.285+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.sivalabs.urlshortener.UrlShortenerApplication for test class com.sivalabs.urlshortener.web.controllers.UserControllerTests
+2026-12-06T19:32:52.312+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [o-auto-1-exec-9] c.s.u.web.controllers.UserController     : Registration request for email: testuser@gmail.com
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: select nextval('users_id_seq')
+Hibernate: insert into users (created_at,email,name,password,role,id) values (?,?,?,?,?,?)
+2026-12-06T19:32:52.421+05:00  INFO 46456 --- [spring-boot-url-shortener-api] [-auto-1-exec-10] c.s.u.web.controllers.UserController     : Login request for username: admin@gmail.com
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.215 s -- in com.sivalabs.urlshortener.web.controllers.UserControllerTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  23.356 s
+[INFO] Finished at: 2026-12-06T19:32:53+05:00
+[INFO] ------------------------------------------------------------------------

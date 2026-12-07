@@ -1,0 +1,11 @@
+{
+  "name": "petclinic-rest",
+  "source": "https://github.com/spring-petclinic/spring-petclinic-rest.git",
+  "commit": "476026ae8bc519b197bc70d55f936b3c6449972d",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 37,
+  "contexts": 5,
+  "errors": 0
+}

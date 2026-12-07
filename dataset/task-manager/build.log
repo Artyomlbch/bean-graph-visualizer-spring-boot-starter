@@ -1,0 +1,94 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.dionisius:taskmanager >----------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ taskmanager ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ taskmanager ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ taskmanager ---
+[INFO] skip non existing resourceDirectory C:\Users\Artyomlbch\Desktop\graph-workexport\task-manager\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ taskmanager ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ taskmanager ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.dionisius.taskmanager.TaskmanagerApplicationTests
+19:23:55.951 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.dionisius.taskmanager.TaskmanagerApplicationTests]: TaskmanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:23:56.049 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.dionisius.taskmanager.TaskmanagerApplication for test class com.dionisius.taskmanager.TaskmanagerApplicationTests
+19:23:56.135 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.dionisius.taskmanager.TaskmanagerApplicationTests]: TaskmanagerApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:23:56.137 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.dionisius.taskmanager.TaskmanagerApplication for test class com.dionisius.taskmanager.TaskmanagerApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-12-06T19:23:56.510+05:00  INFO 38952 --- [taskmanager] [           main] c.d.t.TaskmanagerApplicationTests        : Starting TaskmanagerApplicationTests using Java 21.0.9 with PID 38952 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\task-manager)
+2026-12-06T19:23:56.512+05:00  INFO 38952 --- [taskmanager] [           main] c.d.t.TaskmanagerApplicationTests        : The following 1 profile is active: "dev"
+2026-12-06T19:23:57.307+05:00  INFO 38952 --- [taskmanager] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:23:57.365+05:00  INFO 38952 --- [taskmanager] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 2 JPA repository interfaces.
+2026-12-06T19:23:57.886+05:00  INFO 38952 --- [taskmanager] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:23:57.985+05:00  INFO 38952 --- [taskmanager] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-12-06T19:23:58.638+05:00  INFO 38952 --- [taskmanager] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:23:58.675+05:00  INFO 38952 --- [taskmanager] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:23:58.841+05:00  INFO 38952 --- [taskmanager] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:taskdb user=SA
+2026-12-06T19:23:58.843+05:00  INFO 38952 --- [taskmanager] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:23:58.874+05:00  WARN 38952 --- [taskmanager] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-06T19:23:58.901+05:00  INFO 38952 --- [taskmanager] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:taskdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TASKDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T19:23:59.873+05:00  INFO 38952 --- [taskmanager] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table categories (id bigint generated by default as identity, description varchar(255), name varchar(255) not null, primary key (id))
+Hibernate: create table tasks (id bigint generated by default as identity, completed boolean not null, created_at timestamp(6) not null, description varchar(500), title varchar(255) not null, category_id bigint, primary key (id))
+Hibernate: alter table if exists categories drop constraint if exists UKt8o6pivur7nn124jehx7cygw5
+Hibernate: alter table if exists categories add constraint UKt8o6pivur7nn124jehx7cygw5 unique (name)
+Hibernate: alter table if exists tasks add constraint FK19nbrmutuqhlidppwns1wmfro foreign key (category_id) references categories
+2026-12-06T19:23:59.945+05:00  INFO 38952 --- [taskmanager] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:24:00.043+05:00  INFO 38952 --- [taskmanager] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:24:01.191+05:00  WARN 38952 --- [taskmanager] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-06T19:24:01.762+05:00  INFO 38952 --- [taskmanager] [           main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:taskdb'
+2026-12-06T19:24:01.896+05:00  INFO 38952 --- [taskmanager] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 6 endpoints beneath base path '/actuator'
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Artyomlbch\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.10\byte-buddy-agent-1.18.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:24:02.592+05:00  INFO 38952 --- [taskmanager] [           main] c.d.t.TaskmanagerApplicationTests        : Started TaskmanagerApplicationTests in 6.393 seconds (process running for 7.499)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.002 s -- in com.dionisius.taskmanager.TaskmanagerApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.862 s
+[INFO] Finished at: 2026-12-06T19:24:02+05:00
+[INFO] ------------------------------------------------------------------------

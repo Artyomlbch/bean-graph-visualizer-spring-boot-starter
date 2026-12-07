@@ -1,0 +1,3148 @@
+{
+  "formatVersion": 1,
+  "exporterVersion": "0.1.0",
+  "project": {
+    "name": "book-review-testing",
+    "source": "https://github.com/NarzullaevObidjon/spring-boot-testing-demo.git",
+    "commit": "8d11f652981f4449d7b884ff74b8907d03dddbf1",
+    "springBootVersion": "4.0.3",
+    "springVersion": "7.0.5",
+    "javaVersion": "21.0.9",
+    "applicationPackages": ["jon.obid.testing"],
+    "exportedAt": "2026-12-06T14:29:09Z"
+  },
+  "context": {
+    "id": "application",
+    "parentId": null,
+    "displayName": "org.springframework.context.annotation.AnnotationConfigApplicationContext@685e398",
+    "activeProfiles": []
+  },
+  "beans": [
+    {
+      "id": "bookRepository",
+      "className": "jon.obid.testing.book.management.BookRepository",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": {
+        "stereotype": "REPOSITORY",
+        "source": "SPRING_DATA",
+        "via": "org.springframework.data.jpa.repository.JpaRepository"
+      },
+      "annotations": [],
+      "hierarchyAnnotations": ["org.springframework.data.repository.NoRepositoryBean", "org.springframework.stereotype.Indexed"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.jpa.repository.JpaRepository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.CrudRepository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.ListCrudRepository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.ListPagingAndSortingRepository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.PagingAndSortingRepository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.Repository<jon.obid.testing.book.management.Book, java.lang.Long>", "org.springframework.data.repository.query.QueryByExampleExecutor<jon.obid.testing.book.management.Book>"],
+      "fields": [],
+      "constructors": [],
+      "methods": [
+        {
+          "name": "findByIsbn",
+          "modifiers": ["public", "abstract"],
+          "returnType": "jon.obid.testing.book.management.Book",
+          "parameters": [
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "data-jpa.repository-aot-processor#0",
+      "className": "org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension$JpaRepositoryRegistrationAotProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public", "static"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.data.repository.config.RepositoryRegistrationAotProcessor"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.context.EnvironmentAware", "org.springframework.core.env.EnvironmentCapable"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "dataSource",
+      "className": "com.zaxxer.hikari.HikariDataSource",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari",
+        "name": "dataSource"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["com.zaxxer.hikari.HikariConfig"],
+      "interfaces": ["com.zaxxer.hikari.HikariConfigMXBean", "java.io.Closeable", "java.lang.AutoCloseable", "java.sql.Wrapper", "javax.sql.CommonDataSource", "javax.sql.DataSource"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "dataSourceScriptDatabaseInitializer",
+      "className": "org.springframework.boot.jdbc.autoconfigure.ApplicationDataSourceScriptDatabaseInitializer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourceInitializationAutoConfiguration",
+        "name": "dataSourceScriptDatabaseInitializer"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["org.springframework.context.annotation.ImportRuntimeHints"],
+      "superclasses": ["org.springframework.boot.jdbc.init.DataSourceScriptDatabaseInitializer", "org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.InitializingBean", "org.springframework.boot.sql.autoconfigure.init.ApplicationScriptDatabaseInitializer", "org.springframework.context.ResourceLoaderAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "eagerJpaMetamodelCacheCleanup",
+      "className": "org.springframework.boot.data.jpa.autoconfigure.DataJpaRepositoriesAutoConfiguration$$Lambda",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.data.jpa.autoconfigure.DataJpaRepositoriesAutoConfiguration",
+        "name": "eagerJpaMetamodelCacheCleanup"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.LazyInitializationExcludeFilter"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "entityManagerFactory",
+      "className": "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration",
+        "name": "entityManagerFactory"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": true,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.orm.jpa.AbstractEntityManagerFactoryBean"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanClassLoaderAware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.BeanNameAware", "org.springframework.beans.factory.DisposableBean", "org.springframework.beans.factory.FactoryBean<jakarta.persistence.EntityManagerFactory>", "org.springframework.beans.factory.InitializingBean", "org.springframework.beans.factory.SmartFactoryBean<jakarta.persistence.EntityManagerFactory>", "org.springframework.beans.factory.SmartInitializingSingleton", "org.springframework.context.ResourceLoaderAware", "org.springframework.context.weaving.LoadTimeWeaverAware", "org.springframework.dao.support.PersistenceExceptionTranslator", "org.springframework.orm.jpa.EntityManagerFactoryInfo"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "entityManagerFactoryBuilder",
+      "className": "org.springframework.boot.jpa.EntityManagerFactoryBuilder",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration",
+        "name": "entityManagerFactoryBuilder"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "hikariPoolDataSourceMetadataProvider",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration$$Lambda",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
+        "name": "hikariPoolDataSourceMetadataProvider"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.jdbc.metadata.DataSourcePoolMetadataProvider"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jdbcClient",
+      "className": "org.springframework.jdbc.core.simple.DefaultJdbcClient",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.JdbcClientAutoConfiguration",
+        "name": "jdbcClient"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.jdbc.core.simple.JdbcClient"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jdbcConnectionDetails",
+      "className": "org.springframework.boot.jdbc.autoconfigure.PropertiesJdbcConnectionDetails",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceConfiguration",
+        "name": "jdbcConnectionDetails"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.autoconfigure.service.connection.ConnectionDetails", "org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jdbcConnectionDetailsHikariBeanPostProcessor",
+      "className": "org.springframework.boot.jdbc.autoconfigure.HikariJdbcConnectionDetailsBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari",
+        "name": "jdbcConnectionDetailsHikariBeanPostProcessor"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetailsBeanPostProcessor<com.zaxxer.hikari.HikariDataSource>"],
+      "interfaces": ["org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jdbcTemplate",
+      "className": "org.springframework.jdbc.core.JdbcTemplate",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateConfiguration",
+        "name": "jdbcTemplate"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": true,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.jdbc.support.JdbcAccessor"],
+      "interfaces": ["org.springframework.beans.factory.InitializingBean", "org.springframework.jdbc.core.JdbcOperations"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.BookRepository.fragments#0",
+      "className": "org.springframework.data.repository.core.support.RepositoryComposition",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.core.support.RepositoryFragmentsFactoryBean",
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.ReviewRepository.fragments#0",
+      "className": "org.springframework.data.repository.core.support.RepositoryComposition",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.core.support.RepositoryFragmentsFactoryBean",
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.UserRepository.fragments#0",
+      "className": "org.springframework.data.repository.core.support.RepositoryComposition",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.core.support.RepositoryFragmentsFactoryBean",
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.named-queries#0",
+      "className": "org.springframework.data.repository.core.support.PropertiesBasedNamedQueries",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.config.PropertiesBasedNamedQueriesFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.repository.core.NamedQueries"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.named-queries#1",
+      "className": "org.springframework.data.repository.core.support.PropertiesBasedNamedQueries",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.config.PropertiesBasedNamedQueriesFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.repository.core.NamedQueries"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpa.named-queries#2",
+      "className": "org.springframework.data.repository.core.support.PropertiesBasedNamedQueries",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.repository.config.PropertiesBasedNamedQueriesFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.repository.core.NamedQueries"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpaContext",
+      "className": "org.springframework.data.jpa.repository.support.DefaultJpaContext",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": true,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.jpa.repository.JpaContext"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpaMappingContext",
+      "className": "org.springframework.data.jpa.mapping.JpaMetamodelMappingContext",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.jpa.repository.config.JpaMetamodelMappingContextFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": true,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.data.mapping.context.AbstractMappingContext<org.springframework.data.jpa.mapping.JpaPersistentEntityImpl<?>, org.springframework.data.jpa.mapping.JpaPersistentProperty>"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.InitializingBean", "org.springframework.context.ApplicationContextAware", "org.springframework.context.ApplicationEventPublisherAware", "org.springframework.context.EnvironmentAware", "org.springframework.data.mapping.context.MappingContext<org.springframework.data.jpa.mapping.JpaPersistentEntityImpl<?>, org.springframework.data.jpa.mapping.JpaPersistentProperty>"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpaSharedEM_entityManagerFactory",
+      "className": "jakarta.persistence.EntityManager",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.orm.jpa.SharedEntityManagerCreator",
+        "name": "createSharedEntityManager"
+      },
+      "factoryBeanClass": null,
+      "role": "SUPPORT",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["java.lang.AutoCloseable"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "jpaVendorAdapter",
+      "className": "org.springframework.orm.jpa.vendor.HibernateJpaVendorAdapter",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration",
+        "name": "jpaVendorAdapter"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.orm.jpa.vendor.AbstractJpaVendorAdapter"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.orm.jpa.JpaVendorAdapter"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "namedParameterJdbcTemplate",
+      "className": "org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jdbc.autoconfigure.NamedParameterJdbcTemplateConfiguration",
+        "name": "namedParameterJdbcTemplate"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": true,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.aop.config.internalAutoProxyCreator",
+      "className": "org.springframework.aop.framework.autoproxy.InfrastructureAdvisorAutoProxyCreator",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.aop.framework.autoproxy.AbstractAdvisorAutoProxyCreator", "org.springframework.aop.framework.autoproxy.AbstractAutoProxyCreator", "org.springframework.aop.framework.ProxyProcessorSupport", "org.springframework.aop.framework.ProxyConfig"],
+      "interfaces": ["java.io.Serializable", "org.springframework.aop.framework.AopInfrastructureBean", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanClassLoaderAware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.config.SmartInstantiationAwareBeanPostProcessor", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.aop.framework.autoproxy.defaultProxyConfig",
+      "className": "org.springframework.aop.framework.ProxyConfig",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["java.io.Serializable"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.AutoConfigurationPackages",
+      "className": "org.springframework.boot.autoconfigure.AutoConfigurationPackages$BasePackages",
+      "classKind": "CLASS",
+      "modifiers": ["static", "final"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory",
+      "className": "org.springframework.core.type.classreading.CachingMetadataReaderFactory",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.boot.autoconfigure.SharedMetadataReaderFactoryContextInitializer$SharedMetadataReaderFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.core.type.classreading.AbstractMetadataReaderFactory"],
+      "interfaces": ["org.springframework.core.type.classreading.MetadataReaderFactory"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.internalConfigurationPropertiesBinder",
+      "className": "org.springframework.boot.context.properties.ConfigurationPropertiesBinder",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.boot.context.properties.ConfigurationPropertiesBinder$ConfigurationPropertiesBinderFactory",
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.BoundConfigurationProperties",
+      "className": "org.springframework.boot.context.properties.BoundConfigurationProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor",
+      "className": "org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.InitializingBean", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.context.ApplicationContextAware", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter",
+      "className": "org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter$$Lambda",
+      "classKind": "CLASS",
+      "modifiers": ["final"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter",
+        "name": "byAnnotation"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.data.jpa.autoconfigure.DataJpaRepositoriesAutoConfiguration",
+      "className": "org.springframework.boot.data.jpa.autoconfigure.DataJpaRepositoriesAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBooleanProperty",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaAutoConfiguration",
+      "className": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "className": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.context.annotation.ImportRuntimeHints",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": ["org.springframework.boot.context.properties.EnableConfigurationProperties", "org.springframework.context.annotation.Configuration"],
+      "superclasses": ["org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration"],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["protected", "static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Conditional",
+          "meta": []
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnProperty",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceInitializationAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceInitializationAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.boot.sql.autoconfigure.init.ConditionalOnSqlInitialization",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.context.annotation.ImportRuntimeHints",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfigureOrder",
+          "meta": []
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration$JdbcTransactionManagerConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceTransactionManagerAutoConfiguration$JdbcTransactionManagerConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.JdbcClientAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.JdbcClientAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.context.properties.EnableConfigurationProperties",
+          "meta": ["org.springframework.context.annotation.Import"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Import",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateConfiguration",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.autoconfigure.NamedParameterJdbcTemplateConfiguration",
+      "className": "org.springframework.boot.jdbc.autoconfigure.NamedParameterJdbcTemplateConfiguration",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jdbc.test.autoconfigure.TestDatabaseAutoConfiguration",
+      "className": "org.springframework.boot.jdbc.test.autoconfigure.TestDatabaseAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$PersistenceManagedTypesConfiguration",
+      "className": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$PersistenceManagedTypesConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.jpa.test.autoconfigure.TestEntityManagerAutoConfiguration",
+      "className": "org.springframework.boot.jpa.test.autoconfigure.TestEntityManagerAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor",
+      "className": "org.springframework.boot.sql.init.dependency.DatabaseInitializationDependencyConfigurer$DependsOnDatabaseInitializationPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.context.EnvironmentAware", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.test.context.ImportsContextCustomizer$ImportsCleanupPostProcessor",
+      "className": "org.springframework.boot.test.context.ImportsContextCustomizer$ImportsCleanupPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.core.annotation.Order",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.beans.factory.support.BeanDefinitionRegistryPostProcessor"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration",
+      "className": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public", "final"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.AutoConfiguration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.AutoConfiguration",
+          "meta": ["org.springframework.boot.autoconfigure.AutoConfigureAfter", "org.springframework.boot.autoconfigure.AutoConfigureBefore", "org.springframework.context.annotation.Configuration", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnClass",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$EnableTransactionManagementConfiguration",
+      "className": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$EnableTransactionManagementConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$EnableTransactionManagementConfiguration$CglibAutoProxyConfiguration",
+      "className": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$EnableTransactionManagementConfiguration$CglibAutoProxyConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnBooleanProperty",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.transaction.annotation.EnableTransactionManagement",
+          "meta": ["org.springframework.context.annotation.Import"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$TransactionTemplateConfiguration",
+      "className": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$TransactionTemplateConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["static"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.condition.ConditionalOnSingleCandidate",
+          "meta": ["org.springframework.context.annotation.Conditional"]
+        },
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalAutowiredAnnotationProcessor",
+      "className": "org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.config.SmartInstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalCommonAnnotationProcessor",
+      "className": "org.springframework.context.annotation.CommonAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.DestructionAwareBeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalConfigurationAnnotationProcessor",
+      "className": "org.springframework.context.annotation.ConfigurationClassPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanClassLoaderAware", "org.springframework.beans.factory.aot.BeanFactoryInitializationAotProcessor", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.beans.factory.support.BeanDefinitionRegistryPostProcessor", "org.springframework.context.ApplicationStartupAware", "org.springframework.context.EnvironmentAware", "org.springframework.context.ResourceLoaderAware", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.annotation.internalPersistenceAnnotationProcessor",
+      "className": "org.springframework.orm.jpa.support.PersistenceAnnotationBeanPostProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.aot.BeanRegistrationAotProcessor", "org.springframework.beans.factory.config.BeanPostProcessor", "org.springframework.beans.factory.config.DestructionAwareBeanPostProcessor", "org.springframework.beans.factory.config.InstantiationAwareBeanPostProcessor", "org.springframework.beans.factory.support.MergedBeanDefinitionPostProcessor", "org.springframework.core.Ordered", "org.springframework.core.PriorityOrdered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.event.internalEventListenerFactory",
+      "className": "org.springframework.context.event.DefaultEventListenerFactory",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.context.event.EventListenerFactory", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.context.event.internalEventListenerProcessor",
+      "className": "org.springframework.context.event.EventListenerMethodProcessor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.SmartInitializingSingleton", "org.springframework.beans.factory.config.BeanFactoryPostProcessor", "org.springframework.context.ApplicationContextAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.data.jpa.repository.support.JpaEvaluationContextExtension",
+      "className": "org.springframework.data.jpa.repository.support.JpaEvaluationContextExtension",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.spel.spi.EvaluationContextExtension", "org.springframework.data.spel.spi.ExtensionIdAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.data.jpa.util.JpaMetamodelCacheCleanup",
+      "className": "org.springframework.data.jpa.util.JpaMetamodelCacheCleanup",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.DisposableBean"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.test.context.support.internalDynamicPropertyRegistrarBeanInitializer",
+      "className": "org.springframework.test.context.support.DynamicPropertyRegistrarBeanInitializer",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "OTHER",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryInitializer<org.springframework.beans.factory.ListableBeanFactory>", "org.springframework.context.EnvironmentAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+      "className": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.context.annotation.Configuration"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.context.annotation.Configuration",
+          "meta": ["org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        },
+        {
+          "type": "org.springframework.context.annotation.ImportRuntimeHints",
+          "meta": []
+        },
+        {
+          "type": "org.springframework.context.annotation.Role",
+          "meta": []
+        }
+      ],
+      "hierarchyAnnotations": ["org.springframework.context.annotation.Configuration"],
+      "superclasses": ["org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration"],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.context.annotation.ImportAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.transaction.config.internalTransactionAdvisor",
+      "className": "org.springframework.transaction.interceptor.BeanFactoryTransactionAttributeSourceAdvisor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+        "name": "transactionAdvisor"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.aop.support.AbstractBeanFactoryPointcutAdvisor", "org.springframework.aop.support.AbstractPointcutAdvisor"],
+      "interfaces": ["java.io.Serializable", "org.springframework.aop.Advisor", "org.springframework.aop.PointcutAdvisor", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "org.springframework.transaction.config.internalTransactionalEventListenerFactory",
+      "className": "org.springframework.transaction.annotation.RestrictedTransactionalEventListenerFactory",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration",
+        "name": "transactionalEventListenerFactory"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.transaction.event.TransactionalEventListenerFactory"],
+      "interfaces": ["org.springframework.context.event.EventListenerFactory", "org.springframework.core.Ordered"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "persistenceManagedTypes",
+      "className": "org.springframework.orm.jpa.persistenceunit.SimplePersistenceManagedTypes",
+      "classKind": "CLASS",
+      "modifiers": [],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$PersistenceManagedTypesConfiguration",
+        "name": "persistenceManagedTypes"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": true,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "reviewRepository",
+      "className": "jon.obid.testing.book.review.ReviewRepository",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": {
+        "stereotype": "REPOSITORY",
+        "source": "SPRING_DATA",
+        "via": "org.springframework.data.jpa.repository.JpaRepository"
+      },
+      "annotations": [],
+      "hierarchyAnnotations": ["org.springframework.data.repository.NoRepositoryBean", "org.springframework.stereotype.Indexed"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.jpa.repository.JpaRepository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.CrudRepository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.ListCrudRepository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.ListPagingAndSortingRepository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.PagingAndSortingRepository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.Repository<jon.obid.testing.book.review.Review, java.lang.Long>", "org.springframework.data.repository.query.QueryByExampleExecutor<jon.obid.testing.book.review.Review>"],
+      "fields": [],
+      "constructors": [],
+      "methods": [
+        {
+          "name": "deleteByIdAndBookIsbn",
+          "modifiers": ["public", "abstract"],
+          "returnType": "void",
+          "parameters": [
+            {
+              "type": "java.lang.Long",
+              "annotations": []
+            },
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        },
+        {
+          "name": "findAllByOrderByCreatedAtDesc",
+          "modifiers": ["public", "abstract"],
+          "returnType": "java.util.List<jon.obid.testing.book.review.Review>",
+          "parameters": [
+            {
+              "type": "org.springframework.data.domain.Pageable",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        },
+        {
+          "name": "findByIdAndBookIsbn",
+          "modifiers": ["public", "abstract"],
+          "returnType": "java.util.Optional<jon.obid.testing.book.review.Review>",
+          "parameters": [
+            {
+              "type": "java.lang.Long",
+              "annotations": []
+            },
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        },
+        {
+          "name": "findTop5ByOrderByRatingDescCreatedAtDesc",
+          "modifiers": ["public", "abstract"],
+          "returnType": "java.util.List<jon.obid.testing.book.review.Review>",
+          "parameters": [],
+          "annotations": []
+        },
+        {
+          "name": "getReviewStatistics",
+          "modifiers": ["public", "abstract"],
+          "returnType": "java.util.List<jon.obid.testing.book.review.ReviewStatistic>",
+          "parameters": [],
+          "annotations": ["org.springframework.data.jpa.repository.Query"]
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "spring.datasource-org.springframework.boot.jdbc.autoconfigure.DataSourceProperties",
+      "className": "org.springframework.boot.jdbc.autoconfigure.DataSourceProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": ["org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanClassLoaderAware", "org.springframework.beans.factory.InitializingBean"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.jdbc-org.springframework.boot.jdbc.autoconfigure.JdbcProperties",
+      "className": "org.springframework.boot.jdbc.autoconfigure.JdbcProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.jpa-org.springframework.boot.jpa.autoconfigure.JpaProperties",
+      "className": "org.springframework.boot.jpa.autoconfigure.JpaProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.jpa.hibernate-org.springframework.boot.hibernate.autoconfigure.HibernateProperties",
+      "className": "org.springframework.boot.hibernate.autoconfigure.HibernateProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "spring.sql.init-org.springframework.boot.sql.autoconfigure.init.SqlInitializationProperties",
+      "className": "org.springframework.boot.sql.autoconfigure.init.SqlInitializationProperties",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [
+        {
+          "type": "org.springframework.boot.context.properties.ConfigurationProperties",
+          "meta": ["org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "testEntityManager",
+      "className": "org.springframework.boot.jpa.test.autoconfigure.TestEntityManager",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.test.autoconfigure.TestEntityManagerAutoConfiguration",
+        "name": "testEntityManager"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "testingApplication",
+      "className": "jon.obid.testing.TestingApplication",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "IMPORTED",
+      "factoryMethod": null,
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": {
+        "stereotype": "CONFIGURATION",
+        "source": "ANNOTATION",
+        "via": "org.springframework.boot.autoconfigure.SpringBootApplication"
+      },
+      "annotations": [
+        {
+          "type": "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "meta": ["org.springframework.boot.SpringBootConfiguration", "org.springframework.boot.autoconfigure.AutoConfigurationPackage", "org.springframework.boot.autoconfigure.EnableAutoConfiguration", "org.springframework.context.annotation.ComponentScan", "org.springframework.context.annotation.Configuration", "org.springframework.context.annotation.Import", "org.springframework.stereotype.Component", "org.springframework.stereotype.Indexed"]
+        }
+      ],
+      "hierarchyAnnotations": [],
+      "superclasses": [],
+      "interfaces": [],
+      "fields": [],
+      "constructors": [
+        {
+          "modifiers": ["public"],
+          "parameters": [],
+          "annotations": []
+        }
+      ],
+      "methods": [
+        {
+          "name": "main",
+          "modifiers": ["public", "static"],
+          "returnType": "void",
+          "parameters": [
+            {
+              "type": "java.lang.String[]",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "reflectionError": null
+    },
+    {
+      "id": "transactionAttributeSource",
+      "className": "org.springframework.transaction.annotation.AnnotationTransactionAttributeSource",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration",
+        "name": "transactionAttributeSource"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.transaction.interceptor.AbstractFallbackTransactionAttributeSource"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.context.EmbeddedValueResolverAware", "org.springframework.transaction.interceptor.TransactionAttributeSource"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "transactionInterceptor",
+      "className": "org.springframework.transaction.interceptor.TransactionInterceptor",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+        "name": "transactionInterceptor"
+      },
+      "factoryBeanClass": null,
+      "role": "INFRASTRUCTURE",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": ["java.lang.FunctionalInterface"],
+      "superclasses": ["org.springframework.transaction.interceptor.TransactionAspectSupport"],
+      "interfaces": ["java.io.Serializable", "org.aopalliance.aop.Advice", "org.aopalliance.intercept.Interceptor", "org.aopalliance.intercept.MethodInterceptor", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.InitializingBean", "org.springframework.context.ApplicationEventPublisherAware"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "transactionManager",
+      "className": "org.springframework.orm.jpa.JpaTransactionManager",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration",
+        "name": "transactionManager"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.transaction.support.AbstractPlatformTransactionManager"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.Aware", "org.springframework.beans.factory.BeanFactoryAware", "org.springframework.beans.factory.InitializingBean", "org.springframework.transaction.ConfigurableTransactionManager", "org.springframework.transaction.PlatformTransactionManager", "org.springframework.transaction.TransactionManager", "org.springframework.transaction.support.ResourceTransactionManager"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "transactionTemplate",
+      "className": "org.springframework.transaction.support.TransactionTemplate",
+      "classKind": "CLASS",
+      "modifiers": ["public"],
+      "origin": "BEAN_METHOD",
+      "factoryMethod": {
+        "declaringClass": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$TransactionTemplateConfiguration",
+        "name": "transactionTemplate"
+      },
+      "factoryBeanClass": null,
+      "role": "APPLICATION",
+      "inApplicationPackages": false,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": null,
+      "mock": null,
+      "label": null,
+      "annotations": [],
+      "hierarchyAnnotations": [],
+      "superclasses": ["org.springframework.transaction.support.DefaultTransactionDefinition"],
+      "interfaces": ["java.io.Serializable", "org.springframework.beans.factory.InitializingBean", "org.springframework.transaction.TransactionDefinition", "org.springframework.transaction.support.TransactionOperations"],
+      "fields": null,
+      "constructors": null,
+      "methods": null,
+      "reflectionError": null
+    },
+    {
+      "id": "userRepository",
+      "className": "jon.obid.testing.book.management.UserRepository",
+      "classKind": "INTERFACE",
+      "modifiers": ["public", "abstract"],
+      "origin": "FACTORY_BEAN",
+      "factoryMethod": null,
+      "factoryBeanClass": "org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean",
+      "role": "APPLICATION",
+      "inApplicationPackages": true,
+      "testCode": false,
+      "scope": "singleton",
+      "primary": false,
+      "lazyInit": false,
+      "proxy": "JDK",
+      "mock": null,
+      "label": {
+        "stereotype": "REPOSITORY",
+        "source": "SPRING_DATA",
+        "via": "org.springframework.data.jpa.repository.JpaRepository"
+      },
+      "annotations": [],
+      "hierarchyAnnotations": ["org.springframework.data.repository.NoRepositoryBean", "org.springframework.stereotype.Indexed"],
+      "superclasses": [],
+      "interfaces": ["org.springframework.data.jpa.repository.JpaRepository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.CrudRepository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.ListCrudRepository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.ListPagingAndSortingRepository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.PagingAndSortingRepository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.Repository<jon.obid.testing.book.management.User, java.lang.Long>", "org.springframework.data.repository.query.QueryByExampleExecutor<jon.obid.testing.book.management.User>"],
+      "fields": [],
+      "constructors": [],
+      "methods": [
+        {
+          "name": "findByNameAndEmail",
+          "modifiers": ["public", "abstract"],
+          "returnType": "jon.obid.testing.book.management.User",
+          "parameters": [
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            },
+            {
+              "type": "java.lang.String",
+              "annotations": []
+            }
+          ],
+          "annotations": []
+        }
+      ],
+      "reflectionError": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "bookRepository",
+      "to": "jpa.BookRepository.fragments#0",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "bookRepository",
+      "to": "jpa.named-queries#2",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "bookRepository",
+      "to": "jpaMappingContext",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "bookRepository",
+      "to": "jpaSharedEM_entityManagerFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "dataSource",
+      "to": "jdbcConnectionDetails",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jdbc.autoconfigure.JdbcConnectionDetails"
+    },
+    {
+      "from": "dataSource",
+      "to": "org.springframework.boot.jdbc.autoconfigure.DataSourceConfiguration$Hikari",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "dataSource",
+      "to": "spring.datasource-org.springframework.boot.jdbc.autoconfigure.DataSourceProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jdbc.autoconfigure.DataSourceProperties"
+    },
+    {
+      "from": "dataSourceScriptDatabaseInitializer",
+      "to": "dataSource",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "javax.sql.DataSource"
+    },
+    {
+      "from": "dataSourceScriptDatabaseInitializer",
+      "to": "org.springframework.boot.jdbc.autoconfigure.DataSourceInitializationAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "dataSourceScriptDatabaseInitializer",
+      "to": "spring.sql.init-org.springframework.boot.sql.autoconfigure.init.SqlInitializationProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.sql.autoconfigure.init.SqlInitializationProperties"
+    },
+    {
+      "from": "entityManagerFactory",
+      "to": "dataSourceScriptDatabaseInitializer",
+      "kind": "DEPENDS_ON",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "entityManagerFactory",
+      "to": "entityManagerFactoryBuilder",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jpa.EntityManagerFactoryBuilder"
+    },
+    {
+      "from": "entityManagerFactory",
+      "to": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "entityManagerFactory",
+      "to": "persistenceManagedTypes",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes"
+    },
+    {
+      "from": "entityManagerFactoryBuilder",
+      "to": "jpaVendorAdapter",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.orm.jpa.JpaVendorAdapter"
+    },
+    {
+      "from": "entityManagerFactoryBuilder",
+      "to": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "hikariPoolDataSourceMetadataProvider",
+      "to": "org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcClient",
+      "to": "dataSourceScriptDatabaseInitializer",
+      "kind": "DEPENDS_ON",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcClient",
+      "to": "namedParameterJdbcTemplate",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate"
+    },
+    {
+      "from": "jdbcClient",
+      "to": "org.springframework.boot.jdbc.autoconfigure.JdbcClientAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcConnectionDetails",
+      "to": "org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration$PooledDataSourceConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcConnectionDetails",
+      "to": "spring.datasource-org.springframework.boot.jdbc.autoconfigure.DataSourceProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jdbc.autoconfigure.DataSourceProperties"
+    },
+    {
+      "from": "jdbcTemplate",
+      "to": "dataSource",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "javax.sql.DataSource"
+    },
+    {
+      "from": "jdbcTemplate",
+      "to": "dataSourceScriptDatabaseInitializer",
+      "kind": "DEPENDS_ON",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcTemplate",
+      "to": "org.springframework.boot.jdbc.autoconfigure.JdbcTemplateConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "jdbcTemplate",
+      "to": "spring.jdbc-org.springframework.boot.jdbc.autoconfigure.JdbcProperties",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.boot.jdbc.autoconfigure.JdbcProperties"
+    },
+    {
+      "from": "jpaSharedEM_entityManagerFactory",
+      "to": "entityManagerFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "jpaVendorAdapter",
+      "to": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "namedParameterJdbcTemplate",
+      "to": "dataSourceScriptDatabaseInitializer",
+      "kind": "DEPENDS_ON",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "namedParameterJdbcTemplate",
+      "to": "jdbcTemplate",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.jdbc.core.JdbcTemplate"
+    },
+    {
+      "from": "namedParameterJdbcTemplate",
+      "to": "org.springframework.boot.jdbc.autoconfigure.NamedParameterJdbcTemplateConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "to": "dataSource",
+      "kind": "INJECTION",
+      "injectionType": "CONSTRUCTOR",
+      "declaredType": "javax.sql.DataSource"
+    },
+    {
+      "from": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "to": "spring.jpa-org.springframework.boot.jpa.autoconfigure.JpaProperties",
+      "kind": "INJECTION",
+      "injectionType": "CONSTRUCTOR",
+      "declaredType": "org.springframework.boot.jpa.autoconfigure.JpaProperties"
+    },
+    {
+      "from": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "to": "spring.jpa.hibernate-org.springframework.boot.hibernate.autoconfigure.HibernateProperties",
+      "kind": "INJECTION",
+      "injectionType": "CONSTRUCTOR",
+      "declaredType": "org.springframework.boot.hibernate.autoconfigure.HibernateProperties"
+    },
+    {
+      "from": "org.springframework.context.annotation.internalConfigurationAnnotationProcessor",
+      "to": "org.springframework.boot.autoconfigure.internalCachingMetadataReaderFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "org.springframework.transaction.config.internalTransactionAdvisor",
+      "to": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "org.springframework.transaction.config.internalTransactionAdvisor",
+      "to": "transactionAttributeSource",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.transaction.interceptor.TransactionAttributeSource"
+    },
+    {
+      "from": "org.springframework.transaction.config.internalTransactionAdvisor",
+      "to": "transactionInterceptor",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.transaction.interceptor.TransactionInterceptor"
+    },
+    {
+      "from": "reviewRepository",
+      "to": "jpa.ReviewRepository.fragments#0",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "reviewRepository",
+      "to": "jpa.named-queries#1",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "reviewRepository",
+      "to": "jpaMappingContext",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "reviewRepository",
+      "to": "jpaSharedEM_entityManagerFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "testEntityManager",
+      "to": "entityManagerFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "testEntityManager",
+      "to": "org.springframework.boot.jpa.test.autoconfigure.TestEntityManagerAutoConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "transactionAttributeSource",
+      "to": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "transactionInterceptor",
+      "to": "org.springframework.transaction.annotation.ProxyTransactionManagementConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "transactionInterceptor",
+      "to": "transactionAttributeSource",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.transaction.interceptor.TransactionAttributeSource"
+    },
+    {
+      "from": "transactionManager",
+      "to": "org.springframework.boot.hibernate.autoconfigure.HibernateJpaConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "transactionTemplate",
+      "to": "org.springframework.boot.transaction.autoconfigure.TransactionAutoConfiguration$TransactionTemplateConfiguration",
+      "kind": "DECLARED_IN",
+      "injectionType": null,
+      "declaredType": null
+    },
+    {
+      "from": "transactionTemplate",
+      "to": "transactionManager",
+      "kind": "INJECTION",
+      "injectionType": "FACTORY_METHOD",
+      "declaredType": "org.springframework.transaction.PlatformTransactionManager"
+    },
+    {
+      "from": "userRepository",
+      "to": "jpa.UserRepository.fragments#0",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "userRepository",
+      "to": "jpa.named-queries#0",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "userRepository",
+      "to": "jpaMappingContext",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    },
+    {
+      "from": "userRepository",
+      "to": "jpaSharedEM_entityManagerFactory",
+      "kind": "INJECTION",
+      "injectionType": "UNKNOWN",
+      "declaredType": null
+    }
+  ]
+}

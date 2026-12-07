@@ -1,0 +1,11 @@
+{
+  "name": "postgres-testcontainers",
+  "source": "https://github.com/bedla/spring-boot-postgres-testcontainers.git",
+  "commit": "0412c5b75665c366aba27c28c2b19f7b2ba976d0",
+  "buildTool": "maven",
+  "javaVersion": "java version \"25.0.1\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 52,
+  "contexts": 2,
+  "errors": 0
+}

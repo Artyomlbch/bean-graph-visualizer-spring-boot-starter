@@ -3,7 +3,6 @@ HELP.md
 docs/
 build/
 /work/
-/dataset/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/

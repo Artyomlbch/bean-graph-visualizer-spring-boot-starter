@@ -1,0 +1,11 @@
+{
+  "name": "employee-management-api",
+  "source": "https://github.com/PboAhuelican/employee-management-api.git",
+  "commit": "a83dfb0e8c7463d06949cc7d9284330b2081f02e",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 1,
+  "durationSeconds": 6,
+  "contexts": 0,
+  "errors": 0
+}

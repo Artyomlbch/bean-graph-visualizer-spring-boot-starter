@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-book-store",
+  "source": "https://github.com/paulopacifico/E-commerce_Book_Store.git",
+  "commit": "31257dca3a570a42759947a863d2df415bb2e6fd",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 19,
+  "contexts": 3,
+  "errors": 0
+}

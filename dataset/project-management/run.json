@@ -1,0 +1,11 @@
+{
+  "name": "project-management",
+  "source": "https://github.com/someshtarra/project-management.git",
+  "commit": "4be21f7371d973d1b70cee592dd9bd7eaffc34af",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 13,
+  "contexts": 2,
+  "errors": 0
+}

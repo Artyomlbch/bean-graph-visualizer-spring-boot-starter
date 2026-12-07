@@ -1,0 +1,142 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.5/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Configuration on demand is an incubating feature.
+> Task :module:compileJava NO-SOURCE
+> Task :compileJava NO-SOURCE
+> Task :realworld:processResources UP-TO-DATE
+> Task :module:persistence:processResources UP-TO-DATE
+> Task :realworld:processTestResources NO-SOURCE
+> Task :module:processResources NO-SOURCE
+> Task :module:persistence:processTestResources NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :module:classes UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :compileTestJava NO-SOURCE
+> Task :module:compileTestJava NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :module:processTestResources NO-SOURCE
+> Task :testClasses UP-TO-DATE
+> Task :module:testClasses UP-TO-DATE
+> Task :test NO-SOURCE
+> Task :module:test NO-SOURCE
+> Task :module:core:compileJava UP-TO-DATE
+> Task :module:core:processResources NO-SOURCE
+> Task :module:core:classes UP-TO-DATE
+> Task :module:core:jar UP-TO-DATE
+> Task :module:core:compileTestFixturesJava UP-TO-DATE
+> Task :module:core:processTestFixturesResources NO-SOURCE
+> Task :module:core:testFixturesClasses UP-TO-DATE
+> Task :module:core:testFixturesJar UP-TO-DATE
+> Task :module:core:compileTestJava UP-TO-DATE
+> Task :module:core:processTestResources NO-SOURCE
+> Task :module:core:testClasses UP-TO-DATE
+> Task :realworld:compileJava UP-TO-DATE
+> Task :realworld:classes UP-TO-DATE
+> Task :module:persistence:compileJava UP-TO-DATE
+> Task :module:persistence:classes UP-TO-DATE
+> Task :module:persistence:jar UP-TO-DATE
+> Task :realworld:compileTestJava UP-TO-DATE
+> Task :realworld:testClasses UP-TO-DATE
+> Task :module:persistence:compileTestJava UP-TO-DATE
+> Task :module:persistence:testClasses UP-TO-DATE
+> Task :module:persistence:test
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+> Task :module:core:test
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:27:28.726+05:00  INFO 4808 --- [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:27:28.732+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists article cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 1 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.734+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists article_favorite cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 0 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.735+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists article_tag cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 0 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.736+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists article_comment cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 0 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.736+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists tag cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 0 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.737+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists user_follow cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 0 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.739+05:00  INFO 4808 --- [ionShutdownHook] p6spy                                    : 
+----------------------------------------------------------------------------------------------------
+                                            QUERY LOG
+----------------------------------------------------------------------------------------------------
+    drop table if exists users cascade
+----------------------------------------------------------------------------------------------------
+- Connection ID                           : 6
+- Execution Time                          : 1 ms
+- Call Stacks                             :
+
+----------------------------------------------------------------------------------------------------
+
+2026-12-06T19:27:28.742+05:00  INFO 4808 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T19:27:28.745+05:00  INFO 4808 --- [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+> Task :realworld:test
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.5/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 19s
+15 actionable tasks: 3 executed, 12 up-to-date

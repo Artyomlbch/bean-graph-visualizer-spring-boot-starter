@@ -1,0 +1,11 @@
+{
+  "name": "book-review-testing",
+  "source": "https://github.com/NarzullaevObidjon/spring-boot-testing-demo.git",
+  "commit": "8d11f652981f4449d7b884ff74b8907d03dddbf1",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 28,
+  "contexts": 4,
+  "errors": 0
+}

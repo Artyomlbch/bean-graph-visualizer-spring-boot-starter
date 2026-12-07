@@ -1,0 +1,191 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24774 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -----------------< com.example:simple-springboot-crud >-----------------
+[INFO] Building Simple Spring Boot CRUD 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ simple-springboot-crud ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ simple-springboot-crud ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ simple-springboot-crud ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ simple-springboot-crud ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ simple-springboot-crud ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.crud.controller.UserControllerTest
+19:22:31.372 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.crud.controller.UserControllerTest]: UserControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:22:31.532 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.crud.CrudApplication for test class com.example.crud.controller.UserControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-12-06T19:22:31.947+05:00  INFO 36408 --- [           main] c.e.crud.controller.UserControllerTest   : Starting UserControllerTest using Java 17.0.12 with PID 36408 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\simple-springboot-crud)
+2026-12-06T19:22:31.949+05:00  INFO 36408 --- [           main] c.e.crud.controller.UserControllerTest   : No active profile set, falling back to 1 default profile: "default"
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:22:33.897+05:00  INFO 36408 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-06T19:22:33.898+05:00  INFO 36408 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-06T19:22:33.901+05:00  INFO 36408 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-06T19:22:34.077+05:00  INFO 36408 --- [           main] c.e.crud.controller.UserControllerTest   : Started UserControllerTest in 2.461 seconds (process running for 3.493)
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.397 s -- in com.example.crud.controller.UserControllerTest
+[INFO] Running com.example.crud.CrudApplicationTests
+2026-12-06T19:22:34.573+05:00  INFO 36408 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.crud.CrudApplicationTests]: CrudApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:22:34.587+05:00  INFO 36408 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.crud.CrudApplication for test class com.example.crud.CrudApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-12-06T19:22:34.628+05:00  INFO 36408 --- [           main] com.example.crud.CrudApplicationTests    : Starting CrudApplicationTests using Java 17.0.12 with PID 36408 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\simple-springboot-crud)
+2026-12-06T19:22:34.629+05:00  INFO 36408 --- [           main] com.example.crud.CrudApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:22:34.942+05:00  INFO 36408 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:22:34.998+05:00  INFO 36408 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-12-06T19:22:35.255+05:00  INFO 36408 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:22:35.352+05:00  INFO 36408 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-12-06T19:22:35.401+05:00  INFO 36408 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:22:35.574+05:00  INFO 36408 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:22:35.608+05:00  INFO 36408 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T19:22:35.827+05:00  INFO 36408 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-12-06T19:22:35.829+05:00  INFO 36408 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T19:22:35.863+05:00  WARN 36408 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-06T19:22:36.668+05:00  INFO 36408 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:22:36.689+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : drop table if exists users cascade 
+Hibernate: drop table if exists users cascade 
+2026-12-06T19:22:36.700+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : create table users (created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6), email varchar(255) not null unique, name varchar(255) not null, phone varchar(255), primary key (id))
+Hibernate: create table users (created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6), email varchar(255) not null unique, name varchar(255) not null, phone varchar(255), primary key (id))
+2026-12-06T19:22:36.717+05:00  INFO 36408 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:22:37.005+05:00  INFO 36408 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T19:22:37.589+05:00  WARN 36408 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-06T19:22:37.680+05:00  INFO 36408 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-06T19:22:37.840+05:00  INFO 36408 --- [           main] com.example.crud.CrudApplicationTests    : Started CrudApplicationTests in 3.246 seconds (process running for 7.256)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.274 s -- in com.example.crud.CrudApplicationTests
+[INFO] Running com.example.crud.repository.UserRepositoryTest
+2026-12-06T19:22:37.852+05:00  INFO 36408 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.crud.repository.UserRepositoryTest]: UserRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-06T19:22:37.879+05:00  INFO 36408 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.crud.CrudApplication for test class com.example.crud.repository.UserRepositoryTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-12-06T19:22:37.907+05:00  INFO 36408 --- [           main] c.e.crud.repository.UserRepositoryTest   : Starting UserRepositoryTest using Java 17.0.12 with PID 36408 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\simple-springboot-crud)
+2026-12-06T19:22:37.908+05:00  INFO 36408 --- [           main] c.e.crud.repository.UserRepositoryTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T19:22:37.979+05:00  INFO 36408 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T19:22:37.989+05:00  INFO 36408 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 1 JPA repository interface.
+2026-12-06T19:22:37.999+05:00  INFO 36408 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-06T19:22:38.013+05:00  INFO 36408 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:0d763d67-8fd3-4142-9897-f920f56ae4d3;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-06T19:22:38.029+05:00  INFO 36408 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-06T19:22:38.034+05:00  INFO 36408 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-06T19:22:38.039+05:00  INFO 36408 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T19:22:38.041+05:00  WARN 36408 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-06T19:22:38.068+05:00  INFO 36408 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T19:22:38.069+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : drop table if exists users cascade 
+Hibernate: drop table if exists users cascade 
+2026-12-06T19:22:38.070+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : create table users (created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6), email varchar(255) not null unique, name varchar(255) not null, phone varchar(255), primary key (id))
+Hibernate: create table users (created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6), email varchar(255) not null unique, name varchar(255) not null, phone varchar(255), primary key (id))
+2026-12-06T19:22:38.079+05:00  INFO 36408 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T19:22:38.157+05:00  INFO 36408 --- [           main] c.e.crud.repository.UserRepositoryTest   : Started UserRepositoryTest in 0.275 seconds (process running for 7.572)
+2026-12-06T19:22:38.257+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+2026-12-06T19:22:38.321+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.340+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.341+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.365+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.name like ? escape ''
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.name like ? escape ''
+2026-12-06T19:22:38.388+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.391+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+2026-12-06T19:22:38.398+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.399+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.400+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.404+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 order by u1_0.created_at desc
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 order by u1_0.created_at desc
+2026-12-06T19:22:38.417+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.424+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.442+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.email=?
+2026-12-06T19:22:38.446+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+Hibernate: insert into users (created_at,email,name,phone,updated_at,id) values (?,?,?,?,?,default)
+2026-12-06T19:22:38.449+05:00 DEBUG 36408 --- [           main] org.hibernate.SQL                        : select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone,u1_0.updated_at from users u1_0 where u1_0.email=?
+[ERROR] Tests run: 8, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.602 s <<< FAILURE! -- in com.example.crud.repository.UserRepositoryTest
+[ERROR] com.example.crud.repository.UserRepositoryTest.findByNameContaining_ShouldReturnMatchingUsers -- Time elapsed: 0.092 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <2> but was: <3>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at com.example.crud.repository.UserRepositoryTest.findByNameContaining_ShouldReturnMatchingUsers(UserRepositoryTest.java:71)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[ERROR] com.example.crud.repository.UserRepositoryTest.findAllOrderByCreatedAtDesc_ShouldReturnUsersInDescendingOrder -- Time elapsed: 0.012 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3> but was: <8>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at com.example.crud.repository.UserRepositoryTest.findAllOrderByCreatedAtDesc_ShouldReturnUsersInDescendingOrder(UserRepositoryTest.java:89)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] Running com.example.crud.service.UserServiceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in com.example.crud.service.UserServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   UserRepositoryTest.findAllOrderByCreatedAtDesc_ShouldReturnUsersInDescendingOrder:89 expected: <3> but was: <8>
+[ERROR]   UserRepositoryTest.findByNameContaining_ShouldReturnMatchingUsers:71 expected: <2> but was: <3>
+[INFO] 
+[ERROR] Tests run: 24, Failures: 2, Errors: 0, Skipped: 0
+[INFO] 
+[ERROR] There are test failures.
+
+Please refer to C:\Users\Artyomlbch\Desktop\graph-workexport\simple-springboot-crud\target\surefire-reports for the individual test results.
+Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.932 s
+[INFO] Finished at: 2026-12-06T19:22:38+05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,11 @@
+{
+  "name": "graphql-learning-lab",
+  "source": "https://github.com/avinash2196/graphql-learning-lab.git",
+  "commit": "7ab8a6772618353ffda0b7d9bc8fbd068e277af9",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 1,
+  "durationSeconds": 2,
+  "contexts": 0,
+  "errors": 0
+}

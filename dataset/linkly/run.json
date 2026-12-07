@@ -1,0 +1,11 @@
+{
+  "name": "linkly",
+  "source": "https://github.com/mdsamialsohan/linkly.git",
+  "commit": "a9f1bec74f23618f8f72a3dc1a7fe4f77be99398",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 14,
+  "contexts": 0,
+  "errors": 0
+}

@@ -1,0 +1,11 @@
+{
+  "name": "web-jpa",
+  "source": "https://github.com/dineshbhagat/spring-boot-web-jpa.git",
+  "commit": "cf4aac94bd76dbc8edd246274402b866c02e6970",
+  "buildTool": "gradle",
+  "javaVersion": "java version \"25.0.1\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 17,
+  "contexts": 4,
+  "errors": 0
+}

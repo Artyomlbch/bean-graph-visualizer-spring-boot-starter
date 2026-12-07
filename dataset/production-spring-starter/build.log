@@ -1,0 +1,141 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/C:/Users/Artyomlbch/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/jansi-2.4.1.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/C:/Users/Artyomlbch/.m2/wrapper/dists/apache-maven-3.9.9-bin/33b4b2b4/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.demo:template >--------------------------
+[INFO] Building template 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (default) @ template ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] argLine set to empty
+[INFO] 
+[INFO] --- spring-boot:4.0.3:build-info (default) @ template ---
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ template ---
+[INFO] Copying 4 resources from src\main\resources to target\classes
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ template ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ template ---
+[INFO] skip non existing resourceDirectory C:\Users\Artyomlbch\Desktop\graph-workexport\production-spring-starter\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ template ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ template ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.demo.controller.ItemControllerTest
+19:29:57.251 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.demo.controller.ItemControllerTest]: ItemControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:29:57.386 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.demo.TemplateApplication for test class com.demo.controller.ItemControllerTest
+19:29:57.501 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+19:29:57.503 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+19:29:57.532 [main] INFO org.testcontainers.DockerClientFactory -- Testcontainers version: 2.0.3
+19:29:57.722 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+19:29:58.071 [main] INFO org.testcontainers.dockerclient.DockerClientProviderStrategy -- Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+19:29:58.072 [main] INFO org.testcontainers.DockerClientFactory -- Docker host IP address is localhost
+19:29:58.091 [main] INFO org.testcontainers.DockerClientFactory -- Connected to docker: 
+  Server Version: 29.9.2
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 15955 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+19:29:58.221 [main] INFO tc.testcontainers/ryuk:0.13.0 -- Creating container for image: testcontainers/ryuk:0.13.0
+19:29:58.340 [main] INFO org.testcontainers.utility.RegistryAuthLocator -- Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+19:29:58.509 [main] INFO tc.testcontainers/ryuk:0.13.0 -- Container testcontainers/ryuk:0.13.0 is starting: 2173607fe44746470af650fdf1ba4fe6b22ad197455fb8d6b89ba00f2b70b296
+19:29:58.988 [main] INFO tc.testcontainers/ryuk:0.13.0 -- Container testcontainers/ryuk:0.13.0 started in PT0.7670024S
+19:29:58.994 [main] INFO org.testcontainers.utility.RyukResourceReaper -- Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+19:29:58.995 [main] INFO org.testcontainers.DockerClientFactory -- Checking the system...
+19:29:58.995 [main] INFO org.testcontainers.DockerClientFactory -- ?? Docker server version should be at least 1.6.0
+19:29:58.995 [main] INFO tc.postgres:17-alpine -- Creating container for image: postgres:17-alpine
+19:29:59.128 [main] INFO tc.postgres:17-alpine -- Container postgres:17-alpine is starting: e789ab6d1aa662018afc6ff3e7ab7553e81c0b361cc6c4bf7864e21998572a20
+19:30:01.364 [main] INFO tc.postgres:17-alpine -- Container postgres:17-alpine started in PT2.368623S
+19:30:01.365 [main] INFO tc.postgres:17-alpine -- Container is started (JDBC URL: jdbc:postgresql://localhost:20507/template_test?loggerLevel=OFF)
+19:30:01.410 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+============================================================
+                     TEMPLATE API STARTER
+============================================================
+
+2026-12-06T19:30:01.719+05:00 level=INFO  requestId= logger=c.demo.controller.ItemControllerTest msg="Starting ItemControllerTest using Java 25.0.1 with PID 27232 (started by Artyomlbch in C:\Users\Artyomlbch\Desktop\graph-workexport\production-spring-starter)"
+2026-12-06T19:30:01.720+05:00 level=INFO  requestId= logger=c.demo.controller.ItemControllerTest msg="The following 1 profile is active: "test""
+2026-12-06T19:30:02.735+05:00 level=INFO  requestId= logger=o.s.d.r.c.RepositoryConfigurationDelegate msg="Bootstrapping Spring Data JPA repositories in DEFAULT mode."
+2026-12-06T19:30:02.796+05:00 level=INFO  requestId= logger=o.s.d.r.c.RepositoryConfigurationDelegate msg="Finished Spring Data repository scanning in 51 ms. Found 1 JPA repository interface."
+2026-12-06T19:30:03.426+05:00 level=INFO  requestId= logger=com.zaxxer.hikari.HikariDataSource msg="HikariPool-1 - Starting..."
+2026-12-06T19:30:03.560+05:00 level=INFO  requestId= logger=com.zaxxer.hikari.pool.HikariPool msg="HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5325674a"
+2026-12-06T19:30:03.562+05:00 level=INFO  requestId= logger=com.zaxxer.hikari.HikariDataSource msg="HikariPool-1 - Start completed."
+2026-12-06T19:30:03.585+05:00 level=INFO  requestId= logger=org.flywaydb.core.FlywayExecutor msg="Database: jdbc:postgresql://localhost:20507/template_test?loggerLevel=OFF (PostgreSQL 17.12)"
+2026-12-06T19:30:03.628+05:00 level=INFO  requestId= logger=o.f.c.i.s.JdbcTableSchemaHistory msg="Schema history table "public"."flyway_schema_history" does not exist yet"
+2026-12-06T19:30:03.631+05:00 level=INFO  requestId= logger=o.f.core.internal.command.DbValidate msg="Successfully validated 1 migration (execution time 00:00.016s)"
+2026-12-06T19:30:03.643+05:00 level=INFO  requestId= logger=org.flywaydb.core.Flyway msg="All configured schemas are empty; baseline operation skipped. A baseline or migration script with a lower version than the baseline version may execute if available. Check the Schemas parameter if this is not intended."
+2026-12-06T19:30:03.647+05:00 level=INFO  requestId= logger=o.f.c.i.s.JdbcTableSchemaHistory msg="Creating Schema History table "public"."flyway_schema_history" ..."
+2026-12-06T19:30:03.688+05:00 level=INFO  requestId= logger=o.f.core.internal.command.DbMigrate msg="Current version of schema "public": << Empty Schema >>"
+2026-12-06T19:30:03.696+05:00 level=INFO  requestId= logger=o.f.core.internal.command.DbMigrate msg="Migrating schema "public" to version "1 - init""
+2026-12-06T19:30:03.735+05:00 level=INFO  requestId= logger=o.f.core.internal.command.DbMigrate msg="Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.011s)"
+2026-12-06T19:30:03.862+05:00 level=INFO  requestId= logger=org.hibernate.orm.jpa msg="HHH008540: Processing PersistenceUnitInfo [name: default]"
+2026-12-06T19:30:03.932+05:00 level=INFO  requestId= logger=org.hibernate.orm.core msg="HHH000001: Hibernate ORM core version 7.2.4.Final"
+2026-12-06T19:30:04.439+05:00 level=INFO  requestId= logger=o.s.o.j.p.SpringPersistenceUnitInfo msg="No LoadTimeWeaver setup: ignoring JPA class transformer"
+2026-12-06T19:30:04.517+05:00 level=INFO  requestId= logger=o.hibernate.orm.connections.pooling msg="HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:20507/template_test?loggerLevel=OFF]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 17.12
+	Default catalog/schema: template_test/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown"
+2026-12-06T19:30:05.272+05:00 level=INFO  requestId= logger=org.hibernate.orm.core msg="HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)"
+2026-12-06T19:30:05.315+05:00 level=INFO  requestId= logger=o.s.o.j.LocalContainerEntityManagerFactoryBean msg="Initialized JPA EntityManagerFactory for persistence unit 'default'"
+2026-12-06T19:30:05.466+05:00 level=INFO  requestId= logger=o.s.d.j.r.q.QueryEnhancerFactories msg="Hibernate is in classpath; If applicable, HQL parser will be used."
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Artyomlbch\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-06T19:30:07.218+05:00 level=INFO  requestId= logger=c.demo.controller.ItemControllerTest msg="Started ItemControllerTest in 5.818 seconds (process running for 10.691)"
+2026-12-06T19:30:07.293+05:00 level=WARN  requestId= logger=o.s.c.events.SpringDocAppInitializer msg="SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'"
+2026-12-06T19:30:07.293+05:00 level=WARN  requestId= logger=o.s.c.events.SpringDocAppInitializer msg="SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'"
+2026-12-06T19:30:07.325+05:00 level=INFO  requestId= logger=o.s.b.t.m.w.SpringBootMockServletContext msg="Initializing Spring TestDispatcherServlet ''"
+2026-12-06T19:30:07.326+05:00 level=INFO  requestId= logger=o.s.t.w.s.TestDispatcherServlet msg="Initializing Servlet ''"
+2026-12-06T19:30:07.327+05:00 level=INFO  requestId= logger=o.s.t.w.s.TestDispatcherServlet msg="Completed initialization in 1 ms"
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.57 s -- in com.demo.controller.ItemControllerTest
+[INFO] Running com.demo.service.ItemServiceTest
+2026-12-06T19:30:07.683+05:00 level=INFO  requestId= logger=o.s.t.c.s.AnnotationConfigContextLoaderUtils msg="Could not detect default configuration classes for test class [com.demo.service.ItemServiceTest]: ItemServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration."
+2026-12-06T19:30:07.696+05:00 level=INFO  requestId= logger=o.s.b.t.c.SpringBootTestContextBootstrapper msg="Found @SpringBootConfiguration com.demo.TemplateApplication for test class com.demo.service.ItemServiceTest"
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in com.demo.service.ItemServiceTest
+[INFO] Running com.demo.TemplateApplicationTests
+2026-12-06T19:30:07.765+05:00 level=INFO  requestId= logger=o.s.t.c.s.AnnotationConfigContextLoaderUtils msg="Could not detect default configuration classes for test class [com.demo.TemplateApplicationTests]: TemplateApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration."
+2026-12-06T19:30:07.774+05:00 level=INFO  requestId= logger=o.s.b.t.c.SpringBootTestContextBootstrapper msg="Found @SpringBootConfiguration com.demo.TemplateApplication for test class com.demo.TemplateApplicationTests"
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.016 s -- in com.demo.TemplateApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.14:report (report) @ template ---
+[INFO] Skipping JaCoCo execution because property jacoco.skip is set.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  14.091 s
+[INFO] Finished at: 2026-12-06T19:30:08+05:00
+[INFO] ------------------------------------------------------------------------

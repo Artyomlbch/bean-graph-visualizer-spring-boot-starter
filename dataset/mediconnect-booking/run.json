@@ -1,0 +1,11 @@
+{
+  "name": "mediconnect-booking",
+  "source": "https://github.com/sandrakawombe/mediconnect-booking.git",
+  "commit": "7f777d92f02d47f0916558692901e0bf44a10c40",
+  "buildTool": "maven",
+  "javaVersion": "java version \"17.0.12\" 2024-07-16 LTS",
+  "exitCode": 0,
+  "durationSeconds": 19,
+  "contexts": 2,
+  "errors": 0
+}

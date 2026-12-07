@@ -1,0 +1,11 @@
+{
+  "name": "library-management-api",
+  "source": "https://github.com/DishaCD/library-management-api.git",
+  "commit": "a681cb1c37868dfd0d2b50a084e88ca8f9082592",
+  "buildTool": "maven",
+  "javaVersion": "java version \"21.0.9\" 2025-10-21 LTS",
+  "exitCode": 0,
+  "durationSeconds": 25,
+  "contexts": 2,
+  "errors": 0
+}
