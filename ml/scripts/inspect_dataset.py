@@ -38,27 +38,37 @@ def component_sizes(neighbors):
     return sorted(sizes, reverse=True)
 
 
+# один json
 def inspect_context(path):
     data = json.loads(path.read_text(encoding="utf-8"))
+
     if data["formatVersion"] != 1:
         raise ValueError(f"Unsupported format version: {data['formatVersion']}")
+    
     beans = data["beans"]
     by_id = {bean["id"]: bean for bean in beans}
+
     if len(by_id) != len(beans):
         raise ValueError("Duplicate bean IDs")
+        
     app = {key: bean for key, bean in by_id.items() if is_application(bean)}
     real = {key: bean for key, bean in app.items() if is_real(bean)}
+
     neighbors = {key: set() for key in real}
+
     incoming = Counter()
     outgoing = Counter()
+
     edge_types = Counter()
     injection_types = Counter()
     pairs = Counter()
+
     invalid = 0
     boundary = 0
     app_edges = 0
     for edge in data["edges"]:
         source, target = edge["from"], edge["to"]
+
         if source not in by_id or target not in by_id:
             invalid += 1
             continue
@@ -66,6 +76,7 @@ def inspect_context(path):
             boundary += 1
         if source not in real or target not in real:
             continue
+
         app_edges += 1
         edge_types[edge["kind"]] += 1
         if edge["kind"] == "INJECTION":
@@ -76,6 +87,7 @@ def inspect_context(path):
         if source != target:
             neighbors[source].add(target)
             neighbors[target].add(source)
+
     sizes = component_sizes(neighbors)
     labels = Counter(stereotype(bean) for bean in real.values())
     return {
@@ -114,13 +126,18 @@ def print_table(rows):
 def main():
     parser = argparse.ArgumentParser(description="Inspect bean graphs before ML preprocessing")
     parser.add_argument("dataset", nargs="?", type=Path, default=Path("dataset"))
+
     args = parser.parse_args()
+
     if not args.dataset.is_dir():
         parser.error(f"Dataset directory not found: {args.dataset}")
+
     projects = sorted(p for p in args.dataset.iterdir() if (p / "contexts").is_dir())
+
     columns = ("real", "excluded", "edges", "app_edges", "boundary", "isolated",
                "components", "largest", "no_in", "no_out")
     rows = [["project", "ctx", *columns, "repeat", "CONT", "SERV", "REPO", "CONF", "none"]]
+
     total = Counter()
     labels = Counter()
     edge_types = Counter()
@@ -128,6 +145,7 @@ def main():
     pairs = Counter()
     all_contexts = Counter()
     selected = []
+
     for project in projects:
         contexts = []
         for path in sorted((project / "contexts").glob("*.json")):
@@ -137,27 +155,36 @@ def main():
                 print(f"Invalid context {path}: {error}")
                 all_contexts["unreadable"] += 1
         all_contexts["contexts"] += len(contexts)
+
         if not contexts:
             rows.append([project.name, 0] + ["-"] * (len(rows[0]) - 2))
             continue
+
         for context in contexts:
             for key in ("invalid", "reflection", "real_reflection"):
                 all_contexts[key] += context[key]
+
         best = max(contexts, key=lambda c: (c["real"], -c["excluded"], c["beans"]))
         identities = Counter(identity for c in contexts for identity in c["identities"])
         repeated = sum(count > 1 for count in identities.values())
+
         all_contexts["unique_identities"] += len(identities)
         all_contexts["repeated_identities"] += repeated
         all_contexts["occurrences"] += sum(identities.values())
+
         rows.append([project.name, len(contexts), *[best[k] for k in columns], repeated,
                      *[best["labels"][s] for s in (*STEREOTYPES, "UNLABELED")]])
+        
         selected.append((project.name, best["file"]))
+
         for key in (*columns, "beans", "app", "invalid", "reflection", "real_reflection"):
             total[key] += best[key]
+
         labels.update(best["labels"])
         edge_types.update(best["edge_types"])
         injection_types.update(best["injection_types"])
         pairs.update(best["pairs"])
+        
     print_table(rows)
     print(f"\nProjects with readable contexts: {len(selected)}/{len(projects)}")
     print("\nSelected contexts (one per project):")
