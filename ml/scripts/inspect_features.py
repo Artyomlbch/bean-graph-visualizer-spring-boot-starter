@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 from collections import Counter
+from statistics import mean, median, pstdev, quantiles
 from inspect_dataset import (
     inspect_context,
     is_real,
@@ -74,12 +75,19 @@ def categorical_counts(beans, field):
     )
 
 
-def inspect_categorical(groups, field):
+def multi_value_counts(beans, field):
+    return Counter(
+        value
+        for bean in beans
+        for value in set(bean[field])
+    )
+
+
+def inspect_categorical(groups, field, counter_fn=categorical_counts):
     counts = {
-        name: categorical_counts(beans, field)
+        name: counter_fn(beans, field)
         for name, beans in groups.items()
     }
-
     values = sorted({
         value
         for counter in counts.values()
@@ -104,6 +112,100 @@ def inspect_categorical(groups, field):
     print_table(rows)
 
 
+def numeric_stats(values):
+    if not values:
+        return ["-"] * 8
+
+    q1, _, q3 = quantiles(
+        values,
+        n=4,
+        method="inclusive"
+    ) if len(values) > 1 else (
+        values[0],
+        values[0],
+        values[0]
+    )
+
+    return [
+        len(values),
+        min(values),
+        round(q1, 2),
+        round(mean(values), 2),
+        round(median(values), 2),
+        round(q3, 2),
+        max(values),
+        round(pstdev(values), 2)
+    ]
+
+
+def inspect_numeric(groups, name, extractor):
+    rows = [[
+        "stereotype",
+        "count",
+        "min",
+        "q1",
+        "mean",
+        "median",
+        "q3",
+        "max",
+        "std"
+    ]]
+
+    all_values = []
+
+    for stereotype_name, beans in groups.items():
+        values = []
+
+        for bean in beans:
+            value = extractor(bean)
+
+            if value is not None:
+                values.append(value)
+
+        rows.append([
+            stereotype_name,
+            *numeric_stats(values)
+        ])
+
+        all_values.extend(values)
+
+    rows.append([
+        "TOTAL",
+        *numeric_stats(all_values)
+    ])
+
+    print(f"\nFeature: {name}")
+    print_table(rows)
+
+
+def list_size(items):
+    return len(items) if items is not None else None
+
+
+def constructor_parameter_count(bean):
+    constructors = bean["constructors"]
+
+    if constructors is None:
+        return None
+
+    return sum(
+        len(constructor["parameters"])
+        for constructor in constructors
+    )
+
+
+def member_modifier_count(bean, field, modifier):
+    members = bean[field]
+
+    if members is None:
+        return None
+
+    return sum(
+        modifier in member["modifiers"]
+        for member in members
+    )
+
+
 if __name__ == "__main__":
     paths = select_contexts(Path("dataset"))
     beans = load_beans(paths)
@@ -116,11 +218,56 @@ if __name__ == "__main__":
         print(f"{name}: {len(group)}")
 
     for field in (
-        "classKind",
-        "origin",
-        "scope",
-        "proxy",
-        "primary",
-        "lazyInit"
+        "superclasses",
+        "interfaces",
+        "fields",
+        "constructors",
+        "methods"
     ):
-        inspect_categorical(groups, field)    
+        inspect_numeric(
+            groups,
+            f"{field}_count",
+            lambda bean: list_size(bean[field])
+        )
+
+    inspect_numeric(
+                groups,
+                "constructor_parameter_count",
+                constructor_parameter_count
+            )
+
+    for modifier in (
+        "public",
+        "protected",
+        "private",
+        "final",
+        "volatile",
+        "transient"
+    ):
+        inspect_numeric(
+            groups,
+            f"{modifier}_field_count",
+            lambda bean: member_modifier_count(
+                bean, "fields", modifier
+            )
+        )
+
+
+    for modifier in (
+        "public",
+        "protected",
+        "private",
+        "abstract",
+        "static",
+        "final",
+        "synchronized",
+        "native",
+        "strictfp"
+    ):
+        inspect_numeric(
+            groups,
+            f"{modifier}_method_count",
+            lambda bean: member_modifier_count(
+                bean, "methods", modifier
+            )
+        )

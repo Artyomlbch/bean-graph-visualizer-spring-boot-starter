@@ -1,6 +1,5 @@
 package org.artyomlbch.beangraphvisualizer.visualizer.serialization;
 
-import org.artyomlbch.beangraphvisualizer.visualizer.graph.model.BeanGraph;
 import org.springframework.http.MediaType;
 import tools.jackson.databind.ObjectMapper;
 import tools.jackson.databind.json.JsonMapper;
